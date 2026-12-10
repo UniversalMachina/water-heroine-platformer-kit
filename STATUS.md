@@ -8,7 +8,7 @@ Next action: read docs/PRODUCTION_GATES.md, inspect the approved hero/scene and 
 
 Handoff correction v1.0.1: motion references are mandatory inputs, not optional inspiration. Image-to-image output still needs validation. Separate-layer parallax production, actual scrolling/camera checks and full-game asset planning are explicit gates. No new motion reference or animation has been produced by this documentation correction; work done on another account has not been inspected here.
 
-Automation update v1.0.2: `python tools/auto_assets.py` runs sequential checkpointed batches with bounded waiting/retries on recognized usage limits. Read docs/CLI_RESUME.md before starting on the receiving computer. Thirty-two simulated recovery tests pass; no live usage reset or asset generation was run for this update. Existing art-production next action above is unchanged.
+Automation update v1.0.3: `python tools/auto_assets.py` runs sequential checkpointed batches with bounded waiting/retries on recognized usage limits. Read docs/CLI_RESUME.md before starting on the receiving computer. Thirty-five simulated recovery tests pass; no live usage reset or asset generation was run for this update. Existing art-production next action above is unchanged.
 
 Known limitations: no finished animation; current background uses mirror repetition rather than artist-authored seamless terrain; no finished combat, enemies, level collision or complete story script. Texture consistency and natural motion remain to be proven across drawings.
 

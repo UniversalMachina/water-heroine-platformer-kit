@@ -22,7 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 RETRY_SECONDS = 30 * 60
 CAP_CODES = {"usage_limit_reached", "usage_limit_exceeded", "rate_limit_exceeded", "rate_limit_error", "too_many_requests"}
 CAP_WORDS = re.compile(r"(?:you(?:['’]ve| have) hit your usage limit|usage limit (?:has been )?(?:reached|exceeded)|rate limit (?:has been )?(?:reached|exceeded)|rate[- ]limited|too many requests)", re.I)
-FATAL_WORDS = re.compile(r"(?:unauthorized|authentication|invalid api key|not logged in|token expired|login required|network|connection|timed? out|timeout|dns|tls|certificate|socket)", re.I)
+NEGATED_CAP = re.compile(r"\b(?:(?:not|never|no longer)\s+(?:rate[- ]limited|(?:rate|usage) limit)|no\s+(?:rate|usage) limit|(?:rate|usage) limit\s+(?:has\s+)?not\s+(?:been\s+)?(?:reached|exceeded))\b", re.I)
+FATAL_WORDS = re.compile(r"(?:unauthorized|authentication|invalid api key|not logged in|token expired|login required|network|connection|timed? out|timeout|dns|tls|certificate|socket|\bHTTP(?:/\d(?:\.\d)?)?\s+(?:401|403)\b)", re.I)
 SKIP_DIRS = {".local", ".git", ".godot", ".venv", "__pycache__"}
 PROMPT = """Read AGENTS.md, STATUS.md, and docs/PRODUCTION_GATES.md in this workspace.
 Continue the authorized asset-production queue for ONE small meaningful batch.
@@ -120,9 +121,15 @@ def reset_timestamp(value):
 
 def cap_diagnostic(diagnostic):
     data = diagnostic if isinstance(diagnostic, dict) else {"message": str(diagnostic)}
-    code = str(data.get("code", "")).lower()
+    raw_code = data.get("code")
+    code = "" if raw_code is None else str(raw_code).strip().lower()
     message = str(data.get("message", ""))
-    if FATAL_WORDS.search(code + " " + message):
+    # A concrete unknown code takes precedence over incidental cap wording.
+    if code and code not in CAP_CODES:
+        return False, None
+    if any(data.get(key) in (401, 403, "401", "403") for key in ("status", "status_code", "http_status", "http_status_code")):
+        return False, None
+    if FATAL_WORDS.search(code + " " + message) or NEGATED_CAP.search(message):
         return False, None
     if code not in CAP_CODES and not CAP_WORDS.search(message):
         return False, None

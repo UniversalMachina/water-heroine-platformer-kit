@@ -145,6 +145,21 @@ class ParserAndLaunchTests(unittest.TestCase):
         self.assertTrue(app.cap_diagnostic({'message':'You have hit your usage limit'})[0])
         self.assertTrue(app.cap_diagnostic({'message':"You've hit your usage limit"})[0])
         self.assertFalse(app.cap_diagnostic({'message':'I wonder whether there is a limit'})[0])
+    def test_negated_cap_messages_stop(self):
+        for message in ['Not rate-limited; unsupported model error','Usage limit has not been exceeded','No rate limit; unsupported model error']:
+            with self.subTest(message=message):
+                self.assertEqual(app.cap_diagnostic({'message':message}),(False,None))
+    def test_explicit_unknown_codes_override_cap_words(self):
+        for code in ['401','403','unsupported_model','unknown_error']:
+            with self.subTest(code=code):
+                self.assertEqual(app.cap_diagnostic({'code':code,'message':'Usage limit exceeded; HTTP 401'}),(False,None))
+                self.assertEqual(app.cap_diagnostic({'code':code,'message':'Usage limit exceeded'}),(False,None))
+    def test_http_auth_status_overrides_known_cap_code(self):
+        for key in ['status','status_code','http_status','http_status_code']:
+            for value in [401,'401',403,'403']:
+                with self.subTest(key=key,value=value):
+                    self.assertEqual(app.cap_diagnostic({'code':'usage_limit_reached','message':'Usage limit exceeded',key:value}),(False,None))
+        self.assertEqual(app.cap_diagnostic({'message':'Usage limit exceeded; HTTP 403'}),(False,None))
     def test_api_environment_rejected_without_execution(self):
         runner=mock.Mock()
         with self.assertRaises(app.Stop): app.subscription_preflight(['fake'],runner,{'OPENAI_API_KEY':'secret-never-print'})
