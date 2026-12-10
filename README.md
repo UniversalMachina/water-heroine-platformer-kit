@@ -10,7 +10,7 @@ A portable handoff for a small, painterly 2D action-platformer inspired by Gabon
 - Separate sunset, forest and ground PNGs; a reproducible layered composition.
 - User-provided character/world references, story brief, animation contract and prioritized asset queue.
 - A minimal Godot visual preview. This is a presentation starter, not the complete game.
-- A checkpoint-based CLI launcher with an optional delayed start for the other computer.
+- An automatic checkpoint-based CLI runner that waits/retries on recognized usage limits, plus an optional one-shot delayed launcher.
 
 **No finished run, jump, attack or enemy animation is included.** Older rejected designs and experimental interpolation are intentionally excluded. The current single pose must not be advertised as a completed animation.
 
@@ -30,7 +30,7 @@ To rebuild the still, install Python and run `python -m pip install -r requireme
 | [docs/ASSET_QUEUE.md](docs/ASSET_QUEUE.md) | Ordered generation batches and acceptance criteria |
 | [docs/ANIMATION_CONTRACT.md](docs/ANIMATION_CONTRACT.md) | 12 drawings/sec, registration, exports and review |
 | [STATUS.md](STATUS.md) | Persistent progress and next action |
-| [docs/CLI_RESUME.md](docs/CLI_RESUME.md) | Limits, resume commands and delayed batch launcher |
+| [docs/CLI_RESUME.md](docs/CLI_RESUME.md) | Start the automatic batch runner and understand limit recovery |
 | [docs/PROVENANCE.md](docs/PROVENANCE.md) | Origins, rights and scope |
 
 The public kit is a curated snapshot with fresh history. It contains no original account credentials, chat history, personal gift text, downloaded engine, or model cache.

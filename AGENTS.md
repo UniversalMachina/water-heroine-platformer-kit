@@ -2,7 +2,7 @@
 
 Read STATUS.md first and use relative paths. Work one small asset or implementation batch at a time; save progress immediately after each completed file. Never rely on the previous account's chat history.
 
-Mandatory production gates are in docs/PRODUCTION_GATES.md. Read them before generating anything. A motion reference must be inspected and used as the pose/timing guide, not merely mentioned. Passing a gate means saving evidence and correcting defects; it does not require routine user approval. Continue sequentially through the planned queue when authorized, within available usage; the optional launcher deliberately runs one batch per invocation.
+Mandatory production gates are in docs/PRODUCTION_GATES.md. Read them before generating anything. A motion reference must be inspected and used as the pose/timing guide, not merely mentioned. Passing a gate means saving evidence and correcting defects; it does not require routine user approval. Continue sequentially through the planned queue when authorized, within available usage. Under tools/auto_assets.py, complete one checkpointed batch and return the requested structured result; the runner starts the next batch or waits on a reported usage limit. The optional PowerShell one-shot launcher still runs only one batch.
 
 - Preserve the latest painted heroine and the dark-plum/crimson/orange scene palette. Use docs/CREATIVE_BRIEF.md as the current design authority; older reference details can be superseded there.
 - Whole-body hand-drawn/painted animation at 12 drawings/sec; responsive rendering and physics at 60fps/Hz. No skeletal rig or AI frame interpolation.

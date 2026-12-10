@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {"type": "string", "enum": ["completed_batch", "all_done", "blocked", "usage_limited"]},
+    "summary": {"type": "string"},
+    "retry_at": {"type": ["string", "null"], "description": "Only an explicit service reset time as ISO8601 with timezone; otherwise null. Never guess a local time."}
+  },
+  "required": ["status", "summary", "retry_at"],
+  "additionalProperties": false
+}

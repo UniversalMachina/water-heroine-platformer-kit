@@ -1,43 +1,37 @@
-# Resume on another computer
+# Automatic asset batches and usage-limit recovery
 
-Verified against official documentation on 2026-12-10. Install the current Codex CLI following [the official CLI guide](https://developers.openai.com/codex/cli/), then use `codex login` with the receiving person's own account. Clone the repository, or extract the ZIP and run `git init` in its root. Image-generation availability must be checked in that receiving installation; copying this kit does not install a generator or transfer the original chat.
+The v1.0.2 kit includes a local automatic runner. This is custom project tooling built on [Codex's documented JSON events, structured outputs and resume command](https://developers.openai.com/codex/noninteractive/), not a claim that a chat prompt alone can restart itself.
 
-## What limits mean
+## Start once on the receiving computer
 
-The Plus plan includes Codex CLI access. Current limits depend on model and workload; local and cloud use share an allowance and weekly limits can also apply. Use the usage dashboard or CLI `/status` for the actual reset time. Image generation can consume the allowance faster than text/code work. API-key work uses separately billed API usage. [Official pricing and usage documentation](https://developers.openai.com/codex/pricing/).
-
-The CLI supports resuming saved sessions, but the documented resume command is not a promise to automatically wait through a cap and restart. The provided helper implements one delayed launch at a timestamp YOU choose after checking the reset time. It cannot bypass limits, discover every reset automatically, or guarantee a generator will be available. No scheduler has been installed on either computer.
-
-## Start a small batch
-
-From the kit root in PowerShell:
+Install Python 3.10+ and the [Codex CLI](https://developers.openai.com/codex/cli/). Sign in using the receiving person's own account. Clone the kit, or extract its ZIP and run `git init` in the extracted folder. From that folder:
 
 ```powershell
 codex login
-.\tools\run-next.ps1 -DryRun
-.\tools\run-next.ps1
+python tools/auto_assets.py --dry-run
+python tools/auto_assets.py
 ```
 
-The helper uses `codex exec --sandbox workspace-write` and runs one checkpointed batch. It does not disable the sandbox or alter billing. If your shell blocks unsigned local scripts, inspect the file and use your organization's normal script execution policy; the helper does not change it.
+Keep the terminal open and the computer awake. The helper runs sequential small batches from saved project instructions and checkpoints, rather than asking you to restart after every asset. It enforces the mandatory motion-reference and parallax gates through the batch prompt. It cannot supply missing image-generation tools or independently guarantee art quality; a required missing capability is a blocker.
 
-## Start automatically after a known reset
+## What happens at a usage limit
 
-Keep a PowerShell terminal open and the computer awake. Supply a future ISO timestamp with the correct timezone offset; this is an example and must be replaced with YOUR dashboard's reset time:
+When a recognized CLI usage/rate-limit failure occurs, the helper saves the local session ID and waits. It uses a supported, unambiguous reported reset time when available; otherwise it periodically retries with a bounded delay. It then resumes that exact local session, or starts from the project checkpoint if the limit occurred before a session was created. A structured batch report can also signal an explicit image-tool usage limit, even when the surrounding CLI turn succeeded.
 
-```powershell
-.\tools\run-next.ps1 -NotBefore '2026-12-11T10:30:00-05:00'
-```
+The runner continues to the next batch after a successful checkpoint. It stops when the planned queue is complete, a real blocker is reported, a non-limit error needs attention, no progress is made, or its configured batch/wait safety limit is reached. It never changes accounts, switches to paid API billing, disables the sandbox, or bypasses a service limit. Error formats can change: unknown errors stop with diagnostics rather than being retried blindly.
 
-This waits locally and launches once. Ctrl+C cancels. If the account is still limited or another error occurs, it exits rather than retrying indefinitely. It is not a service: closing the terminal, logging out, or shutting down interrupts it. A sleeping machine will not launch until it wakes. The local exclusive lock prevents two helper instances from running on this kit at once.
+Defaults are **50 successful batches** and **24 cumulative hours waiting on limits**, tracked across restarts. Unknown reset times use a 30-minute retry interval. Use `--max-batches` and `--max-wait-hours` to choose different bounds. After a blocker or exhausted bound, fix the cause (or increase the bound), then explicitly add `--retry-stopped`; relaunching alone will not silently clear it. A completed queue stays stopped. Use `python tools/auto_assets.py --help` for options. Local execution state and logs live under ignored `.local/`; do not publish them. Only one runner may work on this folder at a time.
 
-## Continue the exact local session
+## Interruptions and limitations
 
-For a session saved on this computer/account, use its explicit UUID:
+Ctrl+C stops the runner. If it is closed or the computer restarts, run the same command again to continue from its saved local state and project checkpoints. A sleeping/offline machine cannot generate assets; this is not a background service or a wake-up scheduler. Nothing has been installed or started on the other computer remotely.
 
-```powershell
-codex exec resume <SESSION_ID> "Read STATUS.md and continue the next small batch."
-```
+The CLI needs a valid login, installed image tools and sufficient permissions on that machine. Before running, the helper checks `codex login status` for ChatGPT login and rejects the standard API-key environment variables. This does not audit every custom model-provider configuration: use the official ChatGPT-backed provider for the intended subscription workflow. The helper does not change provider/billing settings. An authentication, missing-tool, network or unknown execution error requires attention; the runner does not retry every kind of failure. Usage limits may include a weekly cap, not just a five-hour window. Check the [official usage information](https://developers.openai.com/codex/pricing/) and the receiving account's dashboard. API-key usage is separately billed; the runner does not configure it.
 
-Or supply `-SessionId '<SESSION_ID>'` to the helper, optionally with `-NotBefore`. Explicit IDs avoid accidentally resuming another project's latest chat. [Official noninteractive/resume documentation](https://developers.openai.com/codex/noninteractive/).
+For a different account/computer, copy project files and checkpoints, not `.local/` session state or authentication files. Local session IDs are only meaningful in the installation where they were created. The public package includes no credentials.
 
-For a different computer/account, begin a new session from STATUS.md and the repository files. Do not copy authentication files or assume local session IDs transfer. Frequent file checkpoints are the portable recovery mechanism. Keep logs and local runtime state under ignored `.local/`, and do not upload credentials to this public repository. The helper has been syntax/dry-run tested; it has not been run against a real usage-cap reset or billed generation on the receiving account.
+## Optional one-shot helper
+
+`tools/run-next.ps1` remains available for one batch, either immediately or at an explicitly chosen timestamp. It is not the automatic recovery loop. For ongoing unattended batches use `tools/auto_assets.py` above.
+
+The automatic runner is tested with simulated limit/reset, resume and failure scenarios without spending generation credits. A live five-hour reset and the receiving account's generator access have not been tested. See the release validation for the exact tests performed.
