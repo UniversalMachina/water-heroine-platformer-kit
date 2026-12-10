@@ -25,6 +25,7 @@ To rebuild the still, install Python and run `python -m pip install -r requireme
 | File | Purpose |
 |---|---|
 | [START_HERE.md](START_HERE.md) | Copy-and-paste prompts for another GPT |
+| [docs/PRODUCTION_GATES.md](docs/PRODUCTION_GATES.md) | Mandatory motion-reference, parallax and integration evidence before expansion |
 | [docs/CREATIVE_BRIEF.md](docs/CREATIVE_BRIEF.md) | Character, art direction, world, story and gameplay |
 | [docs/ASSET_QUEUE.md](docs/ASSET_QUEUE.md) | Ordered generation batches and acceptance criteria |
 | [docs/ANIMATION_CONTRACT.md](docs/ANIMATION_CONTRACT.md) | 12 drawings/sec, registration, exports and review |

@@ -4,7 +4,9 @@ Snapshot: 2026-12-10. Stage: approved static design and separate layers; animati
 
 Completed: `assets/heroine/heroine.png`, three `assets/environment/*.png` layers, `previews/heroine-composed.png`, background and transparent placement overlay. The final still uses actual alpha composition. Heroine occupies approximately 180 of 720 vertical pixels. Godot project is a visual preview only.
 
-Next action: inspect the approved hero and face reference, verify image-generation capability, then create H01, the 8-drawing right-facing run-cycle proof described in docs/ASSET_QUEUE.md. Review a full repeated loop before producing any other animation state.
+Next action: read docs/PRODUCTION_GATES.md, inspect the approved hero/scene and verify reference-guided image-editing capability. Complete P00 (finite game plan/manifest), then R01 (licensed full run reference, source-to-target pose/timing map and inspected reference loop). Only then generate H01 using those reference frames plus the approved heroine. Prove the run in actual separate sunset layers before expanding. Eight drawings is an estimate, not a forced count.
+
+Handoff correction v1.0.1: motion references are mandatory inputs, not optional inspiration. Image-to-image output still needs validation. Separate-layer parallax production, actual scrolling/camera checks and full-game asset planning are explicit gates. No new motion reference or animation has been produced by this documentation correction; work done on another account has not been inspected here.
 
 Known limitations: no finished animation; current background uses mirror repetition rather than artist-authored seamless terrain; no finished combat, enemies, level collision or complete story script. Texture consistency and natural motion remain to be proven across drawings.
 

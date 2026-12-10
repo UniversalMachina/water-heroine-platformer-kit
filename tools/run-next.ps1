@@ -8,7 +8,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $kitRoot = Split-Path -Parent $PSScriptRoot
-$taskPrompt = 'Read AGENTS.md and STATUS.md, then only the next relevant asset queue row. Inspect existing files before regenerating anything. Complete one small next batch with the tools actually available. Save outputs and checkpoint STATUS.md after each asset. If image generation is unavailable, stop and record the blocker. Do not switch to paid API billing, publish, or loop through the entire queue.'
+$taskPrompt = 'Read AGENTS.md, STATUS.md and docs/PRODUCTION_GATES.md, then the next relevant asset queue row and its contracts. Inspect existing files before regenerating anything. Enforce the reference-pose/timing and separate-parallax evidence gates; do not skip them to generate faster. Complete one small next batch with the tools actually available. Save outputs, evidence and checkpoint STATUS.md after each asset. If a required reference, image-generation or review capability is unavailable, stop and record the blocker. Do not switch to paid API billing, publish, or loop through the entire queue in this single invocation.'
 $parsedSession = [Guid]::Empty
 if ($SessionId -and -not [Guid]::TryParseExact($SessionId, 'D', [ref]$parsedSession)) {
     throw 'Use an explicit session UUID from this computer/account, not --last.'
