@@ -1,0 +1,23 @@
+; Portable visual preview. Open with Godot4.5.1; this is not a completed game.
+config_version=5
+
+[application]
+config/name="Water Heroine - Visual Preview"
+run/main_scene="res://game/preview.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/description="A single-pose character and subtly scrolling layered scenery."
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.1882353, 0.1294118, 0.1843137, 1)
+
+[audio]
+driver/enable_input=false

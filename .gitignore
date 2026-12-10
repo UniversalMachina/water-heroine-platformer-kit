@@ -1,0 +1,9 @@
+.godot/
+*.import
+__pycache__/
+.venv/
+.local/
+.env
+.env.*
+*.log
+*.tmp
