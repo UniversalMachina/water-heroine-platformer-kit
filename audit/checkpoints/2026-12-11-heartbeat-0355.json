@@ -1,0 +1,8 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "completed_at": "2026-12-11T03:56:55.503718+00:00",
+  "artifact": "assets/generated/H01/diagnostic-v5-r1/playback-sample-review.json",
+  "accepted": false,
+  "generation_executed": false,
+  "next_action": "Versioned002 support-foot correction from actual guide."
+}

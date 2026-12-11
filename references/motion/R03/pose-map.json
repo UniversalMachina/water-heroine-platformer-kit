@@ -1,0 +1,273 @@
+{
+  "asset_id": "R03",
+  "gate_id": "R01",
+  "status": "accepted",
+  "canvas_size": [
+    512,
+    512
+  ],
+  "pivot": [
+    256,
+    440
+  ],
+  "drawing_fps": 12,
+  "display_scale": 0.5,
+  "source_fps": null,
+  "source_exposures": "unspecified in provided archive and source page",
+  "retiming": "all eight poses in original order, deliberately exposed equally at 12/sec; no claim of original temporal speed",
+  "count_rationale": "eight authored run poses include light and gray leg support and flight; no forced subsampling",
+  "loop_seconds": 0.6666666666666666,
+  "stride_estimate": {
+    "method": "near support x relative to hip between source 1 and 3: (276-262)-(233-263)=44 source px over 2 exposures; factor2 normalization",
+    "canvas_travel_per_drawing": 44,
+    "game_speed_px_s": 264,
+    "game_stride_px": 176,
+    "status": "provisional until final heroine stance tuning"
+  },
+  "frames": [
+    {
+      "source_file": "frames-source/frame_000.png",
+      "source_sha256": "eca2a72582786f7038f6c3dd148cb37920f2d4750d823a1ed30c0971a12af3ed",
+      "source_index": 1,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 0,
+      "target_time_s": 0.0,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "near contact",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        262,
+        302
+      ],
+      "hip_root": [
+        268,
+        324
+      ],
+      "supporting_foot": "near",
+      "source_support_foot": [
+        276,
+        359
+      ],
+      "registered_support_foot": [
+        296,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_000.png"
+    },
+    {
+      "source_file": "frames-source/frame_001.png",
+      "source_sha256": "e6f30b47f25c871d3d39f1f36926702e66b0973ebf434960b3a19586bf9eb70b",
+      "source_index": 2,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 1,
+      "target_time_s": 0.08333333333333333,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "near down/passing",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        265,
+        305
+      ],
+      "hip_root": [
+        274,
+        330
+      ],
+      "supporting_foot": "near",
+      "source_support_foot": [
+        257,
+        359
+      ],
+      "registered_support_foot": [
+        258,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_001.png"
+    },
+    {
+      "source_file": "frames-source/frame_002.png",
+      "source_sha256": "47bd6cc40f7f13072cf2c6da776076d59f7d088b5e11249438fb6b93cda976c5",
+      "source_index": 3,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 2,
+      "target_time_s": 0.16666666666666666,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "near push-off, far knee forward",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        263,
+        300
+      ],
+      "hip_root": [
+        270,
+        320
+      ],
+      "supporting_foot": "near",
+      "source_support_foot": [
+        233,
+        359
+      ],
+      "registered_support_foot": [
+        210,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_002.png"
+    },
+    {
+      "source_file": "frames-source/frame_003.png",
+      "source_sha256": "1242b7c0425f399a9179af41f2df0ef5be3548572b2009fbed971f73d1104665",
+      "source_index": 4,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 3,
+      "target_time_s": 0.25,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "flight far forward",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        261,
+        292
+      ],
+      "hip_root": [
+        266,
+        304
+      ],
+      "supporting_foot": null,
+      "source_support_foot": null,
+      "registered_support_foot": null,
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_003.png"
+    },
+    {
+      "source_file": "frames-source/frame_004.png",
+      "source_sha256": "ddd501aad732e5ba8c2bba9885edd28551c8e75d277cfaf5930766b2b9e451ee",
+      "source_index": 5,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 4,
+      "target_time_s": 0.3333333333333333,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "far contact",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        262,
+        302
+      ],
+      "hip_root": [
+        268,
+        324
+      ],
+      "supporting_foot": "far",
+      "source_support_foot": [
+        285,
+        359
+      ],
+      "registered_support_foot": [
+        314,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_004.png"
+    },
+    {
+      "source_file": "frames-source/frame_005.png",
+      "source_sha256": "3630e19bffeb18361d81379ea796d7d9a983075d59d1e4dad5e0fbc03df8db7a",
+      "source_index": 6,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 5,
+      "target_time_s": 0.4166666666666667,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "far down/passing",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        265,
+        305
+      ],
+      "hip_root": [
+        274,
+        330
+      ],
+      "supporting_foot": "far",
+      "source_support_foot": [
+        257,
+        359
+      ],
+      "registered_support_foot": [
+        258,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_005.png"
+    },
+    {
+      "source_file": "frames-source/frame_006.png",
+      "source_sha256": "d1940c73f3b9bf875b3aef04f4816e8cc39c1b33e9381f4364258f1fbd68f5f5",
+      "source_index": 7,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 6,
+      "target_time_s": 0.5,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "far push-off, near knee forward",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        263,
+        300
+      ],
+      "hip_root": [
+        270,
+        320
+      ],
+      "supporting_foot": "far",
+      "source_support_foot": [
+        230,
+        359
+      ],
+      "registered_support_foot": [
+        204,
+        438
+      ],
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_006.png"
+    },
+    {
+      "source_file": "frames-source/frame_007.png",
+      "source_sha256": "aacbe8bbecc62283b7a6ba4e30acc92014d807a2e51ab4d6bc00e8fc1e1e2783",
+      "source_index": 8,
+      "source_time_s": null,
+      "source_exposure_ms": null,
+      "target_index": 7,
+      "target_time_s": 0.5833333333333334,
+      "target_exposure_ms": 83.33333333333333,
+      "phase": "flight near forward",
+      "near_limb_identity": "light/white foot and hand in original",
+      "far_limb_identity": "gray foot and hand in original",
+      "source_hip": [
+        261,
+        292
+      ],
+      "hip_root": [
+        266,
+        304
+      ],
+      "supporting_foot": null,
+      "source_support_foot": null,
+      "registered_support_foot": null,
+      "intended_travel_canvas_px": 44,
+      "file": "frames/frame_007.png"
+    }
+  ]
+}

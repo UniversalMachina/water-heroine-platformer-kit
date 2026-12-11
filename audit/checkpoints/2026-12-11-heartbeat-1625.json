@@ -1,0 +1,27 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T16:25:31.624Z",
+  "completed_at": "2026-12-11T16:28:05.541051+00:00",
+  "asset": "W01-foreground",
+  "generation_executed": true,
+  "accepted": false,
+  "files": {
+    "assets/generated/W01-foreground/metadata.json": "32a789398f6a56467f4b787bf0f2b55d808f45a6e7a43eaadfb2530f8f7d21b7",
+    "assets/generated/W01-foreground/PROMPT-v1.md": "d0c7dc9cb12fcd93afd798c18d903036f2f42b34cbfb7e75cd6798ef9386b733",
+    "assets/generated/W01-foreground/REVIEW.md": "ca55baeecb803c7526c7c06151218aeee3c5845ed19a3ce3109497b687c04a2b",
+    "assets/generated/W01-foreground/source/foreground-v1.png": "6bf700390e684632a6f492edea27c21f470aaaaa751959f50bd80e2242068242",
+    "assets/generated/W01-foreground/frames/foreground-v1.png": "b06b4fa8848a3812afff2123c850cf8302fe6fa397b60c3432d54f798cbe6d30",
+    "assets/generated/W01-foreground/audit-v1/close-white.png": "282eba166d2400c7837ce5727af8bb4adcccf9820a9651220f903bcf9cb63450",
+    "assets/generated/W01-foreground/audit-v1/scene-2560.png": "d12aabcf0a16deb08935d7264dc29a66b6b205aa6124be6001e12c67d5499409",
+    "assets/generated/W01-foreground/audit-v1/scene-1280.png": "cb8c19659c294ff25de20b2de9f80a2a6cf21b1d71a6e92ea44c14ff752e80cd",
+    "assets/generated/W01-foreground/audit-v1/scene-0000.png": "ec6d9bec0e732cd85352abcd21d20e2e4b575ae2723a734cfd6dcc9700482303",
+    "assets/generated/W01-foreground/audit-v1/alpha-white.png": "1ab62d562452574a2cbe4054eb58f08a07607aafe2dd2a810634fb7090f80ff3",
+    "assets/generated/W01-foreground/audit-v1/scene-1920.png": "46fa9129a21d14cc756cb5cf2ef7b99d1eec566f76209f0d65986a5031322cf6",
+    "assets/generated/W01-foreground/audit-v1/close-plum.png": "f336f07aa662b92eb5ee1f2b384c4c62b118c45fc799a97c4971fb293c64d166",
+    "assets/generated/W01-foreground/audit-v1/alpha-turquoise.png": "976967dbbd1e9eb53a7915b93f70b0c5f8f1fffda8adaaf22b78b294bf32143c",
+    "assets/generated/W01-foreground/audit-v1/alpha-plum.png": "410e7f878b5b790f3fbcf312c7318888ff8152b5e331658de69165295689cf66",
+    "assets/generated/W01-foreground/audit-v1/close-turquoise.png": "90f83fde3662cb3f9e483b387bf5e86326f546d1de65b4db811c0243f6ee394d",
+    "assets/generated/W01-foreground/audit-v1/scene-0640.png": "4d50dfa6b73269e8666aa40568e690afcddef1709fa7e0ec3adabc970258e0e6"
+  },
+  "next_action": "T00v3 all-five-plane scrolling integration."
+}

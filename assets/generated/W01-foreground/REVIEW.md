@@ -1,0 +1,9 @@
+# W01-foreground — needs-fix / provisional static use
+
+One original independent foreground source generated through built-in imagegen with actual inspected approved middle vegetation and near-layer composition references. Raw2048x768RGBA copied immediately; prompt and reference/source hashes saved. No sky, ground, heroine, UI or sun baked into foreground.
+
+Inspected white/plum/turquoise alpha boards, source-size close edges on white/turquoise, and actual1280x720 five-plane scenes at camera0/1280/2560. Genuine alpha,86.8% fully transparent,28119low-alpha pixels,all perimeter pixels transparent. Source alpha peaks254. No broad exterior haze, white matte or isolated bright edge flecks in reviewed areas. Painterly deep plum/indigo with muted crimson matches sunset. Numerical checks are supporting evidence only.
+
+Export4096x720:three distinct clusters split at entirely transparent columns750/1450, all scaled0.25,placed x80/1640/3370,y560. Roots intentionally extend below screen; leaf tips add sparse bottom-edge depth. No painting, alpha cleanup, mirroring, tiling or nonuniform fitting. First nonzero alpha at649 is29px below floor620, so this fixed-vertical plane cannot cover walkable floor, heroine or attack tells there. z50,factor1.1,no repeat,camera0..2560. Width4096 equals1280+1.1*2560; increased from provisional2560manifest width to cover bounded travel without repetition. Some viewpoints intentionally contain very little foreground.
+
+Static scenes remain legible and saturated. Near and foreground source planes now exist, but T00v2 movies still omit them. Continuous scroll/bounds/reversal and bright-FX review are pending; no native engine acceptance. close-plum and scene0640/1920 exist but not individually inspected. Next: separate T00v3 integration of all five planes plus H01r3, preserving all previous versions; encode and inspect constant12/sec pass and held-pose bounds/reversal path.

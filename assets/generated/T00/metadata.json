@@ -1,0 +1,111 @@
+{
+  "asset_id": "T00",
+  "status": "needs-fix",
+  "type": "external animation mockup; not captured gameplay",
+  "viewport": [
+    1280,
+    720
+  ],
+  "camera_bounds": [
+    0,
+    2560,
+    0,
+    0
+  ],
+  "vertical_camera": "fixed; not used",
+  "heroine_height_approx_px": 180,
+  "heroine": "H01 v3 needs-fix; motion not accepted",
+  "layers": [
+    {
+      "id": "far",
+      "source": "assets/environment/far.png",
+      "source_sha256": "fcadf2831fd16f7e4ebdeb2ddea19f127b8912a8207a0497e685346c87268353",
+      "source_size": [
+        1672,
+        941
+      ],
+      "display_size": [
+        1600,
+        900
+      ],
+      "position": [
+        0,
+        -100
+      ],
+      "z": 0,
+      "parallax_factor": 0.06,
+      "scroll_axis": "x",
+      "repeat_mode": "none",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ],
+      "contact_line": null
+    },
+    {
+      "id": "middle",
+      "source": "assets/environment/middle.png",
+      "source_sha256": "6bc8610ce0c12d8b3cedf41819f95d5ec26293af81986bc444d956000589ec09",
+      "source_size": [
+        1774,
+        887
+      ],
+      "display_size": [
+        1536,
+        768
+      ],
+      "position": [
+        0,
+        -148
+      ],
+      "z": 10,
+      "parallax_factor": 0.25,
+      "scroll_axis": "x",
+      "repeat_mode": "translation; seams under review",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ],
+      "contact_line": null
+    },
+    {
+      "id": "terrain",
+      "source": "assets/environment/ground.png",
+      "source_sha256": "8bad760921c7a9f17ecec707a8cb6e3d99e164f3492a28b2742f7b4e8c6042d9",
+      "source_size": [
+        2172,
+        724
+      ],
+      "display_size": [
+        1152,
+        384
+      ],
+      "position": [
+        0,
+        339.95580110497235
+      ],
+      "z": 30,
+      "parallax_factor": 1.0,
+      "scroll_axis": "x",
+      "repeat_mode": "translation; seams under review",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ],
+      "contact_line": 620
+    }
+  ],
+  "missing": [
+    "independent near scenery",
+    "independent sparse foreground",
+    "artist-authored seamless modular terrain/ends/walls",
+    "accepted reference-driven run",
+    "native integration and bright water-FX readability"
+  ],
+  "coverage_check": {
+    "far_left_at_max": -153.6,
+    "far_right_at_max": 1446.4,
+    "far_opaque": true,
+    "result": "full horizontal and vertical viewport coverage from a single far plate"
+  }
+}

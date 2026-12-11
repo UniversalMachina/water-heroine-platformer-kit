@@ -26,3 +26,37 @@ All rows below are **TODO**. Existing one-pose heroine and three environment lay
 Per-row output: source images, aligned transparent frames, exact prompts, metadata, provenance, contact sheet, silent preview and short review. Do not produce all rows in one expensive batch. A single good run cycle is the gate for further heroine animation.
 
 The dependency gates override the numeric list: P00 -> R01 -> H01 in existing sunset layers -> placeholder slice with terrain/collision, camera and FX anchors -> required hero/FX/enemy states -> remaining regions. Start programming with placeholders alongside early art review; do not wait for all final heroine states to test movement. P00 must schedule these dependencies explicitly.
+
+## Local production status — 2026-12-10 audit
+
+P00: in-progress (GAME_PLAN and finite ASSET_MANIFEST now written). R01: in-progress (licensed source located; map/loop inspection pending). H01: needs-fix (v1/v2 preserved; neither used motion guides). T00: planned (real separate-layer scroll proof). G00: planned (placeholder slice before further regions). All later assets remain planned; generated is not accepted.
+
+The manifest expands each multi-state row into exact deliverables, including H07 hit/death/respawn, six separate water effects, two enemy types, two bosses with tells/attacks/recovery/release, individual regional depth layers and six terrain shapes per region, prop interaction variants, waterfall and ending. Follow GAME_PLAN's dependency order; no region/enemy roster expansion before the slice gate.
+
+Latest checkpoint: P00 accepted; R01 gate uses accepted R03 guide. H01 v5 first-pass sources000–007 saved;003-correction1 arm direction statically corrected; provisional registered loop/alpha/guide exports saved; live normal/quarter/close playback sampled;002-correction1 saved/audited with residual contact error;006-correction1 saved/audited with residual contact error;005 arm identity correction is next,005 identity/twist and006 contact review pending; registration/alpha/temporal audits remain open. Scheduled generations executed at23:55 and00:25 UTC with static inspection evidence. T00 actual three-layer scrolling mockup exists but needs-fix; no completed run or playable slice. App continuation ACTIVE every30 minutes; see STATUS.md.
+
+2026-12-11 05:55 UTC: H01 drawing005-correction1 saved and statically audited; actual guide near/far arm identity restored. Selected002/003/005/006 variants await diagnosticr2; contact/alpha/temporal gates still open. H01/T00 remain needs-fix.
+
+2026-12-11 06:25 UTC: H01 diagnostic-v5-r2 exported and statically reviewed; all8 frames/common scale/metadata/3 alpha sheets/guide comparison/silent movies/contact metrics saved. Playback and moving-ground review next; needs-fix.
+
+2026-12-11 09:25 UTC: H01r2 browser playback sampled, partial coverage recorded; full stance/ground-marker and7→0 review remains open. Next prepare deterministic full-view measurement board before generating another correction.
+
+2026-12-11 09:55 UTC: r2 full-view stance/ground-marker and6→7→0 boards inspected; toe/ankle estimates and guide comparison saved. Next bounded002-correction2 support edit, then006; no gate acceptance.
+
+2026-12-11 10:25 UTC:002-correction2 saved,3-background/game-size audit complete; rear reach improves partially, vertical contact/alpha not solved.006-correction2 next; H01 needs-fix.
+
+2026-12-11 10:55 UTC:006-correction2 saved/audited; static support reach/contact improve. Assemble r3 with selected variants, then actualT00 bounds/seams/reversal review; H01 remains needs-fix.
+
+2026-12-11 11:25 UTC: H01r3 assembled and statically audited; source/512RGBA/60fps encoding verified. Contact/alpha/body variance and actualr3 playback remain open. Next audit actualT00 bounds/seams/reversals before expanding.
+
+2026-12-11 11:55 UTC: actualT00 all8 bounds/seam snapshots and11 movie path samples inspected; missing REVIEW.md created. Coverage/sun checks supported, full motion/joins/depth layers open. Separatev2 with currentH01r3 and bounded-middle comparison next.
+
+2026-12-11 14:55UTC — T00v2 bounded-middle comparison inspected and provisional composition chosen. CurrentH01r3 in separate12/sec constant-pass and camera-only bounds movies; encoding verified, playback pending. Needs-fix.
+
+2026-12-11 15:25UTC — T00v2 actual playback sampled at normal/quarter speed; seam-adjacent snapshots and decoded reversal frames inspected. Evidence saved, needs-fix; next independently generated W01-near.
+
+2026-12-11 15:55UTC — W01-near generated with actual sunset refs, raw/alpha boards/export and static scene audit saved. Provisional needs-fix pending full parallax integration. Next W01-foreground.
+
+2026-12-11 16:25UTC — W01-foreground raw, prompt/ref hashes,4096px export and alpha/static five-plane audit saved. Provisional needs-fix. Next T00v3 full depth scrolling integration.
+
+2026-12-11 16:55UTC — T00v3 five-plane scrolling mockup encoded and sampled; source/timing checks passed, acceptance remains open. Next H01 drawing002 contact correction3.

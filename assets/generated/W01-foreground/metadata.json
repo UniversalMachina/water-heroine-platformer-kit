@@ -1,0 +1,156 @@
+{
+  "asset_id": "W01-foreground",
+  "status": "needs-fix",
+  "created_at": "2026-12-11T16:26:13.627514+00:00",
+  "generator": "built-in imagegen",
+  "actual_references": [
+    {
+      "path": "assets/environment/middle.png",
+      "sha256": "6bc8610ce0c12d8b3cedf41819f95d5ec26293af81986bc444d956000589ec09",
+      "inspected": true
+    },
+    {
+      "path": "assets/generated/W01-near/audit-v1/scene-0000.png",
+      "sha256": "12f2cdfdc3dcfb1c0a5abc8894aec5f4bd5be12847b3cbfd9762c079bfe05666",
+      "inspected": true
+    }
+  ],
+  "planned_contract": {
+    "canvas": [
+      4096,
+      720
+    ],
+    "z": 50,
+    "factor": 1.1,
+    "repeat": "none",
+    "bounds": [
+      0,
+      2560,
+      0,
+      0
+    ],
+    "opaque_region": "below y650; keep floor620 and gameplay unobscured"
+  },
+  "inspection": {
+    "at": "2026-12-11T16:28:05.541051+00:00",
+    "viewed": [
+      "alpha-white.png",
+      "alpha-plum.png",
+      "alpha-turquoise.png",
+      "close-white.png",
+      "close-turquoise.png",
+      "scene-0000.png",
+      "scene-1280.png",
+      "scene-2560.png"
+    ],
+    "findings": [
+      "True alpha;zero perimeter;no broad exterior halo/white fringe/bright flecks in inspected composites.",
+      "Painterly plum/indigo/crimson matches sunset;foreground accents subtle and sparse.",
+      "Export first nonzero row649,29px below floor620; horizontal scrolling cannot cover this floor or heroine.",
+      "Same0.25scale across3clusters;roots intentionally below screen;no mirrored/repeated plants.",
+      "Decorative leaf tips visible near bottom at0/1280/2560; scene remains readable."
+    ],
+    "status": "provisional;needs-fix pending complete scrolling/reversal/FX integration",
+    "unreviewed": [
+      "close-plum.png",
+      "scene-0640.png",
+      "scene-1920.png"
+    ]
+  },
+  "raw": {
+    "path": "assets/generated/W01-foreground/source/foreground-v1.png",
+    "tool_output": "/Users/ericdekryger/.codex/generated_images/01a260b0-eaf0-7d22-b7cb-d67b54ed7b92/exec-3e33aad7-3021-4cfc-be49-97a5faf7d299.png",
+    "sha256": "6bf700390e684632a6f492edea27c21f470aaaaa751959f50bd80e2242068242",
+    "size": [
+      2048,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "zero_fraction": 0.8680311838785807,
+    "low_alpha_1_127": 28119,
+    "opaque_bounds": [
+      23,
+      368,
+      1997,
+      702
+    ],
+    "edge_nonzero": 0
+  },
+  "export": {
+    "path": "assets/generated/W01-foreground/frames/foreground-v1.png",
+    "sha256": "b06b4fa8848a3812afff2123c850cf8302fe6fa397b60c3432d54f798cbe6d30",
+    "size": [
+      4096,
+      720
+    ],
+    "placements": [
+      {
+        "source_rect": [
+          0,
+          0,
+          750,
+          768
+        ],
+        "uniform_scale": 0.25,
+        "rounded_size": [
+          188,
+          192
+        ],
+        "destination": [
+          80,
+          560
+        ]
+      },
+      {
+        "source_rect": [
+          750,
+          0,
+          1450,
+          768
+        ],
+        "uniform_scale": 0.25,
+        "rounded_size": [
+          175,
+          192
+        ],
+        "destination": [
+          1640,
+          560
+        ]
+      },
+      {
+        "source_rect": [
+          1450,
+          0,
+          2048,
+          768
+        ],
+        "uniform_scale": 0.25,
+        "rounded_size": [
+          150,
+          192
+        ],
+        "destination": [
+          3370,
+          560
+        ]
+      }
+    ],
+    "first_nonzero_alpha_y": 649,
+    "z": 50,
+    "factor": 1.1,
+    "repeat": "none",
+    "camera_bounds": [
+      0,
+      2560,
+      0,
+      0
+    ],
+    "method": "Common0.25 scale, clusters split at alpha-zero columns; roots intentionally below screen, bottom-edge decorative tips only; no paint/alpha changes.",
+    "width_rationale": "1280viewport+2560camera*1.1=4096; larger than initial manifest2560 to avoid repetition"
+  }
+}

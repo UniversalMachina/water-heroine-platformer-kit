@@ -1,0 +1,97 @@
+{
+  "source_sha256": "d20d59577854a8250fd4db81601e6922bf3d98f89b692ad841a213b729cc81df",
+  "samples": [
+    {
+      "render_frame": 0,
+      "time_s": 0.0,
+      "camera_x": 0,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0000.png"
+    },
+    {
+      "render_frame": 60,
+      "time_s": 1.0,
+      "camera_x": 0.0,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0060.png"
+    },
+    {
+      "render_frame": 300,
+      "time_s": 5.0,
+      "camera_x": 1279.9999999999998,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0300.png"
+    },
+    {
+      "render_frame": 539,
+      "time_s": 8.983333333333333,
+      "camera_x": 2559.9725845300854,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0539.png"
+    },
+    {
+      "render_frame": 540,
+      "time_s": 9.0,
+      "camera_x": 2560,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0540.png"
+    },
+    {
+      "render_frame": 599,
+      "time_s": 9.983333333333333,
+      "camera_x": 2560,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0599.png"
+    },
+    {
+      "render_frame": 600,
+      "time_s": 10.0,
+      "camera_x": 2560.0,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0600.png"
+    },
+    {
+      "render_frame": 780,
+      "time_s": 13.0,
+      "camera_x": 1769.834793427315,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-0780.png"
+    },
+    {
+      "render_frame": 1079,
+      "time_s": 17.983333333333334,
+      "camera_x": 0.027415469914586765,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-1079.png"
+    },
+    {
+      "render_frame": 1080,
+      "time_s": 18.0,
+      "camera_x": 0,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-1080.png"
+    },
+    {
+      "render_frame": 1199,
+      "time_s": 19.983333333333334,
+      "camera_x": 0,
+      "file": "assets/generated/T00/audit-2026-12-11/decoded-1199.png"
+    }
+  ],
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "duration": "20.000000",
+        "nb_frames": "1200"
+      }
+    ]
+  },
+  "inspection": "all11 discrete samples visually inspected in path-sample-board.png; continuous playback not performed",
+  "saved_snapshots_inspected": [
+    0,
+    575,
+    1151,
+    1152,
+    1153,
+    1920,
+    2559,
+    2560
+  ],
+  "result": "needs-fix"
+}

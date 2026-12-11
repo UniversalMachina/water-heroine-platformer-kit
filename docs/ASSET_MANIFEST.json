@@ -1,0 +1,3771 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "scope": "three short rooms; two regular enemy types; two boss encounters; no inventory/skill tree/moving platforms",
+  "timing_policy": "12 authored drawings/sec; counts provisional until reference review; 60Hz physics",
+  "left_facing_policy": "runtime horizontal mirror provisionally mirrors shoulder/sash; must document and review before acceptance",
+  "assets": [
+    {
+      "id": "P00",
+      "purpose": "Finite plan and manifest",
+      "region": "all",
+      "dependencies": [],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "planning",
+      "size": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/P00",
+        "source": "assets/generated/P00/source",
+        "frames": "assets/generated/P00/frames",
+        "metadata": "assets/generated/P00/metadata.json",
+        "review": "assets/generated/P00/REVIEW.md"
+      },
+      "status": "accepted",
+      "kind": "document"
+    },
+    {
+      "id": "R01",
+      "purpose": "Licensed complete run guide",
+      "region": "all",
+      "dependencies": [
+        "P00"
+      ],
+      "source_reference": [
+        "references/motion/R03/PROVENANCE.md",
+        "references/motion/R03/pose-map.json"
+      ],
+      "layer_or_state": "run guide",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 8,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/R01",
+        "source": "assets/generated/R01/source",
+        "frames": "assets/generated/R01/frames",
+        "metadata": "assets/generated/R01/metadata.json",
+        "review": "assets/generated/R01/REVIEW.md"
+      },
+      "status": "accepted",
+      "kind": "body"
+    },
+    {
+      "id": "H01",
+      "purpose": "Heroine reference-driven run",
+      "region": "all",
+      "dependencies": [
+        "R01"
+      ],
+      "source_reference": [
+        "references/motion/R03/pose-guide-atlas.png",
+        "assets/heroine/heroine.png"
+      ],
+      "layer_or_state": "run",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 8,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H01",
+        "source": "assets/generated/H01/source",
+        "frames": "assets/generated/H01/frames",
+        "metadata": "assets/generated/H01/metadata.json",
+        "review": "assets/generated/H01/REVIEW.md"
+      },
+      "status": "needs-fix",
+      "kind": "body",
+      "progress_note": "r3 assembled latest corrections;8 guide pairs and3 alpha sheets inspected, source/encoding checks pass. Contact002+6,004+3,005-3,006-1canvaspx; alpha/body variance/actualr3 playback open. Next actualT00 full bounds/seam/reversal audit; no expansion."
+    },
+    {
+      "id": "T00",
+      "purpose": "Actual sunset layered scroll test",
+      "region": "sunset",
+      "dependencies": [
+        "H01"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "assembly",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/T00",
+        "source": "assets/generated/T00/source",
+        "frames": "assets/generated/T00/frames",
+        "metadata": "assets/generated/T00/metadata.json",
+        "review": "assets/generated/T00/REVIEW.md"
+      },
+      "status": "needs-fix",
+      "kind": "test",
+      "progress_note": "All five source planes in diagnostic-v3; hashes/12sec timing verified; static bounds and live normal/quarter forward/return playback sampled. Needs-fix:continuous temporal/entry-exit,acceptedH01,modular terrain,FX/native checks."
+    },
+    {
+      "id": "G00",
+      "purpose": "Placeholder playable slice with collision camera FX anchors",
+      "region": "sunset",
+      "dependencies": [
+        "T00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "integration",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/G00",
+        "source": "assets/generated/G00/source",
+        "frames": "assets/generated/G00/frames",
+        "metadata": "assets/generated/G00/metadata.json",
+        "review": "assets/generated/G00/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "test"
+    },
+    {
+      "id": "H02",
+      "purpose": "Heroine idle",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "idle",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H02",
+        "source": "assets/generated/H02/source",
+        "frames": "assets/generated/H02/frames",
+        "metadata": "assets/generated/H02/metadata.json",
+        "review": "assets/generated/H02/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H03",
+      "purpose": "Heroine jump",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "jump",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 9,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H03",
+        "source": "assets/generated/H03/source",
+        "frames": "assets/generated/H03/frames",
+        "metadata": "assets/generated/H03/metadata.json",
+        "review": "assets/generated/H03/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H04",
+      "purpose": "Heroine sword",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "sword",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 7,
+      "exposure_ms": 83.33333333333333,
+      "events": [
+        {
+          "drawing": 2,
+          "event": "sword_active"
+        },
+        {
+          "drawing": 4,
+          "event": "sword_inactive"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H04",
+        "source": "assets/generated/H04/source",
+        "frames": "assets/generated/H04/frames",
+        "metadata": "assets/generated/H04/metadata.json",
+        "review": "assets/generated/H04/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H05",
+      "purpose": "Heroine dash",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "dash",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H05",
+        "source": "assets/generated/H05/source",
+        "frames": "assets/generated/H05/frames",
+        "metadata": "assets/generated/H05/metadata.json",
+        "review": "assets/generated/H05/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H06",
+      "purpose": "Heroine water-leap",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "water-leap",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H06",
+        "source": "assets/generated/H06/source",
+        "frames": "assets/generated/H06/frames",
+        "metadata": "assets/generated/H06/metadata.json",
+        "review": "assets/generated/H06/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H07-hit",
+      "purpose": "Heroine hit",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "hit",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 3,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H07-hit",
+        "source": "assets/generated/H07-hit/source",
+        "frames": "assets/generated/H07-hit/frames",
+        "metadata": "assets/generated/H07-hit/metadata.json",
+        "review": "assets/generated/H07-hit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H07-death",
+      "purpose": "Heroine death",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "death",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H07-death",
+        "source": "assets/generated/H07-death/source",
+        "frames": "assets/generated/H07-death/frames",
+        "metadata": "assets/generated/H07-death/metadata.json",
+        "review": "assets/generated/H07-death/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "H07-respawn",
+      "purpose": "Heroine respawn",
+      "region": "all",
+      "dependencies": [
+        "H01",
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "respawn",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/H07-respawn",
+        "source": "assets/generated/H07-respawn/source",
+        "frames": "assets/generated/H07-respawn/frames",
+        "metadata": "assets/generated/H07-respawn/metadata.json",
+        "review": "assets/generated/H07-respawn/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "F01-arc",
+      "purpose": "Separate water sword arc",
+      "region": "all",
+      "dependencies": [
+        "H04"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "sword arc",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F01-arc",
+        "source": "assets/generated/F01-arc/source",
+        "frames": "assets/generated/F01-arc/frames",
+        "metadata": "assets/generated/F01-arc/metadata.json",
+        "review": "assets/generated/F01-arc/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "F01-impact",
+      "purpose": "Separate water sword impact",
+      "region": "all",
+      "dependencies": [
+        "H04"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "sword impact",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F01-impact",
+        "source": "assets/generated/F01-impact/source",
+        "frames": "assets/generated/F01-impact/frames",
+        "metadata": "assets/generated/F01-impact/metadata.json",
+        "review": "assets/generated/F01-impact/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "F02-wake",
+      "purpose": "Separate water dash wake",
+      "region": "all",
+      "dependencies": [
+        "H05"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "dash wake",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F02-wake",
+        "source": "assets/generated/F02-wake/source",
+        "frames": "assets/generated/F02-wake/frames",
+        "metadata": "assets/generated/F02-wake/metadata.json",
+        "review": "assets/generated/F02-wake/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "F02-burst",
+      "purpose": "Separate water dash burst",
+      "region": "all",
+      "dependencies": [
+        "H05"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "dash burst",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F02-burst",
+        "source": "assets/generated/F02-burst/source",
+        "frames": "assets/generated/F02-burst/frames",
+        "metadata": "assets/generated/F02-burst/metadata.json",
+        "review": "assets/generated/F02-burst/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "F03-column",
+      "purpose": "Separate water leap column",
+      "region": "all",
+      "dependencies": [
+        "H06"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "leap column",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F03-column",
+        "source": "assets/generated/F03-column/source",
+        "frames": "assets/generated/F03-column/frames",
+        "metadata": "assets/generated/F03-column/metadata.json",
+        "review": "assets/generated/F03-column/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "F03-splash",
+      "purpose": "Separate water leap splash",
+      "region": "all",
+      "dependencies": [
+        "H06"
+      ],
+      "source_reference": [
+        "approved palette turquoise/ivory",
+        "body event anchor"
+      ],
+      "layer_or_state": "leap splash",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "anchors": {
+        "attach": [
+          256,
+          256
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/F03-splash",
+        "source": "assets/generated/F03-splash/source",
+        "frames": "assets/generated/F03-splash/frames",
+        "metadata": "assets/generated/F03-splash/metadata.json",
+        "review": "assets/generated/F03-splash/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "E01-idle",
+      "purpose": "Thornling idle",
+      "region": "sunset",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "idle",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E01-idle",
+        "source": "assets/generated/E01-idle/source",
+        "frames": "assets/generated/E01-idle/frames",
+        "metadata": "assets/generated/E01-idle/metadata.json",
+        "review": "assets/generated/E01-idle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E01-move",
+      "purpose": "Thornling move",
+      "region": "sunset",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "move",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E01-move",
+        "source": "assets/generated/E01-move/source",
+        "frames": "assets/generated/E01-move/frames",
+        "metadata": "assets/generated/E01-move/metadata.json",
+        "review": "assets/generated/E01-move/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E01-attack",
+      "purpose": "Thornling attack",
+      "region": "sunset",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "attack",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E01-attack",
+        "source": "assets/generated/E01-attack/source",
+        "frames": "assets/generated/E01-attack/frames",
+        "metadata": "assets/generated/E01-attack/metadata.json",
+        "review": "assets/generated/E01-attack/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E01-hit",
+      "purpose": "Thornling hit",
+      "region": "sunset",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "hit",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 2,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E01-hit",
+        "source": "assets/generated/E01-hit/source",
+        "frames": "assets/generated/E01-hit/frames",
+        "metadata": "assets/generated/E01-hit/metadata.json",
+        "review": "assets/generated/E01-hit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E01-release",
+      "purpose": "Thornling release",
+      "region": "sunset",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "release",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 5,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E01-release",
+        "source": "assets/generated/E01-release/source",
+        "frames": "assets/generated/E01-release/frames",
+        "metadata": "assets/generated/E01-release/metadata.json",
+        "review": "assets/generated/E01-release/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E02-idle",
+      "purpose": "Reed skimmer idle",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "idle",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E02-idle",
+        "source": "assets/generated/E02-idle/source",
+        "frames": "assets/generated/E02-idle/frames",
+        "metadata": "assets/generated/E02-idle/metadata.json",
+        "review": "assets/generated/E02-idle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E02-move",
+      "purpose": "Reed skimmer move",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "move",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E02-move",
+        "source": "assets/generated/E02-move/source",
+        "frames": "assets/generated/E02-move/frames",
+        "metadata": "assets/generated/E02-move/metadata.json",
+        "review": "assets/generated/E02-move/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E02-attack",
+      "purpose": "Reed skimmer attack",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "attack",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E02-attack",
+        "source": "assets/generated/E02-attack/source",
+        "frames": "assets/generated/E02-attack/frames",
+        "metadata": "assets/generated/E02-attack/metadata.json",
+        "review": "assets/generated/E02-attack/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E02-hit",
+      "purpose": "Reed skimmer hit",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "hit",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 2,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E02-hit",
+        "source": "assets/generated/E02-hit/source",
+        "frames": "assets/generated/E02-hit/frames",
+        "metadata": "assets/generated/E02-hit/metadata.json",
+        "review": "assets/generated/E02-hit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "E02-release",
+      "purpose": "Reed skimmer release",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "release",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 5,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/E02-release",
+        "source": "assets/generated/E02-release/source",
+        "frames": "assets/generated/E02-release/frames",
+        "metadata": "assets/generated/E02-release/metadata.json",
+        "review": "assets/generated/E02-release/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-idle",
+      "purpose": "Rootbound Keeper idle",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "idle",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-idle",
+        "source": "assets/generated/B01-idle/source",
+        "frames": "assets/generated/B01-idle/frames",
+        "metadata": "assets/generated/B01-idle/metadata.json",
+        "review": "assets/generated/B01-idle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-tell",
+      "purpose": "Rootbound Keeper tell",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "tell",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-tell",
+        "source": "assets/generated/B01-tell/source",
+        "frames": "assets/generated/B01-tell/frames",
+        "metadata": "assets/generated/B01-tell/metadata.json",
+        "review": "assets/generated/B01-tell/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-slam",
+      "purpose": "Rootbound Keeper slam",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "slam",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-slam",
+        "source": "assets/generated/B01-slam/source",
+        "frames": "assets/generated/B01-slam/frames",
+        "metadata": "assets/generated/B01-slam/metadata.json",
+        "review": "assets/generated/B01-slam/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-recover",
+      "purpose": "Rootbound Keeper recover",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "recover",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-recover",
+        "source": "assets/generated/B01-recover/source",
+        "frames": "assets/generated/B01-recover/frames",
+        "metadata": "assets/generated/B01-recover/metadata.json",
+        "review": "assets/generated/B01-recover/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-hit",
+      "purpose": "Rootbound Keeper hit",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "hit",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 2,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-hit",
+        "source": "assets/generated/B01-hit/source",
+        "frames": "assets/generated/B01-hit/frames",
+        "metadata": "assets/generated/B01-hit/metadata.json",
+        "review": "assets/generated/B01-hit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B01-release",
+      "purpose": "Rootbound Keeper release",
+      "region": "sunset",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "release",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B01-release",
+        "source": "assets/generated/B01-release/source",
+        "frames": "assets/generated/B01-release/frames",
+        "metadata": "assets/generated/B01-release/metadata.json",
+        "review": "assets/generated/B01-release/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-idle",
+      "purpose": "Wellspring Warden idle",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "idle",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-idle",
+        "source": "assets/generated/B02-idle/source",
+        "frames": "assets/generated/B02-idle/frames",
+        "metadata": "assets/generated/B02-idle/metadata.json",
+        "review": "assets/generated/B02-idle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-tell",
+      "purpose": "Wellspring Warden tell",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "tell",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-tell",
+        "source": "assets/generated/B02-tell/source",
+        "frames": "assets/generated/B02-tell/frames",
+        "metadata": "assets/generated/B02-tell/metadata.json",
+        "review": "assets/generated/B02-tell/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-sweep",
+      "purpose": "Wellspring Warden sweep",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "sweep",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-sweep",
+        "source": "assets/generated/B02-sweep/source",
+        "frames": "assets/generated/B02-sweep/frames",
+        "metadata": "assets/generated/B02-sweep/metadata.json",
+        "review": "assets/generated/B02-sweep/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-recover",
+      "purpose": "Wellspring Warden recover",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "recover",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 4,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-recover",
+        "source": "assets/generated/B02-recover/source",
+        "frames": "assets/generated/B02-recover/frames",
+        "metadata": "assets/generated/B02-recover/metadata.json",
+        "review": "assets/generated/B02-recover/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-hit",
+      "purpose": "Wellspring Warden hit",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "hit",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 2,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-hit",
+        "source": "assets/generated/B02-hit/source",
+        "frames": "assets/generated/B02-hit/frames",
+        "metadata": "assets/generated/B02-hit/metadata.json",
+        "review": "assets/generated/B02-hit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "B02-release",
+      "purpose": "Wellspring Warden release",
+      "region": "violet",
+      "dependencies": [
+        "G00",
+        "E01-move"
+      ],
+      "source_reference": [
+        "approved heroine/scene",
+        "licensed action guide required before generation"
+      ],
+      "layer_or_state": "release",
+      "size": [
+        768,
+        768
+      ],
+      "pivot": [
+        384,
+        660
+      ],
+      "anchors": {
+        "root": [
+          384,
+          660
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 8,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 0.5,
+      "outputs": {
+        "root": "assets/generated/B02-release",
+        "source": "assets/generated/B02-release/source",
+        "frames": "assets/generated/B02-release/frames",
+        "metadata": "assets/generated/B02-release/metadata.json",
+        "review": "assets/generated/B02-release/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "body"
+    },
+    {
+      "id": "W01-study",
+      "purpose": "Palette/composition study",
+      "region": "sunset",
+      "dependencies": [
+        "P00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "study",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-study",
+        "source": "assets/generated/W01-study/source",
+        "frames": "assets/generated/W01-study/frames",
+        "metadata": "assets/generated/W01-study/metadata.json",
+        "review": "assets/generated/W01-study/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment"
+    },
+    {
+      "id": "W01-far",
+      "purpose": "Independent far scenery",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved sunset layers"
+      ],
+      "layer_or_state": "far",
+      "size": [
+        2560,
+        1440
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none; bounded coverage",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-far",
+        "source": "assets/generated/W01-far/source",
+        "frames": "assets/generated/W01-far/frames",
+        "metadata": "assets/generated/W01-far/metadata.json",
+        "review": "assets/generated/W01-far/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.06,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W01-middle",
+      "purpose": "Independent middle scenery",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved sunset layers"
+      ],
+      "layer_or_state": "middle",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-middle",
+        "source": "assets/generated/W01-middle/source",
+        "frames": "assets/generated/W01-middle/frames",
+        "metadata": "assets/generated/W01-middle/metadata.json",
+        "review": "assets/generated/W01-middle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.25,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W01-near",
+      "purpose": "Independent near scenery",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "assets/environment/middle.png",
+        "assets/generated/T00/diagnostic-v2/bounded-0000.png"
+      ],
+      "layer_or_state": "near",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none; bounded2560px plane atfactor0.5",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-near",
+        "source": "assets/generated/W01-near/source",
+        "frames": "assets/generated/W01-near/frames",
+        "metadata": "assets/generated/W01-near/metadata.json",
+        "review": "assets/generated/W01-near/REVIEW.md"
+      },
+      "status": "needs-fix",
+      "kind": "environment",
+      "parallax_factor": 0.5,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ],
+      "progress_note": "Raw2048x768RGBA with actual refs; common0.6 three-cluster export2560x720. Alpha/close boards and static0/1280/2560 scenes inspected. Provisional; scroll/reversal/FX checks pending."
+    },
+    {
+      "id": "W01-foreground",
+      "purpose": "Independent foreground scenery",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "assets/environment/middle.png",
+        "assets/generated/W01-near/audit-v1/scene-0000.png"
+      ],
+      "layer_or_state": "foreground",
+      "size": [
+        4096,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none; bounded4096px atfactor1.1",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-foreground",
+        "source": "assets/generated/W01-foreground/source",
+        "frames": "assets/generated/W01-foreground/frames",
+        "metadata": "assets/generated/W01-foreground/metadata.json",
+        "review": "assets/generated/W01-foreground/REVIEW.md"
+      },
+      "status": "needs-fix",
+      "kind": "environment",
+      "parallax_factor": 1.1,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ],
+      "progress_note": "Raw2048x768RGBA, common0.25 sparse-cluster export4096x720. Alpha/close and static five-plane0/1280/2560 scenes inspected; all foreground below649. Pending continuous integration."
+    },
+    {
+      "id": "W01-floor",
+      "purpose": "Walkable terrain floor",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "floor",
+      "size": [
+        1024,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-floor",
+        "source": "assets/generated/W01-floor/source",
+        "frames": "assets/generated/W01-floor/frames",
+        "metadata": "assets/generated/W01-floor/metadata.json",
+        "review": "assets/generated/W01-floor/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W01-left-end",
+      "purpose": "Walkable terrain left-end",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "left-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-left-end",
+        "source": "assets/generated/W01-left-end/source",
+        "frames": "assets/generated/W01-left-end/frames",
+        "metadata": "assets/generated/W01-left-end/metadata.json",
+        "review": "assets/generated/W01-left-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W01-right-end",
+      "purpose": "Walkable terrain right-end",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "right-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-right-end",
+        "source": "assets/generated/W01-right-end/source",
+        "frames": "assets/generated/W01-right-end/frames",
+        "metadata": "assets/generated/W01-right-end/metadata.json",
+        "review": "assets/generated/W01-right-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W01-wall",
+      "purpose": "Walkable terrain wall",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "wall",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-wall",
+        "source": "assets/generated/W01-wall/source",
+        "frames": "assets/generated/W01-wall/frames",
+        "metadata": "assets/generated/W01-wall/metadata.json",
+        "review": "assets/generated/W01-wall/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W01-ledge",
+      "purpose": "Walkable terrain ledge",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "ledge",
+      "size": [
+        512,
+        256
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-ledge",
+        "source": "assets/generated/W01-ledge/source",
+        "frames": "assets/generated/W01-ledge/frames",
+        "metadata": "assets/generated/W01-ledge/metadata.json",
+        "review": "assets/generated/W01-ledge/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W01-transition",
+      "purpose": "Walkable terrain transition",
+      "region": "sunset",
+      "dependencies": [
+        "W01-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "transition",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W01-transition",
+        "source": "assets/generated/W01-transition/source",
+        "frames": "assets/generated/W01-transition/frames",
+        "metadata": "assets/generated/W01-transition/metadata.json",
+        "review": "assets/generated/W01-transition/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-study",
+      "purpose": "Palette/composition study",
+      "region": "emerald",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "study",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-study",
+        "source": "assets/generated/W03-study/source",
+        "frames": "assets/generated/W03-study/frames",
+        "metadata": "assets/generated/W03-study/metadata.json",
+        "review": "assets/generated/W03-study/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment"
+    },
+    {
+      "id": "W03-far",
+      "purpose": "Independent far scenery",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "W03-study"
+      ],
+      "layer_or_state": "far",
+      "size": [
+        2560,
+        1440
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none; bounded coverage",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-far",
+        "source": "assets/generated/W03-far/source",
+        "frames": "assets/generated/W03-far/frames",
+        "metadata": "assets/generated/W03-far/metadata.json",
+        "review": "assets/generated/W03-far/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.06,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W03-middle",
+      "purpose": "Independent middle scenery",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "W03-study"
+      ],
+      "layer_or_state": "middle",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-middle",
+        "source": "assets/generated/W03-middle/source",
+        "frames": "assets/generated/W03-middle/frames",
+        "metadata": "assets/generated/W03-middle/metadata.json",
+        "review": "assets/generated/W03-middle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.25,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W03-near",
+      "purpose": "Independent near scenery",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "W03-study"
+      ],
+      "layer_or_state": "near",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-near",
+        "source": "assets/generated/W03-near/source",
+        "frames": "assets/generated/W03-near/frames",
+        "metadata": "assets/generated/W03-near/metadata.json",
+        "review": "assets/generated/W03-near/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.5,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W03-foreground",
+      "purpose": "Independent foreground scenery",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "W03-study"
+      ],
+      "layer_or_state": "foreground",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-foreground",
+        "source": "assets/generated/W03-foreground/source",
+        "frames": "assets/generated/W03-foreground/frames",
+        "metadata": "assets/generated/W03-foreground/metadata.json",
+        "review": "assets/generated/W03-foreground/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 1.1,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W03-floor",
+      "purpose": "Walkable terrain floor",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "floor",
+      "size": [
+        1024,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-floor",
+        "source": "assets/generated/W03-floor/source",
+        "frames": "assets/generated/W03-floor/frames",
+        "metadata": "assets/generated/W03-floor/metadata.json",
+        "review": "assets/generated/W03-floor/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-left-end",
+      "purpose": "Walkable terrain left-end",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "left-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-left-end",
+        "source": "assets/generated/W03-left-end/source",
+        "frames": "assets/generated/W03-left-end/frames",
+        "metadata": "assets/generated/W03-left-end/metadata.json",
+        "review": "assets/generated/W03-left-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-right-end",
+      "purpose": "Walkable terrain right-end",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "right-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-right-end",
+        "source": "assets/generated/W03-right-end/source",
+        "frames": "assets/generated/W03-right-end/frames",
+        "metadata": "assets/generated/W03-right-end/metadata.json",
+        "review": "assets/generated/W03-right-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-wall",
+      "purpose": "Walkable terrain wall",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "wall",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-wall",
+        "source": "assets/generated/W03-wall/source",
+        "frames": "assets/generated/W03-wall/frames",
+        "metadata": "assets/generated/W03-wall/metadata.json",
+        "review": "assets/generated/W03-wall/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-ledge",
+      "purpose": "Walkable terrain ledge",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "ledge",
+      "size": [
+        512,
+        256
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-ledge",
+        "source": "assets/generated/W03-ledge/source",
+        "frames": "assets/generated/W03-ledge/frames",
+        "metadata": "assets/generated/W03-ledge/metadata.json",
+        "review": "assets/generated/W03-ledge/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W03-transition",
+      "purpose": "Walkable terrain transition",
+      "region": "emerald",
+      "dependencies": [
+        "W03-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "transition",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-transition",
+        "source": "assets/generated/W03-transition/source",
+        "frames": "assets/generated/W03-transition/frames",
+        "metadata": "assets/generated/W03-transition/metadata.json",
+        "review": "assets/generated/W03-transition/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-study",
+      "purpose": "Palette/composition study",
+      "region": "violet",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "study",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-study",
+        "source": "assets/generated/W04-study/source",
+        "frames": "assets/generated/W04-study/frames",
+        "metadata": "assets/generated/W04-study/metadata.json",
+        "review": "assets/generated/W04-study/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment"
+    },
+    {
+      "id": "W04-far",
+      "purpose": "Independent far scenery",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "W04-study"
+      ],
+      "layer_or_state": "far",
+      "size": [
+        2560,
+        1440
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none; bounded coverage",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-far",
+        "source": "assets/generated/W04-far/source",
+        "frames": "assets/generated/W04-far/frames",
+        "metadata": "assets/generated/W04-far/metadata.json",
+        "review": "assets/generated/W04-far/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.06,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W04-middle",
+      "purpose": "Independent middle scenery",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "W04-study"
+      ],
+      "layer_or_state": "middle",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-middle",
+        "source": "assets/generated/W04-middle/source",
+        "frames": "assets/generated/W04-middle/frames",
+        "metadata": "assets/generated/W04-middle/metadata.json",
+        "review": "assets/generated/W04-middle/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.25,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W04-near",
+      "purpose": "Independent near scenery",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "W04-study"
+      ],
+      "layer_or_state": "near",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-near",
+        "source": "assets/generated/W04-near/source",
+        "frames": "assets/generated/W04-near/frames",
+        "metadata": "assets/generated/W04-near/metadata.json",
+        "review": "assets/generated/W04-near/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 0.5,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W04-foreground",
+      "purpose": "Independent foreground scenery",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "W04-study"
+      ],
+      "layer_or_state": "foreground",
+      "size": [
+        2560,
+        720
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchors": {
+        "root": [
+          0,
+          0
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "repeat only after seam review",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-foreground",
+        "source": "assets/generated/W04-foreground/source",
+        "frames": "assets/generated/W04-foreground/frames",
+        "metadata": "assets/generated/W04-foreground/metadata.json",
+        "review": "assets/generated/W04-foreground/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "environment",
+      "parallax_factor": 1.1,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "W04-floor",
+      "purpose": "Walkable terrain floor",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "floor",
+      "size": [
+        1024,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-floor",
+        "source": "assets/generated/W04-floor/source",
+        "frames": "assets/generated/W04-floor/frames",
+        "metadata": "assets/generated/W04-floor/metadata.json",
+        "review": "assets/generated/W04-floor/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-left-end",
+      "purpose": "Walkable terrain left-end",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "left-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-left-end",
+        "source": "assets/generated/W04-left-end/source",
+        "frames": "assets/generated/W04-left-end/frames",
+        "metadata": "assets/generated/W04-left-end/metadata.json",
+        "review": "assets/generated/W04-left-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-right-end",
+      "purpose": "Walkable terrain right-end",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "right-end",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-right-end",
+        "source": "assets/generated/W04-right-end/source",
+        "frames": "assets/generated/W04-right-end/frames",
+        "metadata": "assets/generated/W04-right-end/metadata.json",
+        "review": "assets/generated/W04-right-end/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-wall",
+      "purpose": "Walkable terrain wall",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "wall",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-wall",
+        "source": "assets/generated/W04-wall/source",
+        "frames": "assets/generated/W04-wall/frames",
+        "metadata": "assets/generated/W04-wall/metadata.json",
+        "review": "assets/generated/W04-wall/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-ledge",
+      "purpose": "Walkable terrain ledge",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "ledge",
+      "size": [
+        512,
+        256
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-ledge",
+        "source": "assets/generated/W04-ledge/source",
+        "frames": "assets/generated/W04-ledge/frames",
+        "metadata": "assets/generated/W04-ledge/metadata.json",
+        "review": "assets/generated/W04-ledge/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W04-transition",
+      "purpose": "Walkable terrain transition",
+      "region": "violet",
+      "dependencies": [
+        "W04-study"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "transition",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0,
+        128
+      ],
+      "anchors": {
+        "contact_y": 128
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "floor/wall: reviewed butt join; ends: none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W04-transition",
+        "source": "assets/generated/W04-transition/source",
+        "frames": "assets/generated/W04-transition/frames",
+        "metadata": "assets/generated/W04-transition/metadata.json",
+        "review": "assets/generated/W04-transition/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "terrain"
+    },
+    {
+      "id": "W02-checkpoint-dry",
+      "purpose": "Interaction/prop checkpoint-dry",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "checkpoint-dry",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "interact",
+          "state": "checkpoint-dry"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-checkpoint-dry",
+        "source": "assets/generated/W02-checkpoint-dry/source",
+        "frames": "assets/generated/W02-checkpoint-dry/frames",
+        "metadata": "assets/generated/W02-checkpoint-dry/metadata.json",
+        "review": "assets/generated/W02-checkpoint-dry/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-checkpoint-lit",
+      "purpose": "Interaction/prop checkpoint-lit",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "checkpoint-lit",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "checkpoint_activate",
+          "state": "checkpoint-lit"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-checkpoint-lit",
+        "source": "assets/generated/W02-checkpoint-lit/source",
+        "frames": "assets/generated/W02-checkpoint-lit/frames",
+        "metadata": "assets/generated/W02-checkpoint-lit/metadata.json",
+        "review": "assets/generated/W02-checkpoint-lit/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-spring-sealed",
+      "purpose": "Interaction/prop spring-sealed",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "spring-sealed",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "interact",
+          "state": "spring-sealed"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-spring-sealed",
+        "source": "assets/generated/W02-spring-sealed/source",
+        "frames": "assets/generated/W02-spring-sealed/frames",
+        "metadata": "assets/generated/W02-spring-sealed/metadata.json",
+        "review": "assets/generated/W02-spring-sealed/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-spring-restored",
+      "purpose": "Interaction/prop spring-restored",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "spring-restored",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "interact",
+          "state": "spring-restored"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-spring-restored",
+        "source": "assets/generated/W02-spring-restored/source",
+        "frames": "assets/generated/W02-spring-restored/frames",
+        "metadata": "assets/generated/W02-spring-restored/metadata.json",
+        "review": "assets/generated/W02-spring-restored/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-water-marker",
+      "purpose": "Interaction/prop water-marker",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "water-marker",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-water-marker",
+        "source": "assets/generated/W02-water-marker/source",
+        "frames": "assets/generated/W02-water-marker/frames",
+        "metadata": "assets/generated/W02-water-marker/metadata.json",
+        "review": "assets/generated/W02-water-marker/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-fern",
+      "purpose": "Interaction/prop fern",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "fern",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-fern",
+        "source": "assets/generated/W02-fern/source",
+        "frames": "assets/generated/W02-fern/frames",
+        "metadata": "assets/generated/W02-fern/metadata.json",
+        "review": "assets/generated/W02-fern/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-broadleaf",
+      "purpose": "Interaction/prop broadleaf",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "broadleaf",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-broadleaf",
+        "source": "assets/generated/W02-broadleaf/source",
+        "frames": "assets/generated/W02-broadleaf/frames",
+        "metadata": "assets/generated/W02-broadleaf/metadata.json",
+        "review": "assets/generated/W02-broadleaf/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-rock",
+      "purpose": "Interaction/prop rock",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "rock",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-rock",
+        "source": "assets/generated/W02-rock/source",
+        "frames": "assets/generated/W02-rock/frames",
+        "metadata": "assets/generated/W02-rock/metadata.json",
+        "review": "assets/generated/W02-rock/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-channel-dry",
+      "purpose": "Interaction/prop channel-dry",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "channel-dry",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "interact",
+          "state": "channel-dry"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-channel-dry",
+        "source": "assets/generated/W02-channel-dry/source",
+        "frames": "assets/generated/W02-channel-dry/frames",
+        "metadata": "assets/generated/W02-channel-dry/metadata.json",
+        "review": "assets/generated/W02-channel-dry/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W02-channel-flowing",
+      "purpose": "Interaction/prop channel-flowing",
+      "region": "all",
+      "dependencies": [
+        "G00"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "channel-flowing",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        440
+      ],
+      "anchors": {
+        "root": [
+          256,
+          440
+        ]
+      },
+      "drawing_fps": null,
+      "proposed_drawings": 1,
+      "exposure_ms": null,
+      "events": [
+        {
+          "event": "interact",
+          "state": "channel-flowing"
+        }
+      ],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W02-channel-flowing",
+        "source": "assets/generated/W02-channel-flowing/source",
+        "frames": "assets/generated/W02-channel-flowing/frames",
+        "metadata": "assets/generated/W02-channel-flowing/metadata.json",
+        "review": "assets/generated/W02-channel-flowing/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "prop"
+    },
+    {
+      "id": "W03-waterfall",
+      "purpose": "Independent looping waterfall",
+      "region": "emerald",
+      "dependencies": [
+        "G00",
+        "W03-middle"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "waterfall",
+      "size": [
+        512,
+        1024
+      ],
+      "pivot": [
+        256,
+        0
+      ],
+      "anchors": {
+        "root": [
+          256,
+          0
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": true,
+      "repeat_rule": "authored cycle",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/W03-waterfall",
+        "source": "assets/generated/W03-waterfall/source",
+        "frames": "assets/generated/W03-waterfall/frames",
+        "metadata": "assets/generated/W03-waterfall/metadata.json",
+        "review": "assets/generated/W03-waterfall/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    },
+    {
+      "id": "S01-return",
+      "purpose": "Restoration/return water tableau",
+      "region": "violet",
+      "dependencies": [
+        "B02-release",
+        "W02-spring-restored"
+      ],
+      "source_reference": [
+        "approved scene/palette"
+      ],
+      "layer_or_state": "ending",
+      "size": [
+        1280,
+        720
+      ],
+      "pivot": [
+        640,
+        620
+      ],
+      "anchors": {
+        "root": [
+          640,
+          620
+        ]
+      },
+      "drawing_fps": 12,
+      "proposed_drawings": 6,
+      "exposure_ms": 83.33333333333333,
+      "events": [],
+      "loop": false,
+      "repeat_rule": "none",
+      "game_scale": 1,
+      "outputs": {
+        "root": "assets/generated/S01-return",
+        "source": "assets/generated/S01-return/source",
+        "frames": "assets/generated/S01-return/frames",
+        "metadata": "assets/generated/S01-return/metadata.json",
+        "review": "assets/generated/S01-return/REVIEW.md"
+      },
+      "status": "planned",
+      "kind": "fx"
+    }
+  ]
+}

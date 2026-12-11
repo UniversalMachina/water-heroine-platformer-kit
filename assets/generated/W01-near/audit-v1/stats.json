@@ -1,0 +1,20 @@
+{
+  "size": [
+    2048,
+    768
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "zero_fraction": 0.8459892272949219,
+  "low_alpha_1_127": 39566,
+  "opaque_bounds": [
+    17,
+    405,
+    2016,
+    718
+  ],
+  "edge_nonzero": 0
+}

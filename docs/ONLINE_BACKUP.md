@@ -1,0 +1,11 @@
+# Production snapshot — December 11, 2026
+
+The user explicitly authorized uploading the current production work to the existing public repository, UniversalMachina/water-heroine-platformer-kit. This snapshot includes generated artwork and earlier attempts, run drawings and corrections, separate environment layers, diagnostic movies, exact prompts, actual-reference metadata, production plans, reviews, checkpoints and reproduction tools. Assets marked needs-fix remain unfinished; uploading is not quality acceptance.
+
+Current entry point: STATUS.md. Latest five-plane scene: assets/generated/T00/diagnostic-v3/. Current run: assets/generated/H01/diagnostic-v5-r3/. Sources and earlier revisions remain preserved. Production checkpoints contain historical statements such as “not pushed”; those describe their original checkpoint time.
+
+Excluded from this public snapshot: credentials, environment files, virtual environments, engine caches, local CLI execution/session logs and machine scheduler configuration. Two unused R02 historical reference images remain local because redistribution provenance was missing; see references/motion/R02/PROVENANCE.md. All generated project artwork is included.
+
+The app scheduler remains local to the production computer. Cloning this repository restores project files, not authentication or an installed scheduler. A real usage-limit/reset recovery has not been verified. This upload does not configure future automatic pushes.
+
+Validation for this snapshot: JSON files parsed successfully; no credential-pattern matches found in scanned text files; largest uploaded file is about24MiB. The recovery runner suite ran35 tests:34 passed and one Windows-only test skipped on macOS. Visual acceptance limitations are recorded per asset.

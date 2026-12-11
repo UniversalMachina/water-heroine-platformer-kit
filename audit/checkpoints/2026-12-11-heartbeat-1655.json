@@ -1,0 +1,26 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T16:55:32.213Z",
+  "completed_at": "2026-12-11T16:58:12.164325+00:00",
+  "asset": "T00 diagnostic-v3",
+  "generation_executed": false,
+  "accepted": false,
+  "files": {
+    "assets/generated/T00/diagnostic-v3/scroll-1280.png": "a948ee784ced29061a29054f088e708b2cdcca97fa9f70ae537edb2f759b2fe4",
+    "assets/generated/T00/diagnostic-v3/scroll-2560.png": "4bec5578a18048f87625e1e47c975e95ac8f589a2385197abf2e4450eb07c8b2",
+    "assets/generated/T00/diagnostic-v3/scroll-0000.png": "94a7bbd600c2dd6a08cd08b188ad8da463114358dc5244a7253708c4985342cc",
+    "assets/generated/T00/diagnostic-v3/camera-bounds-held-pose.mp4": "ba90940ab97f72545e540ad2653a3030b49898c00e7071bc2a6e764f933cc956",
+    "assets/generated/T00/diagnostic-v3/scroll-1151.png": "347de405fd8f6d7ae8ca9b0a94b19e3ae1640c21e35ca432ffa2870002a94839",
+    "assets/generated/T00/diagnostic-v3/scroll-1153.png": "f781e3e87a15acc174a9d758f5bf34c09e6ac9516ab6a567d1c3ef750a2d9d2a",
+    "assets/generated/T00/diagnostic-v3/scroll-1152.png": "547e8bcb2ee57ed07583f46747deed5994b00cca8267c21f332458ead7635a83",
+    "assets/generated/T00/diagnostic-v3/metadata.json": "f58e0d36a30d51db268691ceb2a2673f0228bcf813e1d28d52fcb9845079c5c9",
+    "assets/generated/T00/diagnostic-v3/camera-bounds-held-pose.mp4.timeline.json": "00cef81dc1118429042640beae4f329a1fc897068e0021a8b2ed412f34cd09c9",
+    "assets/generated/T00/diagnostic-v3/scroll-0640.png": "1535bd0861fc564d347da8b891c31557d0239e0c5238a4cc91a6f5b9e57e4a81",
+    "assets/generated/T00/diagnostic-v3/REVIEW.md": "7e0a4f8ff106c90b608992dfbeead27d5d701a1ce680a92db677f89fca30bfb9",
+    "assets/generated/T00/diagnostic-v3/constant-264-12fps.mp4": "08540fb51fff4f7dbab4b00634c4327c34716c167db46370a9cc9d0ffd36ae05",
+    "assets/generated/T00/diagnostic-v3/constant-264-12fps.mp4.timeline.json": "c942a64c5351318853d1fa7055aaa12606d2ccc9dd8028efbc9d1417f22d44ef",
+    "assets/generated/T00/diagnostic-v3/scroll-1920.png": "8b08825a4fef7b2e8e564c96ffda4943e4c6354210bc26e51f1cdbfcb3dc6f7b",
+    "assets/generated/T00/diagnostic-v3/playback-sample-review.json": "14712362d5175d72942f67d04aa9c6fbf3bd1485079787a2f3226a8e7fc9d405"
+  },
+  "next_action": "H01 drawing002 correction3, fixed-scale guide/alpha/contact audit."
+}

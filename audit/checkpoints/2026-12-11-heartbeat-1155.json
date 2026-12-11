@@ -1,0 +1,24 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T11:55:27.887Z",
+  "completed_at": "2026-12-11T11:57:39.217987+00:00",
+  "artifact": "assets/generated/T00/audit-2026-12-11",
+  "accepted": false,
+  "generation_executed": false,
+  "files": {
+    "assets/generated/T00/audit-2026-12-11/decoded-1080.png": "465464a05fda1fd1537fce611e7659955243717d244a62a04a1f7615884e950d",
+    "assets/generated/T00/audit-2026-12-11/decoded-0599.png": "06bec651e98655802e83d0383c177d008b8b54539859fd72073b3ffbb475be97",
+    "assets/generated/T00/audit-2026-12-11/decoded-0000.png": "b3d2d319087fb032f80886cfccad5967700eecef906d2b4ae6c232f333afd09a",
+    "assets/generated/T00/audit-2026-12-11/decoded-1079.png": "42876cd255f944c443e875d0f2e620fa00c978c42b155565e51eb82ad4f245d3",
+    "assets/generated/T00/audit-2026-12-11/decoded-0600.png": "b8a3f83761cd16f08064f92adc34eee12d7424baf58596204b305c2e8ab3bc09",
+    "assets/generated/T00/audit-2026-12-11/decoded-0060.png": "fd72e85b73e2bc58ec75bc89c30548ecc0cb2152c1cabd48624ca3269de14922",
+    "assets/generated/T00/audit-2026-12-11/decoded-0539.png": "8cf7fc572a41ffcdc67ca057c6da7dda4c452972d3fd37e05448e2ddcbbce600",
+    "assets/generated/T00/audit-2026-12-11/decoded-0300.png": "2fcf799dd06f7b5a343b890c712ea98c8e1f065b156679940ad64717d98a5164",
+    "assets/generated/T00/audit-2026-12-11/decoded-1199.png": "909227b700176eed720cff9b334b8897b8d21456e5a6c6ccc36d579694106799",
+    "assets/generated/T00/audit-2026-12-11/movie-samples.json": "3926e937e5b999ea047821980c67223e85f53cfa7939cd4d6aa9a3e79ac098b9",
+    "assets/generated/T00/audit-2026-12-11/decoded-0540.png": "fa41e3451e311cffcfc72d68d21056eb2477d40c55a4a4303f7d3c8a421ca7e5",
+    "assets/generated/T00/audit-2026-12-11/decoded-0780.png": "e87560dedd47925d56b81be34202f61b48ba01f0f6ae9dddc8272b6c32b71caf",
+    "assets/generated/T00/audit-2026-12-11/path-sample-board.png": "4f6c7d3b43730b899d9c2ff9bb8e0b093096e55b5213f9a6c2fccc07ad9538bc"
+  },
+  "next_action": "SeparateT00v2 current-run assembly and bounded-middle comparison."
+}

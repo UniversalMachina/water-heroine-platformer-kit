@@ -1,0 +1,18 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T15:25:30.646Z",
+  "completed_at": "2026-12-11T15:27:30.711429+00:00",
+  "accepted": false,
+  "generation_executed": false,
+  "evidence": "assets/generated/T00/diagnostic-v2/playback-sample-review.json",
+  "files": {
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-1079.png": "0fe51fa4d00ae6568e7560c2f6371e95f4c96adb8bac3135be70f93398d93798",
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-0601.png": "cede165a3967fb82f98848d24a3413a2b565d17b4e254b2c144256de45435702",
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-0600.png": "0eb5f7904a38320df468ba38ef370ac4737f6179e40f5f754c61760a8d4530d5",
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-0599.png": "50779a1407e5d6992b7e80194f164e9d7d4f95082760b16c7db477952e6c4271",
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-1080.png": "3bb514a030a48badd15419a84d8c41c18ea97a9720792b8a650a5df1c7021dec",
+    "assets/generated/T00/diagnostic-v2/playback-audit/bound-frame-0539.png": "07af0cb35827d8418d0414f34429b46ca0176bbb7c46489bb8abeacd59ef27dc",
+    "assets/generated/T00/diagnostic-v2/playback-audit/reversal-board.png": "d75d72492634f498d37786407aba5e416d4e33caefacccda1b03ad4ac87d714e"
+  },
+  "next_action": "Generate and audit independent W01-near."
+}

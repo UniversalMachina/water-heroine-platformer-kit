@@ -1,0 +1,159 @@
+{
+  "asset_id": "W01-near",
+  "status": "needs-fix",
+  "created_at": "2026-12-11T15:56:20.398068+00:00",
+  "generator": "built-in imagegen",
+  "actual_references": [
+    {
+      "path": "assets/environment/middle.png",
+      "sha256": "6bc8610ce0c12d8b3cedf41819f95d5ec26293af81986bc444d956000589ec09",
+      "inspected": true
+    },
+    {
+      "path": "assets/generated/T00/diagnostic-v2/bounded-0000.png",
+      "sha256": "fc58d2e0e54771dd62c1aaed64363f3f4c5fe05b62546ec6d7c1a3dcb93fb0ca",
+      "inspected": true
+    }
+  ],
+  "intent": "independent sparse near undergrowth; no sky/heroine/terrain baked in",
+  "palette_study": "Existing approved sunset composition and T00v2 bounded comparison reused; no new regional palette introduced.",
+  "planned_contract": {
+    "canvas": [
+      2560,
+      720
+    ],
+    "z": 20,
+    "parallax_factor": 0.5,
+    "repeat": "none; bounded",
+    "camera_bounds": [
+      0,
+      2560,
+      0,
+      0
+    ],
+    "baseline": 620
+  },
+  "inspection": {
+    "at": "2026-12-11T15:58:22.170403+00:00",
+    "viewed": [
+      "alpha-white.png",
+      "alpha-plum.png",
+      "alpha-turquoise.png",
+      "close-white.png",
+      "close-turquoise.png",
+      "scene-0000.png",
+      "scene-1280.png",
+      "scene-2560.png"
+    ],
+    "result": "provisional static use; needs-fix until scrolling integration",
+    "findings": [
+      "Genuine alpha;84.6% fully transparent;all source perimeter pixels transparent.",
+      "Initial tool preview suggested haze, but actual RGBA composites show no diffuse exterior halo, white matte or bright speckles in inspected edges.",
+      "Palette matches plum/indigo with muted warm rim light. Broad leaf shapes read at game scale.",
+      "Source tallest cluster exceeds requested low proportion; common0.6 export scale gives about188px tallest foliage.",
+      "Three clusters separated through zero-alpha columns; no unique landmark repeat. Bases have straight horizontal cut and must remain behind terrain at620.",
+      "Heroine and floor readable at inspected camera0/1280/2560."
+    ],
+    "open": [
+      "continuous scrolling and reversal test with near layer",
+      "remaining full-size640/1920 snapshots",
+      "foreground plane",
+      "bright water-FX readability",
+      "native integration"
+    ]
+  },
+  "raw": {
+    "path": "assets/generated/W01-near/source/near-v1.png",
+    "tool_output": "/Users/ericdekryger/.codex/generated_images/01a260b0-eaf0-7d22-b7cb-d67b54ed7b92/exec-8ad556c9-afdb-47a3-9083-50de371f600f.png",
+    "sha256": "7da43242fcbddc9f706e0c8eb99840aa3f344bba0e90bb76e65a4e9389d5134f",
+    "size": [
+      2048,
+      768
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "zero_fraction": 0.8459892272949219,
+    "low_alpha_1_127": 39566,
+    "opaque_bounds": [
+      17,
+      405,
+      2016,
+      718
+    ],
+    "edge_nonzero": 0
+  },
+  "export": {
+    "path": "assets/generated/W01-near/frames/near-v1.png",
+    "size": [
+      2560,
+      720
+    ],
+    "placements": [
+      {
+        "source_rect": [
+          0,
+          0,
+          800,
+          768
+        ],
+        "uniform_scale": 0.6,
+        "rounded_size": [
+          480,
+          461
+        ],
+        "destination": [
+          40,
+          189
+        ]
+      },
+      {
+        "source_rect": [
+          800,
+          0,
+          1360,
+          768
+        ],
+        "uniform_scale": 0.6,
+        "rounded_size": [
+          336,
+          461
+        ],
+        "destination": [
+          1050,
+          189
+        ]
+      },
+      {
+        "source_rect": [
+          1360,
+          0,
+          2048,
+          768
+        ],
+        "uniform_scale": 0.6,
+        "rounded_size": [
+          413,
+          461
+        ],
+        "destination": [
+          2090,
+          189
+        ]
+      }
+    ],
+    "method": "Three source clusters divided at entirely transparent columns; common0.6 uniform scale; positioned separately along baseline620. No paint/alpha edits.",
+    "z": 20,
+    "factor": 0.5,
+    "repeat": "none",
+    "camera_bounds": [
+      0,
+      2560,
+      0,
+      0
+    ],
+    "sha256": "de683372e52ff2c0695e76d6e071441d9b10836b2bc6ebd72b5dd8ab7c7a0c87"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "needs-fix",
+  "source_movie": "assets/generated/H01/diagnostic-v5-r2/loop-ground-264.mp4",
+  "source_sha256": "8203439f22fe6f428b6dd51220517737e847dcd07c30d220c5fe5b0d7620abdf",
+  "decoder": "ffmpeg select exact decoded frame numbers; no interpolation",
+  "frames": [
+    {
+      "drawing": 0,
+      "render_frame": 0,
+      "time_s": 0.0,
+      "decoded": "decoded-000.png",
+      "tracked_marker_initial_x": 660,
+      "tracked_marker_screen_x": 660.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    },
+    {
+      "drawing": 1,
+      "render_frame": 5,
+      "time_s": 0.08333333333333333,
+      "decoded": "decoded-005.png",
+      "tracked_marker_initial_x": 660,
+      "tracked_marker_screen_x": 638.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    },
+    {
+      "drawing": 2,
+      "render_frame": 10,
+      "time_s": 0.16666666666666666,
+      "decoded": "decoded-010.png",
+      "tracked_marker_initial_x": 660,
+      "tracked_marker_screen_x": 616.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    },
+    {
+      "drawing": 4,
+      "render_frame": 20,
+      "time_s": 0.3333333333333333,
+      "decoded": "decoded-020.png",
+      "tracked_marker_initial_x": 748,
+      "tracked_marker_screen_x": 660.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    },
+    {
+      "drawing": 5,
+      "render_frame": 25,
+      "time_s": 0.4166666666666667,
+      "decoded": "decoded-025.png",
+      "tracked_marker_initial_x": 748,
+      "tracked_marker_screen_x": 638.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    },
+    {
+      "drawing": 6,
+      "render_frame": 30,
+      "time_s": 0.5,
+      "decoded": "decoded-030.png",
+      "tracked_marker_initial_x": 748,
+      "tracked_marker_screen_x": 616.0,
+      "crop": [
+        500,
+        390,
+        820,
+        670
+      ],
+      "board_scale": 2
+    }
+  ],
+  "marker_note": "one fixed world marker per stance; origins660 and748 are existing44px-grid markers; cyan marks analytical position without changing video",
+  "full_seam_indices": [
+    6,
+    7,
+    0
+  ],
+  "review_pending": false,
+  "review_status": "inspected; needs-fix"
+}

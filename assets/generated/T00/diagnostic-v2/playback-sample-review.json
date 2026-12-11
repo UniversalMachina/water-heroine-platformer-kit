@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-11T15:27:30.711429+00:00",
+  "browser": "hidden IAB; local review page; muted; closed after sampling",
+  "normal_run": {
+    "observed_state": {
+      "rate": 1,
+      "paused": false,
+      "muted": true,
+      "time": 3.8981
+    },
+    "screenshot_label_camera_x": 1117.6,
+    "note": "Read-state time precedes screenshot; not frame-synchronized."
+  },
+  "quarter_run": {
+    "observed_states": [
+      {
+        "rate": 0.25,
+        "paused": false,
+        "time": 2.0028
+      },
+      {
+        "rate": 0.25,
+        "paused": false,
+        "time": 4.5914
+      }
+    ],
+    "screenshot_camera_x": [
+      532.4,
+      1482.8
+    ]
+  },
+  "bounds": {
+    "rate": 1,
+    "paused": false,
+    "muted": true,
+    "read_times": [
+      0.0188,
+      10.3731
+    ],
+    "screenshot_camera_x": [
+      0,
+      1005.7
+    ],
+    "return_mirror_visible": true
+  },
+  "exact_decoded_bound_frames": [
+    539,
+    599,
+    600,
+    601,
+    1079,
+    1080
+  ],
+  "full_size_seam_snapshots": [
+    "bounded-1151.png",
+    "bounded-1153.png"
+  ],
+  "findings": [
+    "Scene retains saturated palette, single sun, distinct heroine silhouette in inspected moving samples.",
+    "Near and foreground missing; no bright-FX test.",
+    "Reversal samples preserve landscape at bounds; body instantly flips at10seconds and18seconds by diagnostic design, not authored transition.",
+    "No gross blank gaps at sampled terrain crossing; patterned ground still not approved seamless art.",
+    "Run contact and hair/torso variance remain known defects; these sparse samples do not establish foot-slide or temporal acceptance."
+  ],
+  "limits": "Screenshots sample actual playing videos; not continuous observation of every frame. No jitter-free or completed temporal gate claim. No native engine test."
+}

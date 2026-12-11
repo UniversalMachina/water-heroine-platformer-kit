@@ -1,0 +1,211 @@
+{
+  "status": "needs-fix",
+  "type": "external animation mockup",
+  "viewport": [
+    1280,
+    720
+  ],
+  "camera_bounds": [
+    0,
+    2560,
+    0,
+    0
+  ],
+  "floor_y": 620,
+  "layers": [
+    {
+      "id": "far",
+      "source": "assets/environment/far.png",
+      "sha256": "fcadf2831fd16f7e4ebdeb2ddea19f127b8912a8207a0497e685346c87268353",
+      "source_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1600,
+        900
+      ],
+      "position": [
+        0,
+        -100
+      ],
+      "factor": 0.06,
+      "repeat": false,
+      "z": 0,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "middle",
+      "source": "assets/environment/middle.png",
+      "sha256": "6bc8610ce0c12d8b3cedf41819f95d5ec26293af81986bc444d956000589ec09",
+      "source_size": [
+        1774,
+        887
+      ],
+      "size": [
+        1952,
+        976
+      ],
+      "position": [
+        0,
+        -356
+      ],
+      "factor": 0.25,
+      "repeat": false,
+      "z": 10,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "terrain",
+      "source": "assets/environment/ground.png",
+      "sha256": "8bad760921c7a9f17ecec707a8cb6e3d99e164f3492a28b2742f7b4e8c6042d9",
+      "source_size": [
+        2172,
+        724
+      ],
+      "size": [
+        1152,
+        384
+      ],
+      "position": [
+        0,
+        339.95580110497235
+      ],
+      "factor": 1,
+      "repeat": true,
+      "z": 30,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    }
+  ],
+  "body_sources": [
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_000.png",
+      "sha256": "f8efbf592aafb2965f8e51ac2f8fa53c0bb3aaf68066a74905c2fa17326ebc9b"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_001.png",
+      "sha256": "6c93d6881267cfd2f5c670125e245ba4e0a5c0747664ed2d1e4e824ea4a5bf5b"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_002.png",
+      "sha256": "fb0ef7805fdf9f44b310af14b72a06e6ceefc61c14bf5f008d41271bc81f6902"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_003.png",
+      "sha256": "0a805eb4d941b6b8f5e659bfd8b87ebd2639eb16c38efece9a226d98b8e7bbdd"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_004.png",
+      "sha256": "a14cd518a11cbe604a0262432d05ab5f030c8c2db8e8a08f6c966b3bd164e077"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_005.png",
+      "sha256": "6222916b34425f114a63946fd4b4de17c6eb864d9cdd38094aa63042a2c44136"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_006.png",
+      "sha256": "f92151d5f12c8ec73d5acdb429b66b9e74e7c82abf51d7433932171c3f30282d"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r3/frames/frame_007.png",
+      "sha256": "6feb9453892f43733025b9d311dfce97dc91b1e46b81a8e5a0c3bcf70e397e7a"
+    }
+  ],
+  "body_scale": 0.5,
+  "body_pivot": [
+    256,
+    440
+  ],
+  "body_screen_position": [
+    430,
+    620
+  ],
+  "timing": {
+    "constant_pass": "480 render frames at60fps;8seconds;five identical body inputs per drawing;12/sec;264px/s unvalidated",
+    "bounds_pass": "20sec eased camera sweep;held drawing0;not locomotion proof;mirror return diagnostic only"
+  },
+  "missing": [
+    "near",
+    "foreground",
+    "modular terrain",
+    "accepted run",
+    "FX",
+    "native integration"
+  ],
+  "inspection": {
+    "at": "2026-12-11T14:56:02.256049+00:00",
+    "viewed": [
+      "comparison.png",
+      "bounded-0000.png",
+      "bounded-1152.png",
+      "bounded-2560.png",
+      "bounded-1151.png",
+      "bounded-1153.png",
+      "playback-audit/reversal-board.png"
+    ],
+    "decision": "Select bounded middle provisionally for new composition; no middle tiling. Needs-fix overall.",
+    "findings": [
+      "Larger left tree crops above screen but frames rather than covers heroine.",
+      "Right bound keeps a wider central sky opening than repeated option.",
+      "Single sun and saturated plum/crimson palette preserved; heroine remains readable.",
+      "No blank viewport gaps at inspected positions; far opaque; middle32px horizontal margin at maximum bound.",
+      "Terrain repeats remain visible and modular terrain is missing."
+    ],
+    "temporal": "Actual muted normal/quarter run and normal camera return sampled in IAB; exact bounds/reversal decoded frames inspected; continuous temporal acceptance still open. See playback-sample-review.json."
+  },
+  "coverage": {
+    "far_right_at_max": 1446.4,
+    "middle_right_at_max": 1312.0,
+    "middle_bottom": 620,
+    "far_opaque": true
+  },
+  "encoding_verified": {
+    "constant-264-12fps.mp4": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          }
+        ]
+      },
+      "sha256": "06284bb64817b63b45927ddd7760ac7f17e6ac02e802e7312ef1b6b68d64ca04"
+    },
+    "camera-bounds-held-pose.mp4": {
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "60/1",
+            "duration": "20.000000",
+            "nb_frames": "1200"
+          }
+        ]
+      },
+      "sha256": "9e791f2692b6bedcf1bb5509dff7419d18e58353d9d78eef937c70fc8777bb5c"
+    }
+  },
+  "verified_at": "2026-12-11T14:56:51.609378+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "size": [
+    1254,
+    1254
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "border_nonzero": 14,
+  "border_max": 1,
+  "low_alpha_pixels_1_to_8": 21923,
+  "bounds_alpha_16": [
+    119,
+    53,
+    1153,
+    1123
+  ]
+}

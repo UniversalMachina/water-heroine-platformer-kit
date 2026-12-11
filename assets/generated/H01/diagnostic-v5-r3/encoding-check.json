@@ -1,0 +1,30 @@
+{
+  "loop-game.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "duration": "5.333333",
+        "nb_frames": "320"
+      }
+    ]
+  },
+  "loop-close.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 720,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "duration": "5.333333",
+        "nb_frames": "320"
+      }
+    ]
+  }
+}

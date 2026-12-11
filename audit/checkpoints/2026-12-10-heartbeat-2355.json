@@ -1,0 +1,12 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-10T23:55:15.611Z",
+  "completed_at": "2026-12-10T23:58:08.916687+00:00",
+  "source": "assets/generated/H01/source",
+  "drawing": "assets/generated/H01/source/v5/frame_006.png",
+  "generation_tool": "built-in image_gen",
+  "source_sha256": "25b475222c63a065ef681f6a3e8170be484b90683bc6d843925f0007506a018c",
+  "artifact_accepted": false,
+  "live_limit_reset_tested": false,
+  "next_action": "Generate missing007 from inspected R03 guide, then repair/review003/005/006 before assembling run."
+}

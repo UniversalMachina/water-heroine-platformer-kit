@@ -1,0 +1,200 @@
+{
+  "status": "needs-fix",
+  "purpose": "diagnostic only; no native gameplay capture",
+  "scale": 0.3333333333333333,
+  "source_canvas": [
+    1254,
+    1254
+  ],
+  "scaled_canvas": [
+    418,
+    418
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "display_scale": 0.5,
+  "floor_y": 440,
+  "pivot": [
+    256,
+    440
+  ],
+  "registration": "estimated pelvis to R03 hip trajectory shifted(-12,+3); same source scale for every drawing; approximate landmarks +/-15 source px; no silhouette fitting/foot pinning",
+  "drawing_fps": 12,
+  "frames": [
+    {
+      "index": 0,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_000.png",
+      "source": "assets/generated/H01/source/v5/frame_000.png",
+      "sha256": "c5dac2d675c77f0ba7afbb8a527323f29d3e4d75ab1401fae299b4d84558625c",
+      "source_pelvis_estimate": [
+        690,
+        850
+      ],
+      "target_pelvis": [
+        256,
+        327
+      ],
+      "translation": [
+        26,
+        44
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "near contact",
+      "support": "near"
+    },
+    {
+      "index": 1,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_001.png",
+      "source": "assets/generated/H01/source/v5/frame_001.png",
+      "sha256": "1131d0bee0ccb912f1582dc727186d677aeabd156c8a707b6798ea1d60f9785a",
+      "source_pelvis_estimate": [
+        660,
+        880
+      ],
+      "target_pelvis": [
+        262,
+        333
+      ],
+      "translation": [
+        42,
+        40
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "near down/passing",
+      "support": "near"
+    },
+    {
+      "index": 2,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_002.png",
+      "source": "assets/generated/H01/source/v5/frame_002.png",
+      "sha256": "1745203d3dd52613c9922798c37caad660566341de7bd7aafd16f8d85e890bb4",
+      "source_pelvis_estimate": [
+        700,
+        825
+      ],
+      "target_pelvis": [
+        258,
+        323
+      ],
+      "translation": [
+        25,
+        48
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "near push-off, far knee forward",
+      "support": "near"
+    },
+    {
+      "index": 3,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_003.png",
+      "source": "assets/generated/H01/source/v5/frame_003-correction1.png",
+      "sha256": "6201d2cd164f66484bd6dde5311d03a6ba823eae40a0c4f3ef845c8992ee1e1a",
+      "source_pelvis_estimate": [
+        680,
+        825
+      ],
+      "target_pelvis": [
+        254,
+        307
+      ],
+      "translation": [
+        27,
+        32
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "flight far forward",
+      "support": null
+    },
+    {
+      "index": 4,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_004.png",
+      "source": "assets/generated/H01/source/v5/frame_004.png",
+      "sha256": "259f9ecad7c881ddb8cfef8f0e6a6ef6461b9293bcc0d163ee38973392e0db5a",
+      "source_pelvis_estimate": [
+        650,
+        850
+      ],
+      "target_pelvis": [
+        256,
+        327
+      ],
+      "translation": [
+        39,
+        44
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "far contact",
+      "support": "far"
+    },
+    {
+      "index": 5,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_005.png",
+      "source": "assets/generated/H01/source/v5/frame_005.png",
+      "sha256": "d91b9fbd9264e266c9c572603c13909c38a9d22a47c34639a8258ed80ee7ecda",
+      "source_pelvis_estimate": [
+        650,
+        850
+      ],
+      "target_pelvis": [
+        262,
+        333
+      ],
+      "translation": [
+        45,
+        50
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "far down/passing",
+      "support": "far"
+    },
+    {
+      "index": 6,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_006.png",
+      "source": "assets/generated/H01/source/v5/frame_006.png",
+      "sha256": "25b475222c63a065ef681f6a3e8170be484b90683bc6d843925f0007506a018c",
+      "source_pelvis_estimate": [
+        700,
+        825
+      ],
+      "target_pelvis": [
+        258,
+        323
+      ],
+      "translation": [
+        25,
+        48
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "far push-off, near knee forward",
+      "support": "far"
+    },
+    {
+      "index": 7,
+      "file": "assets/generated/H01/diagnostic-v5-r1/frames/frame_007.png",
+      "source": "assets/generated/H01/source/v5/frame_007.png",
+      "sha256": "19de3d7455d9be1c5680ca42ae810bb19ae10b8fbaaaec0fca5f95ce677745b7",
+      "source_pelvis_estimate": [
+        710,
+        850
+      ],
+      "target_pelvis": [
+        254,
+        307
+      ],
+      "translation": [
+        17,
+        24
+      ],
+      "duration_ms": 83.33333333333333,
+      "guide_phase": "flight near forward",
+      "support": null
+    }
+  ],
+  "alpha_cleanup": "none; source alpha preserved",
+  "left_direction": "not exported; asymmetric outfit mirroring unapproved",
+  "playback_inspected": false,
+  "playback_sample_review": "playback-sample-review.json",
+  "playback_coverage": "normal/quarter-speed/close-up live screenshots and exact7,0,2,5; continuous temporal acceptance pending"
+}

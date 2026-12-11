@@ -1,0 +1,9 @@
+# H01 diagnostic v5-r3 — needs-fix
+
+Eight512px RGBA frames use002/006-correction2,003/005-correction1 and original000/001/004/007. Whole-source scale remains1/3 and previous pelvis estimates are retained, with approximately15sourcepx uncertainty. No evidence justifies changing pelvis estimates solely to level soles. Exporter tools/export_run_v5_diagnostic_r3.py refuses overwriting this revision. Sources/prompts/hashes and r1/r2 are preserved; no generation, alpha cleanup, rig or interpolation this batch.
+
+Visually inspected all8 guide/result pairs at game scale and complete white/plum/turquoise sheets. Opposite arm/leg phase is legible;006 contact is materially better and002 rear reach is reduced. Still open:002floor penetration6canvaspx,004penetration3px,005hover3px,006hover1px.000/001contact is on440. Natural bob remains. Hair-size/shape and torso rotation vary, especially004→005 and flight007→000; broad palette remains coherent. No broad white matte or conspicuous fringe on these sheets, but raw low-alpha/gold residue remains uncleaned. Static contact and phase improvements are not final motion approval.
+
+Checked all frame sizes/modes and source hashes. Both silent movies verified as60fps,320frames,5.333333s; game1280x720,close720x720. Five identical input exposures per authored drawing give12drawings/sec, with no generated intermediate poses. Encoded r3 movies have not yet been visually played; do not inherit r2 playback approval. Review page audit/review/h01-v5-r3.html. No native gameplay, transition or full temporal acceptance.
+
+Next inspect existing actualT00 independent-layer test at all saved bounds/seams and forward/reversal portions. Preserve its v3-based historical movie and metadata. Determine concrete coverage/seam repairs and prepare a separate r3-based assembly; near/foreground/modular terrain remain missing. H01 remains needs-fix while this other requested priority is audited; no region/state expansion.

@@ -1,0 +1,143 @@
+{
+  "method": "Opaque alpha>=128 lowest-six-row support silhouette midpoint, visual sanity check required; flight excluded",
+  "source_scale": 0.3333333333333333,
+  "game_display_scale": 0.5,
+  "frames": [
+    {
+      "index": 0,
+      "support": "near",
+      "opaque_bottom_y": 440,
+      "floor_delta_canvas_px": 0,
+      "lowest_six_rows_x_mid": 296.5,
+      "bounds_alpha128": [
+        121,
+        83,
+        355,
+        441
+      ]
+    },
+    {
+      "index": 1,
+      "support": "near",
+      "opaque_bottom_y": 440,
+      "floor_delta_canvas_px": 0,
+      "lowest_six_rows_x_mid": 259.0,
+      "bounds_alpha128": [
+        145,
+        80,
+        362,
+        441
+      ]
+    },
+    {
+      "index": 2,
+      "support": "near",
+      "opaque_bottom_y": 446,
+      "floor_delta_canvas_px": 6,
+      "lowest_six_rows_x_mid": 179.0,
+      "bounds_alpha128": [
+        124,
+        67,
+        349,
+        447
+      ]
+    },
+    {
+      "index": 3,
+      "support": null,
+      "opaque_bottom_y": 405,
+      "floor_delta_canvas_px": null,
+      "lowest_six_rows_x_mid": null,
+      "bounds_alpha128": [
+        67,
+        50,
+        411,
+        406
+      ]
+    },
+    {
+      "index": 4,
+      "support": "far",
+      "opaque_bottom_y": 443,
+      "floor_delta_canvas_px": 3,
+      "lowest_six_rows_x_mid": 304.0,
+      "bounds_alpha128": [
+        114,
+        66,
+        367,
+        444
+      ]
+    },
+    {
+      "index": 5,
+      "support": "far",
+      "opaque_bottom_y": 437,
+      "floor_delta_canvas_px": -3,
+      "lowest_six_rows_x_mid": 250.0,
+      "bounds_alpha128": [
+        168,
+        92,
+        364,
+        438
+      ]
+    },
+    {
+      "index": 6,
+      "support": "far",
+      "opaque_bottom_y": 446,
+      "floor_delta_canvas_px": 6,
+      "lowest_six_rows_x_mid": 179.5,
+      "bounds_alpha128": [
+        119,
+        74,
+        357,
+        447
+      ]
+    },
+    {
+      "index": 7,
+      "support": null,
+      "opaque_bottom_y": 405,
+      "floor_delta_canvas_px": null,
+      "lowest_six_rows_x_mid": null,
+      "bounds_alpha128": [
+        73,
+        46,
+        390,
+        406
+      ]
+    }
+  ],
+  "stance_intervals": [
+    {
+      "from": 0,
+      "to": 1,
+      "sole_proxy_travel_canvas_px": 37.5,
+      "implied_game_speed_px_s": 225.0,
+      "caveat": "sole silhouette midpoint is a diagnostic proxy, not a tracked anatomical contact point; rolling contact changes it"
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "sole_proxy_travel_canvas_px": 80.0,
+      "implied_game_speed_px_s": 480.0,
+      "caveat": "sole silhouette midpoint is a diagnostic proxy, not a tracked anatomical contact point; rolling contact changes it"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "sole_proxy_travel_canvas_px": 54.0,
+      "implied_game_speed_px_s": 324.0,
+      "caveat": "sole silhouette midpoint is a diagnostic proxy, not a tracked anatomical contact point; rolling contact changes it"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "sole_proxy_travel_canvas_px": 70.5,
+      "implied_game_speed_px_s": 423.0,
+      "caveat": "sole silhouette midpoint is a diagnostic proxy, not a tracked anatomical contact point; rolling contact changes it"
+    }
+  ],
+  "guide_proposed_game_speed_px_s": 264,
+  "status": "needs-fix; no constant stride speed validated"
+}

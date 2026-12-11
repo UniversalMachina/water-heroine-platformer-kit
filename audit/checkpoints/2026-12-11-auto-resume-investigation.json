@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-11T05:27:43.061284+00:00",
+  "remote": "origin/main",
+  "remote_and_local_head": "5b5dca0",
+  "upstream_new_commits": 0,
+  "automation_id": "resume-water-heroine-asset-production",
+  "persisted_status": "ACTIVE",
+  "cadence_minutes": 30,
+  "last_completed_batch_utc": "2026-12-11T04:58:16.445190+00:00",
+  "last_completed_batch_toronto": "2026-12-10 23:58:16 EST",
+  "execution_evidence": "audit/checkpoints/2026-12-11-heartbeat-0455.json",
+  "cli_worker_running": false,
+  "live_usage_limit_reset_verified": false,
+  "findings": [
+    "Earlier missed restart predates scheduler installation, per saved local audit.",
+    "Current heartbeat has executed audited generation batches; routine completions used DONT_NOTIFY.",
+    "Generated work is local and unpushed, so GitHub does not reflect asset progress.",
+    "Do not infer a usage-limit recovery or a cause for the earlier two-hour gap from timestamps alone."
+  ]
+}

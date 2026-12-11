@@ -1,0 +1,30 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "initial_trigger": "2026-12-11T12:25:27.831Z",
+  "latest_trigger": "2026-12-11T14:55:30.222Z",
+  "completed_at": "2026-12-11T14:56:51.609378+00:00",
+  "artifact": "assets/generated/T00/diagnostic-v2",
+  "accepted": false,
+  "generation_executed": false,
+  "gap_cause": "unknown; no usage-limit reset inference",
+  "files": {
+    "assets/generated/T00/diagnostic-v2/repeat-2560.png": "e27bdc6785c3704463671ee83dd63eea9f14c57ac207cc7e3fad8239f2c21914",
+    "assets/generated/T00/diagnostic-v2/repeat-0000.png": "c67ef851fc661233c27a07475957b88bd99139bbc0b5438aaed766df199b15c9",
+    "assets/generated/T00/diagnostic-v2/bounded-1153.png": "705e2ee785e446c3ce7fabcdfb5b695bcc2649715d05438d1e3fdd43f826db05",
+    "assets/generated/T00/diagnostic-v2/bounded-1152.png": "2199c8c20788ace59f7a811bb5e152cba69d5fb44eb1ed3112f90fae4bb63389",
+    "assets/generated/T00/diagnostic-v2/camera-bounds-held-pose.mp4": "9e791f2692b6bedcf1bb5509dff7419d18e58353d9d78eef937c70fc8777bb5c",
+    "assets/generated/T00/diagnostic-v2/bounded-1151.png": "f05451a8f73ad091bb1d734acb5fa54d232438dd8287a6398c2007b1fcc02486",
+    "assets/generated/T00/diagnostic-v2/bounded-2560.png": "4ccf57f4c9c64e545ef248234fd353fbe7ea2109d31d954de4f515ffe592b0b5",
+    "assets/generated/T00/diagnostic-v2/bounded-0000.png": "fc58d2e0e54771dd62c1aaed64363f3f4c5fe05b62546ec6d7c1a3dcb93fb0ca",
+    "assets/generated/T00/diagnostic-v2/metadata.json": "f3f7dee404cb7ccf98d564a84b956c219c323d752ae0753bf5acadd61939d57a",
+    "assets/generated/T00/diagnostic-v2/comparison.png": "3c2d6cd5b3a369dd737c592816bdee54a43da03180c000049dbc242869db4d6c",
+    "assets/generated/T00/diagnostic-v2/repeat-1151.png": "fe4930e07c6fea403d5c21963b2bb7671d712d8bdb54275ec0fa96e0acfd6fcc",
+    "assets/generated/T00/diagnostic-v2/camera-bounds-held-pose.mp4.timeline.json": "00cef81dc1118429042640beae4f329a1fc897068e0021a8b2ed412f34cd09c9",
+    "assets/generated/T00/diagnostic-v2/repeat-1153.png": "b1cb0804759fb2311290815e0771a298e1154a6a03d2a4a33318faad19a1f01c",
+    "assets/generated/T00/diagnostic-v2/repeat-1152.png": "872578ea9111cd3d45794efd2f52afb3c367fb5a95d2d76e881cb33038b57b91",
+    "assets/generated/T00/diagnostic-v2/REVIEW.md": "23d3740d97207c439b2f44a0ce6c609ef025e444e99776bdad98d5ada7fcfd63",
+    "assets/generated/T00/diagnostic-v2/constant-264-12fps.mp4": "06284bb64817b63b45927ddd7760ac7f17e6ac02e802e7312ef1b6b68d64ca04",
+    "assets/generated/T00/diagnostic-v2/constant-264-12fps.mp4.timeline.json": "c942a64c5351318853d1fa7055aaa12606d2ccc9dd8028efbc9d1417f22d44ef"
+  },
+  "next_action": "Inspect v2 actual playback and seam-adjacent snapshots, then independent W01-near."
+}

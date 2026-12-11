@@ -1,0 +1,30 @@
+{
+  "source_size": [
+    1254,
+    1254
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "border_nonzero": 0,
+  "border_max": 0,
+  "low_alpha_pixels_1_to_8": 15977,
+  "source_bounds_alpha16": [
+    366,
+    125,
+    958,
+    1165
+  ],
+  "same_registration_support_lower_bounds_alpha128": [
+    223,
+    401,
+    278,
+    438
+  ],
+  "registration_preserved_for_comparison": [
+    45,
+    50
+  ],
+  "status": "needs-fix"
+}

@@ -183,6 +183,9 @@ class ParserAndLaunchTests(unittest.TestCase):
     def test_fake_cmd_npm_shim_without_shell_or_real_codex(self):
         with tempfile.TemporaryDirectory(prefix='fake shim & ') as temporary:
             root=Path(temporary);shim=root/'codex.cmd';shim.write_text('@echo NEVER RUN THIS SHIM\n@rem node_modules\\@openai\\codex\\bin\\codex.js\nexit /b 77\n')
+            # POSIX shutil.which requires the executable bit even for this fake
+            # Windows shim; resolve_codex still invokes its Node target directly.
+            shim.chmod(0o700)
             script=root/'node_modules/@openai/codex/bin/codex.js';script.parent.mkdir(parents=True)
             script.write_text("const fs=require('fs');let text='';process.stdin.on('data',v=>text+=v);process.stdin.on('end',()=>{fs.writeFileSync('seen.json',JSON.stringify({args:process.argv.slice(2),text}));console.log(JSON.stringify({type:'thread.started',thread_id:'fake-only'}));});")
             executable=app.resolve_codex(str(shim));events=[];prompt='Literal quotes " & %PATH% | > must stay stdin'

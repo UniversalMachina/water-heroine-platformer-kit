@@ -7,3 +7,6 @@ __pycache__/
 .env.*
 *.log
 *.tmp
+# Unselected historical reference: redistribution provenance was not saved.
+references/motion/R02/source/
+references/motion/R02/source-contact.jpg

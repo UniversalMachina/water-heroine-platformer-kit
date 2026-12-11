@@ -1,0 +1,29 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T11:25:26.846Z",
+  "completed_at": "2026-12-11T11:26:38.104383+00:00",
+  "artifact": "assets/generated/H01/diagnostic-v5-r3",
+  "accepted": false,
+  "generation_executed": false,
+  "file_hashes": {
+    "assets/generated/H01/diagnostic-v5-r3/encoding-check.json": "8aeedf32cddbf2f193f404cc13d839ac26940af5f5b99e31af7b16a5df87409b",
+    "assets/generated/H01/diagnostic-v5-r3/contact-check.json": "29099b42403b1b2c082dc0c25438581d0e26670239e50f37e1027a17a1189bd4",
+    "assets/generated/H01/diagnostic-v5-r3/loop-close.mp4": "a7c2d61eb176addc574d76bd5fd75e061066db0fefac0b92ff9fb6e4b4425b06",
+    "assets/generated/H01/diagnostic-v5-r3/loop-game.mp4": "b3dc2db16cb0c534287e05f25b11c37b2157f7edac802cd794aea5c44e7fedcd",
+    "assets/generated/H01/diagnostic-v5-r3/guide-comparison.png": "572b3a5b16608d96e558fda9384d62796909e46f8c6c344ac5e55a6afe165f0d",
+    "assets/generated/H01/diagnostic-v5-r3/metadata.json": "b77ceb7dd1f9b2df7ef48d0ba809c973234c44ef827160279eeab5169c94624f",
+    "assets/generated/H01/diagnostic-v5-r3/alpha-white.png": "326a1b2307e43f31e8398ce8da363c6dc35e7b13622e85c4fc40966603da5004",
+    "assets/generated/H01/diagnostic-v5-r3/alpha-turquoise.png": "7902f5b007debf1bbc7a4a3bc7c2067af4c38f420ce667195e9285d9583a378e",
+    "assets/generated/H01/diagnostic-v5-r3/REVIEW.md": "42e18e1d5a36faf415fdabe3fc060353843711f844991bf54702c8d5529d638c",
+    "assets/generated/H01/diagnostic-v5-r3/alpha-plum.png": "2a522cc13df475579f4b09c2a80d37aa074595f4e8fbe6878d75c8002e9de8fe",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_003.png": "0a805eb4d941b6b8f5e659bfd8b87ebd2639eb16c38efece9a226d98b8e7bbdd",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_002.png": "fb0ef7805fdf9f44b310af14b72a06e6ceefc61c14bf5f008d41271bc81f6902",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_000.png": "f8efbf592aafb2965f8e51ac2f8fa53c0bb3aaf68066a74905c2fa17326ebc9b",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_001.png": "6c93d6881267cfd2f5c670125e245ba4e0a5c0747664ed2d1e4e824ea4a5bf5b",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_005.png": "6222916b34425f114a63946fd4b4de17c6eb864d9cdd38094aa63042a2c44136",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_004.png": "a14cd518a11cbe604a0262432d05ab5f030c8c2db8e8a08f6c966b3bd164e077",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_006.png": "f92151d5f12c8ec73d5acdb429b66b9e74e7c82abf51d7433932171c3f30282d",
+    "assets/generated/H01/diagnostic-v5-r3/frames/frame_007.png": "6feb9453892f43733025b9d311dfce97dc91b1e46b81a8e5a0c3bcf70e397e7a"
+  },
+  "next_action": "ActualT00 full bounds/seam/forward-reversal audit; preserve historical outputs."
+}

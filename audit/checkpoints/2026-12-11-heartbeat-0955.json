@@ -1,0 +1,26 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T09:55:25.778Z",
+  "completed_at": "2026-12-11T09:58:01.372718+00:00",
+  "artifact": "assets/generated/H01/diagnostic-v5-r2/stance-audit",
+  "accepted": false,
+  "generation_executed": false,
+  "hashes": {
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-005.png": "f2e93519c04d29057d474ba523c0dc7a10d5d8cbc44d600e9ede4e16abc1ad54",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-010.png": "cf5030267fa9a7ba8c90e403979e89a1831cffce5a7973c9fff3092cb670495a",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/metadata.json": "5aa9d9d96225031a125e60ba5373571a0de9037b64240e3291c6bd0ed9fc992e",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-000.png": "d3b5797b5df1dad19812ba86fa890c707f619cc30089479f634a405e5b1fb7fa",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/stance-landmarks.png": "e23742e94c6ba94eb92331978b1817c2d0427c229ba1654ed7876cc17fb722d6",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/stance-full.png": "9f905251520ec30850eca851f8d5271b3d813ec9f1bd47820042ed8a7ab2d047",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/moving-ground-stance.png": "cbe876da9f1db54a69ed14ebb4b67ae9e99b40f658f67746fb3f64e33734ed83",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-030.png": "dc741a863080c6e3d1daaedc8bd34a85ccfc64e6ebef75019f56e82ba91c0cf5",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-025.png": "93ebbecb5b9104ff94b4a5d403b6cb0e1ae98ea1fd5a7af34ce26bb0b107ae5f",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-035.png": "5e1ca00f4bdcb245aa4554c7543c808254d35ce574b9ca2356b186b1bd22a41f",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/wrap-full.png": "5c7ffdc09f6a38fd387da53fde916b7405462ed3080adf04bff52aaf2a62f45d",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-020.png": "cd1fa271213db4edd3eed467df9dbee7a91aba06f1c08af2d0e30a3b86b28a58",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/REVIEW.md": "751337e93371f10b664efbbd1604e5befd93232f55c6b0ffa54691346c625474",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/decoded-040.png": "6eb181bda20f5dd8a7e3cba6d69a62c13de0c67cc177eedc8a5bad0bf5db06ea",
+    "assets/generated/H01/diagnostic-v5-r2/stance-audit/landmarks.json": "f4daeab61c364a46d1de6c036e5930dc8b1f36f60662cc48f8c4a1ee93776412"
+  },
+  "next_action": "Whole-body002-correction2 with guide-derived support foot target; audit before006."
+}

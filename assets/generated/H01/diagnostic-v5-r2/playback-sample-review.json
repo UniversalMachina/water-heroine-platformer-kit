@@ -1,0 +1,58 @@
+{
+  "initial_trigger": "2026-12-11T06:55:22.133Z",
+  "continued_trigger": "2026-12-11T09:25:25.046Z",
+  "completed_at": "2026-12-11T09:27:02.099946+00:00",
+  "surface": "hidden in-app browser, audit/review/h01-v5-r2.html",
+  "normal": {
+    "rate": 1,
+    "playing": true,
+    "muted": true,
+    "observed_time": 0.3194,
+    "samples": [
+      "flight003",
+      "passing005"
+    ]
+  },
+  "quarter": {
+    "rate": 0.25,
+    "playing": true,
+    "muted": true,
+    "observed_time": 1.2295,
+    "samples": [
+      "push-off006"
+    ]
+  },
+  "close": {
+    "rate": 1,
+    "playing": true,
+    "muted": true,
+    "observed_time": 0.2764,
+    "coverage": "lower-body flight003 screenshot; upper body outside viewport"
+  },
+  "moving_ground": {
+    "speed_game_px_s": 264,
+    "rate": 1,
+    "playing": true,
+    "muted": true,
+    "observed_time": 0.3717,
+    "samples": [
+      "contact004"
+    ],
+    "coverage": "single screenshot sample; full stance slip not visually established"
+  },
+  "exact_browser_drawings": {
+    "fully_visible": [
+      7,
+      2
+    ],
+    "partial_upper_body": [
+      0,
+      1
+    ]
+  },
+  "previous_all_eight_static_review": "diagnostic-v5-r2/REVIEW.md, 06:25 batch",
+  "coverage_limit": "Screenshot samples of live video, not continuous every-frame temporal observation. No full motion approval, full moving-ground review, native integration or transition tests.",
+  "gap_cause": "unknown; do not infer usage-limit reset",
+  "browser_closed": true,
+  "result": "needs-fix"
+}

@@ -1,0 +1,28 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T15:55:31.124Z",
+  "completed_at": "2026-12-11T15:58:22.170403+00:00",
+  "asset": "W01-near",
+  "generation_executed": true,
+  "accepted": false,
+  "files": {
+    "assets/generated/W01-near/metadata.json": "b945cd5e4dab9a910deeaa6b96d7c9eac28f2a1695d4ad67aa6e557058dcda29",
+    "assets/generated/W01-near/PROMPT-v1.md": "c534842cd469cb62a8a6cc870714cdcab2936957c7b99397fbd1b808aa40d390",
+    "assets/generated/W01-near/REVIEW.md": "0110a92122820224ee6d2c1c0ee3a6453bac5cfc648da03ced7e561da3d74700",
+    "assets/generated/W01-near/source/near-v1.png": "7da43242fcbddc9f706e0c8eb99840aa3f344bba0e90bb76e65a4e9389d5134f",
+    "assets/generated/W01-near/frames/near-v1.png": "de683372e52ff2c0695e76d6e071441d9b10836b2bc6ebd72b5dd8ab7c7a0c87",
+    "assets/generated/W01-near/audit-v1/close-white.png": "7032789ec99c399f8e03b385930b4a80b7f33d159ba36bddcc1080ce5b1911ae",
+    "assets/generated/W01-near/audit-v1/scene-2560.png": "2a874496b775d893d32e90db419df0e00fc7b7900be4ed7f12245e4cc583133c",
+    "assets/generated/W01-near/audit-v1/scene-1280.png": "daa4e56e30f8b4cfdb440d74771094f794ea8ccfc3b6e622e81650d613fdc1ef",
+    "assets/generated/W01-near/audit-v1/scene-0000.png": "12f2cdfdc3dcfb1c0a5abc8894aec5f4bd5be12847b3cbfd9762c079bfe05666",
+    "assets/generated/W01-near/audit-v1/alpha-white.png": "89bb67713f88fc750ce601e19ef8e5e8009a0e248c688ae0b95493a8970cb872",
+    "assets/generated/W01-near/audit-v1/scene-1920.png": "a15856093e7ff43fe1350e2540eb13a22b3d3dbe3e778423f091b94e50bedf89",
+    "assets/generated/W01-near/audit-v1/close-plum.png": "1b12d797acc2f853d4e46d4c59b8ecd3652c2c12f7c0b1f688d2a2c4cd3c27de",
+    "assets/generated/W01-near/audit-v1/alpha-turquoise.png": "de0098c066816d1a0d70138121cd0b3f43683dabaadcb7b32c509001f9b0a433",
+    "assets/generated/W01-near/audit-v1/stats.json": "a29a01b79ced2ddeebdd32d4f56f27ace65913828188c8487f761f8294ec75c9",
+    "assets/generated/W01-near/audit-v1/alpha-plum.png": "ced33131912dcd520a51890626f4834b49f53f509af27643a70e331232253b2b",
+    "assets/generated/W01-near/audit-v1/close-turquoise.png": "e7a49c95c507d6e736651ae3b8956ccd6065e1b57744346fb0756c9cf1ebb135",
+    "assets/generated/W01-near/audit-v1/scene-0640.png": "9a47cc1563b793da7a00f4571e34ff2a7dfd4d81bbad0422bae06afa02478cec"
+  },
+  "next_action": "Generate independent sparse W01-foreground, then new T00 complete-depth assembly."
+}

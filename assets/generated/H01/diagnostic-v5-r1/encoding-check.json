@@ -1,0 +1,11 @@
+{
+  "decoded_video_frames": 320,
+  "expected_frames": 320,
+  "fps": 60,
+  "duration_seconds": 5.333333333333333,
+  "audio_streams": 0,
+  "drawing_fps": 12,
+  "exposure_policy": "encoder input uses5 identical RGB buffers per drawing; no interpolation",
+  "playback_review": "pending; file validation and static sheets only",
+  "lossy_decode_identical_groups": 0
+}

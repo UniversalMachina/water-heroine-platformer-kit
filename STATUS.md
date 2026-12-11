@@ -1,15 +1,45 @@
-# Checkpoint
+# Current production checkpoint
 
-Snapshot: 2026-12-10. Stage: approved static design and separate layers; animation production has not begun for this final design.
+Updated2026-12-11 16:55 UTC (2026-12-11 local). Upstreamv1.0.3 /5b5dca0 remains merged locally. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. User authorized a GitHub production backup on December11; see docs/ONLINE_BACKUP.md.
 
-Completed: `assets/heroine/heroine.png`, three `assets/environment/*.png` layers, `previews/heroine-composed.png`, background and transparent placement overlay. The final still uses actual alpha composition. Heroine occupies approximately 180 of 720 vertical pixels. Godot project is a visual preview only.
+## Automatic continuation
 
-Next action: read docs/PRODUCTION_GATES.md, inspect the approved hero/scene and verify reference-guided image-editing capability. Complete P00 (finite game plan/manifest), then R01 (licensed full run reference, source-to-target pose/timing map and inspected reference loop). Only then generate H01 using those reference frames plus the approved heroine. Prove the run in actual separate sunset layers before expanding. Eight drawings is an estimate, not a forced count.
+App heartbeat resume-water-heroine-asset-production is ACTIVE every30 minutes in this chat. Scheduled reference generation and file checkpointing have executed successfully. Computer must stay awake/online and app running. A real usage-limit→reset recovery has not been observed/tested; do not infer one from a time gap. No competing CLI worker is running. Alternative CLI runner is simulation-tested, not started. See docs/AUTO_RESUME_LOCAL.md.
 
-Handoff correction v1.0.1: motion references are mandatory inputs, not optional inspiration. Image-to-image output still needs validation. Separate-layer parallax production, actual scrolling/camera checks and full-game asset planning are explicit gates. No new motion reference or animation has been produced by this documentation correction; work done on another account has not been inspected here.
+## Accepted foundations
 
-Automation update v1.0.3: `python tools/auto_assets.py` runs sequential checkpointed batches with bounded waiting/retries on recognized usage limits. Read docs/CLI_RESUME.md before starting on the receiving computer. Thirty-five simulated recovery tests pass; no live usage reset or asset generation was run for this update. Existing art-production next action above is unchanged.
+Approved heroine and environment originals unchanged. P00 finite GAME_PLAN/86-record manifest accepted. Motion gateR01 uses accepted R03 rgsdevCC0 eight-pose guide, provenance/pose map and reviewed reference loop. HistoricalR01/R02 remain unselected. Cadence12 drawings/sec, no rig/interpolation; complete game scope remains gated behind the reviewed slice.
 
-Known limitations: no finished animation; current background uses mirror repetition rather than artist-authored seamless terrain; no finished combat, enemies, level collision or complete story script. Texture consistency and natural motion remain to be proven across drawings.
+## H01 remains needs-fix
 
-For each batch append: date; asset ID; files saved; exact tools/prompts; tests and visual inspection performed; remaining defects; acceptance status; exact next action. If interrupted, inspect existing files before generating again.
+Raw v5 drawings000–007 exist, plus versioned002-correction1,003-correction1,005-correction1 and006-correction1, plus002/006-correction2. Sources are1254px square. Exact prompts and actual input paths/hashes are retained in H01 metadata. Original003 arm direction was wrong; corrected003 now reverses the arm phase in static review.002/006 corrections shorten rear support reach and lift the heel while preserving opposite limb identities. Selected corrections are recorded in diagnostic_source_overrides for the next diagnostic; existingr2 is frozen.002-correction2 improves rear reach partially (right edge206 versus prior toe estimate191) but retains6px floor penetration and low-alpha residue.
+
+All corrections have visually reviewed guide/color/white-plum-turquoise/game-scale boards in audit-v5.002-correction2 still penetrates the floor by about6 exported pixels;006-correction2 now ends at439 versus floor440 and rear toe205 versus guide207 at unchanged registration; low-alpha residue persists.005 corrected near-arm-back/far-arm-forward identity matches guide statically; unchanged registration leaves~3px hover. Tiny source contour flecks and low-alpha residue still need review. No source/frame is accepted just because generated.
+
+`diagnostic-v5-r1/` contains eight provisional512px exports, registration metadata, contact/alpha/guide sheets, silent60fps game/close movies (12 drawings/sec). Uses corrected003 but original002/006. Same1/3 scale across all sources; approximate pelvis landmarks translated to R03 bob. Live normal/quarter/close playback was visually sampled, exact7→0/2/5 inspected; evidence saved in playback-sample-review.json. Full continuous temporal acceptance, ground-relative travel, transitions and native integration remain open. Do not overwrite r1.
+
+`diagnostic-v5-r2/` now assembles selected002/003/005/006 corrections at the same scale and provisional pelvis estimates. All8 guide pairs and3 alpha sheets visually inspected. Floor offsets000/001=0,002/006=+6,004=+3,005=-3 canvaspx; uneven sole-proxy travel leaves264px/s unvalidated. Game/close movies and moving-ground264px/s mockup saved; actual r2 normal/quarter/close/moving-ground playback has been sampled, with explicitly partial coverage in playback-sample-review.json; full temporal/foot-slip acceptance remains open. See r2/REVIEW.md and contact-diagnostic.json. Review page audit/review/h01-v5-r2.html. No r1 overwrites.
+
+`diagnostic-v5-r3/` is the latest assembled run, using002/006-correction2 and003/005-correction1. All8 guide pairs and3 alpha sheets inspected;512RGBA/source hashes and silent60fps encoding verified. Pelvis estimates unchanged, no foot pinning. Contact offsets002+6,004+3,005-3,006-1canvaspx remain; hair/torso variance and raw edge residue open. R3 movies are encoded but not playback-reviewed. See r3/REVIEW.md and audit/review/h01-v5-r3.html.
+
+## T00 remains needs-fix
+
+Actual separate far/middle/terrain plus v3 heroine scrolling mockup exists: assets/generated/T00/layered-scroll-60fps.mp4 and bound/seam snapshots. Far is a single oversized bounded plate, never a repeated sun. Missing near/foreground, reviewed seamless modular terrain, finalrun/waterFX and native checks. All8 saved bounds/seam snapshots and11 exact decoded forward/stop/reversal/return samples visually reviewed; no gross gaps or repeated sun. Continuous playback/join acceptance remains open. Missing T00/REVIEW.md was created with honest evidence. Historicalv3 body uses distance-driven timing, not12/sec proof. No Godot found on PATH at initial capability check. This is external composition, not gameplay.
+
+T00 diagnostic-v2 now contains currentH01r3, bounded-middle comparison and two silent60fps movies:8sec264px/s at12drawings/sec,20sec camera bounds/reversal with held pose. Comparison and full-size0/1152/2560 snapshots inspected; bounded middle provisionally selected. Encoding/timeline verified; actual muted normal/quarter run and camera-return playback sampled, exact reversal frames inspected. Continuous temporal/stride acceptance remains open. See diagnostic-v2/REVIEW.md and audit/review/t00-v2.html. Historical outputs preserved.
+
+## W01-near provisional
+
+Generated2048x768RGBA near-v1; raw/exact prompt/actual reference hashes preserved. Export2560x720 repacks3clusters at common0.6 scale,baseline620,z20,factor0.5,no repeat. White/plum/turquoise and close edge boards inspected; no broad halo/matte in actual alpha. Static scenes0/1280/2560 inspected, heroine readable. Needs-fix until full scroll/reversal/FX integration; flat bases must stay behind ground. See W01-near/REVIEW.md. Near is no longer missing as a source, but T00v2 movies do not yet include it.
+
+## W01-foreground provisional
+
+Raw2048x768RGBA and independent4096x720 export saved. Three clusters at common0.25scale, first visiblealpha649 below floor620,z50,factor1.1,no repeat. Alpha/close boards and full five-plane static scenes0/1280/2560 inspected; no broad matte/halo, readable heroine/floor. Needs-fix pending continuous integration. See W01-foreground/REVIEW.md. All five depth source planes now exist; T00v2 movies omit near/foreground.
+
+## T00v3 complete depth assembly
+
+All five independent scenery sources plus H01r3 now assembled in diagnostic-v3.8sec constant12/sec run and20sec camera bounds/reversal movies encoded, source hashes/timing verified; static0/640/1920/2560 and actual muted normal/quarter run plus forward/return playback sampled. No gross sampled gaps/repeated sun or foreground floor occlusion. Near/foreground remain provisional; continuous jitter/entry-exit, modular terrain, accepted H01, actual FX and native checks remain open. See diagnostic-v3/REVIEW.md and audit/review/t00-v3.html.
+
+## Exact next action
+
+Repair H01 drawing002's remaining6canvaspx support-foot penetration. Inspect current002-correction2, R03white-guide002 and approved heroine; supply these actual references for a versioned whole-body correction3. Request only rear support ankle/toe raised about18sourcepx while keeping root/body/limb identity/scale/colors fixed; no independent export foot pinning. Save raw/prompt/ref hashes, compare at existing1/3scale and translation(25,48), inspect guide/alpha/game boards. Then address004/005 contact and remaining hair/torso/alpha defects before accepting run. Existing T00v3 is preserved for later refresh; no expansion yet.

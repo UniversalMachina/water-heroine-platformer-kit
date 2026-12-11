@@ -1,0 +1,26 @@
+{
+  "source": "assets/generated/H01/source/v5/frame_007.png",
+  "size": [
+    1254,
+    1254
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "border_nonzero": 17,
+  "border_max": 1,
+  "low_alpha_pixels_1_to_8": 25934,
+  "bounds_alpha_16": [
+    168,
+    66,
+    1121,
+    1148
+  ],
+  "bounds_alpha_128": [
+    169,
+    67,
+    1120,
+    1147
+  ]
+}

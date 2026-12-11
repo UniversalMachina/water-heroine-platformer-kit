@@ -1,0 +1,25 @@
+{
+  "output": "loop-ground-264.mp4",
+  "canvas": [
+    1280,
+    720
+  ],
+  "render_fps": 60,
+  "frame_count": 320,
+  "drawing_index": "floor(render_frame / 5) % 8",
+  "body_canvas_display": [
+    256,
+    256
+  ],
+  "body_position": [
+    512,
+    400
+  ],
+  "floor_y": 620,
+  "marker_spacing_px": 44,
+  "ground_translation_px": "-(render_frame / 60 * 264) modulo 44",
+  "ground_speed_status": "unvalidated guide estimate",
+  "interpolation": "none on body; continuous ground translation",
+  "audio": false,
+  "playback_inspected": false
+}

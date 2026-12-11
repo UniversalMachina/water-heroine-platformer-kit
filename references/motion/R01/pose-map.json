@@ -1,0 +1,380 @@
+{
+  "asset_id": "R01",
+  "status": "needs-fix",
+  "source_sha256": "febd04024567dc9d435ec2bd33c1c2b327219ecbadc57408acb37a91a3b67862",
+  "source_fps": null,
+  "source_exposure_times": "unknown in available source; printed ordered photographs",
+  "retiming": "all ten numbered lateral photos in printed order, equally exposed at 12/sec; original timing unknown, not preserved as a measured rate",
+  "drawing_fps": 12,
+  "cycle_seconds": 0.8333333333333334,
+  "count_rationale": "ten consecutive lateral photos span both alternating support phases and flight-to-flight seam; none omitted to force eight",
+  "canvas_size": [
+    512,
+    512
+  ],
+  "pivot": [
+    256,
+    440
+  ],
+  "display_scale": 0.5,
+  "stride_estimate": {
+    "method": "far stance ball x relative to hip, source frames 3 to 5; approximate manual landmarks",
+    "frame_travel_canvas_px": 56.25,
+    "cycle_travel_canvas_px": 562.5,
+    "game_speed_px_s": 337.5,
+    "uncertainty": "manual landmarks and stylized proportions require tuning against final heroine stance; not original subject speed"
+  },
+  "frames": [
+    {
+      "source_plate_frame": 1,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 0,
+      "target_time_s": 0.0,
+      "duration_ms": 83.33333333333333,
+      "phase": "flight far leg forward",
+      "near_leg": "trailing then recovery",
+      "far_leg": "forward then support",
+      "source_hip": [
+        350,
+        376
+      ],
+      "registered_hip": [
+        256,
+        256.0
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": null,
+      "source_support_ball_x": null,
+      "support_ball_relative_to_hip": null,
+      "source_crop": [
+        40,
+        52,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        101,
+        94
+      ],
+      "file": "frames/frame_000.png"
+    },
+    {
+      "source_plate_frame": 2,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 1,
+      "target_time_s": 0.08333333333333333,
+      "duration_ms": 83.33333333333333,
+      "phase": "descending far leg forward",
+      "near_leg": "trailing then recovery",
+      "far_leg": "forward then support",
+      "source_hip": [
+        1015,
+        370
+      ],
+      "registered_hip": [
+        256,
+        253.0
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": null,
+      "source_support_ball_x": null,
+      "support_ball_relative_to_hip": null,
+      "source_crop": [
+        680,
+        52,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        88,
+        94
+      ],
+      "file": "frames/frame_001.png"
+    },
+    {
+      "source_plate_frame": 3,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 2,
+      "target_time_s": 0.16666666666666666,
+      "duration_ms": 83.33333333333333,
+      "phase": "far contact/down",
+      "near_leg": "trailing then recovery",
+      "far_leg": "forward then support",
+      "source_hip": [
+        1670,
+        365
+      ],
+      "registered_hip": [
+        256,
+        250.5
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "far",
+      "source_support_ball_x": 1805,
+      "support_ball_relative_to_hip": 67.5,
+      "source_crop": [
+        1350,
+        52,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        96,
+        94
+      ],
+      "file": "frames/frame_002.png"
+    },
+    {
+      "source_plate_frame": 4,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 3,
+      "target_time_s": 0.25,
+      "duration_ms": 83.33333333333333,
+      "phase": "far support passing",
+      "near_leg": "trailing then recovery",
+      "far_leg": "forward then support",
+      "source_hip": [
+        2338,
+        388
+      ],
+      "registered_hip": [
+        256,
+        262.0
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "far",
+      "source_support_ball_x": 2340,
+      "support_ball_relative_to_hip": 1.0,
+      "source_crop": [
+        2014,
+        52,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        94,
+        94
+      ],
+      "file": "frames/frame_003.png"
+    },
+    {
+      "source_plate_frame": 5,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 4,
+      "target_time_s": 0.3333333333333333,
+      "duration_ms": 83.33333333333333,
+      "phase": "far push-off; near knee forward",
+      "near_leg": "trailing then recovery",
+      "far_leg": "forward then support",
+      "source_hip": [
+        3000,
+        382
+      ],
+      "registered_hip": [
+        256,
+        259.0
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "far",
+      "source_support_ball_x": 2910,
+      "support_ball_relative_to_hip": -45.0,
+      "source_crop": [
+        2678,
+        52,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        95,
+        94
+      ],
+      "file": "frames/frame_004.png"
+    },
+    {
+      "source_plate_frame": 6,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 5,
+      "target_time_s": 0.4166666666666667,
+      "duration_ms": 83.33333333333333,
+      "phase": "near launch/flight",
+      "near_leg": "forward then support",
+      "far_leg": "trailing then recovery",
+      "source_hip": [
+        350,
+        1205
+      ],
+      "registered_hip": [
+        256,
+        250.5
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "far toe leaving",
+      "source_support_ball_x": 166,
+      "support_ball_relative_to_hip": -92.0,
+      "source_crop": [
+        40,
+        854,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        101,
+        75
+      ],
+      "file": "frames/frame_005.png"
+    },
+    {
+      "source_plate_frame": 7,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 6,
+      "target_time_s": 0.5,
+      "duration_ms": 83.33333333333333,
+      "phase": "descending near leg forward",
+      "near_leg": "forward then support",
+      "far_leg": "trailing then recovery",
+      "source_hip": [
+        1020,
+        1205
+      ],
+      "registered_hip": [
+        256,
+        250.5
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": null,
+      "source_support_ball_x": null,
+      "support_ball_relative_to_hip": null,
+      "source_crop": [
+        680,
+        854,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        86,
+        75
+      ],
+      "file": "frames/frame_006.png"
+    },
+    {
+      "source_plate_frame": 8,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 7,
+      "target_time_s": 0.5833333333333334,
+      "duration_ms": 83.33333333333333,
+      "phase": "near contact/down",
+      "near_leg": "forward then support",
+      "far_leg": "trailing then recovery",
+      "source_hip": [
+        1700,
+        1215
+      ],
+      "registered_hip": [
+        256,
+        255.5
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "near",
+      "source_support_ball_x": 1925,
+      "support_ball_relative_to_hip": 112.5,
+      "source_crop": [
+        1350,
+        854,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        81,
+        75
+      ],
+      "file": "frames/frame_007.png"
+    },
+    {
+      "source_plate_frame": 9,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 8,
+      "target_time_s": 0.6666666666666666,
+      "duration_ms": 83.33333333333333,
+      "phase": "near support passing",
+      "near_leg": "forward then support",
+      "far_leg": "trailing then recovery",
+      "source_hip": [
+        2350,
+        1225
+      ],
+      "registered_hip": [
+        256,
+        260.5
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "near",
+      "source_support_ball_x": 2510,
+      "support_ball_relative_to_hip": 80.0,
+      "source_crop": [
+        2014,
+        854,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        88,
+        75
+      ],
+      "file": "frames/frame_008.png"
+    },
+    {
+      "source_plate_frame": 10,
+      "source_time_s": null,
+      "source_fps": null,
+      "target_index": 9,
+      "target_time_s": 0.75,
+      "duration_ms": 83.33333333333333,
+      "phase": "near push-off; far knee forward",
+      "near_leg": "forward then support",
+      "far_leg": "trailing then recovery",
+      "source_hip": [
+        3002,
+        1210
+      ],
+      "registered_hip": [
+        256,
+        253.0
+      ],
+      "ground_line_y": 440,
+      "supporting_foot": "near",
+      "source_support_ball_x": 3035,
+      "support_ball_relative_to_hip": 16.5,
+      "source_crop": [
+        2678,
+        854,
+        640,
+        760
+      ],
+      "uniform_scale": 0.5,
+      "translation": [
+        94,
+        75
+      ],
+      "file": "frames/frame_009.png"
+    }
+  ],
+  "review_correction": "Source 10 phase was mislabeled; seam completeness reopened. See REVIEW.md."
+}

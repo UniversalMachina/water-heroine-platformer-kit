@@ -1,0 +1,161 @@
+{
+  "status": "needs-fix",
+  "coordinate_space": "512px registered frames; same scale and pelvis offsets as r2",
+  "manual_landmarks": [
+    {
+      "index": 0,
+      "ankle_estimate_canvas": [
+        285,
+        414
+      ],
+      "toe_front_estimate_canvas": [
+        324,
+        438
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        284,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        260,
+        428,
+        301,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 674.0
+    },
+    {
+      "index": 1,
+      "ankle_estimate_canvas": [
+        248,
+        416
+      ],
+      "toe_front_estimate_canvas": [
+        287,
+        438
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        246,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        229,
+        428,
+        269,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 677.5
+    },
+    {
+      "index": 2,
+      "ankle_estimate_canvas": [
+        164,
+        420
+      ],
+      "toe_front_estimate_canvas": [
+        191,
+        444
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        198,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        176,
+        428,
+        217,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 651.5
+    },
+    {
+      "index": 4,
+      "ankle_estimate_canvas": [
+        286,
+        415
+      ],
+      "toe_front_estimate_canvas": [
+        334,
+        441
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        302,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        284,
+        428,
+        323,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 767.0
+    },
+    {
+      "index": 5,
+      "ankle_estimate_canvas": [
+        244,
+        410
+      ],
+      "toe_front_estimate_canvas": [
+        277,
+        435
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        246,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        232,
+        428,
+        273,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 760.5
+    },
+    {
+      "index": 6,
+      "ankle_estimate_canvas": [
+        164,
+        420
+      ],
+      "toe_front_estimate_canvas": [
+        193,
+        444
+      ],
+      "uncertainty_canvas_px": 4,
+      "source": "manual visual estimate on full512 export; toe-front is not stationary rolling contact",
+      "guide_support_point_shifted": [
+        192,
+        441
+      ],
+      "guide_lower_foot_bounds_shifted": [
+        166,
+        428,
+        207,
+        442
+      ],
+      "toe_world_x_at_provisional_speed": 740.5,
+      "guide_support_roi_note": "x<250 isolates rear support triangle; raised forward foot also intersects lower y band"
+    }
+  ],
+  "limitations": [
+    "Front toe rolls and is not a fixed contact point; this is a bound on drift, not exact foot-lock error.",
+    "Guide triangle and painted sandal have different shape; compare landmark and silhouette separately.",
+    "Pelvis estimate uncertainty approximately5 exported pixels."
+  ],
+  "bounded_correction_plan": {
+    "002": "Move supporting rear foot about80 source pixels right and18 source pixels up, bending knee; keep pelvis/head/other limbs fixed. Compare with shifted guide foot silhouette, then audit.",
+    "006": "Corresponding far rear foot about45 source pixels right and18 source pixels up; preserve near knee/arm phase. Rear-only guide ROI excludes raised forward foot.",
+    "other_frames": "Review0/1/4/5 contact geometry after these two edits; do not change all poses from sole-midpoint estimates."
+  }
+}

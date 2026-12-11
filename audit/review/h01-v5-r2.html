@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>H01 v5-r2 diagnostic review</title>
+<style>body{background:#25192e;color:#f5d8a4;font:16px system-ui;margin:12px}button{padding:8px;margin:5px}h1{font-size:22px}img{background:#25192e}</style>
+<h1>H01 v5-r2 — animation mockup, needs-fix</h1><p>12 drawings/sec, five holds at60fps. Eight cycles. Silent external composition, not gameplay. Pelvis registration is provisional; source alpha retained.</p>
+<video id="game" width="1280" height="720" muted loop controls src="../../assets/generated/H01/diagnostic-v5-r2/loop-game.mp4"></video>
+<div><button onclick="game.playbackRate=1;game.play()">Normal speed</button><button onclick="game.playbackRate=.25;game.play()">Quarter speed</button><button onclick="game.pause();closeup.pause()">Pause playback</button><button onclick="idx=0;show()">First drawing</button><button onclick="idx=(idx+1)%8;show()">Next drawing</button><button onclick="idx=7;show()">Last drawing</button></div>
+<p id="label">Exact drawing0</p><img id="guide" width="512" height="512" src="../../references/motion/R03/white-guides/frame_000.png"><img id="still" width="512" height="512" src="../../assets/generated/H01/diagnostic-v5-r2/frames/frame_000.png">
+<p>Close-up (720px video,512px sprite canvas):</p><video id="closeup" width="720" height="720" muted loop controls src="../../assets/generated/H01/diagnostic-v5-r2/loop-close.mp4"></video><button onclick="closeup.playbackRate=1;closeup.play()">Play close-up</button>
+<p>Moving ground: provisional264px/s, not accepted movement speed.</p><video width="1280" height="720" muted loop controls src="../../assets/generated/H01/diagnostic-v5-r2/loop-ground-264.mp4"></video>
+<script>let idx=0;function show(){let n=String(idx).padStart(3,'0');still.src='../../assets/generated/H01/diagnostic-v5-r2/frames/frame_'+n+'.png';guide.src='../../references/motion/R03/white-guides/frame_'+n+'.png';label.textContent='Exact drawing'+idx}</script>

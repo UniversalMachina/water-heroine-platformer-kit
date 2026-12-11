@@ -1,0 +1,11 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T00:25:16.097Z",
+  "completed_at": "2026-12-11T00:27:28.471979+00:00",
+  "drawing": "assets/generated/H01/source/v5/frame_007.png",
+  "generation_tool": "built-in image_gen",
+  "source_sha256": "19de3d7455d9be1c5680ca42ae810bb19ae10b8fbaaaec0fca5f95ce677745b7",
+  "artifact_accepted": false,
+  "live_limit_reset_tested": false,
+  "next_action": "Versioned003 correction from actual guide003, then005/006 repairs and common-scale loop export/review."
+}
