@@ -60,3 +60,7 @@ Latest checkpoint: P00 accepted; R01 gate uses accepted R03 guide. H01 v5 first-
 2026-12-11 16:25UTC — W01-foreground raw, prompt/ref hashes,4096px export and alpha/static five-plane audit saved. Provisional needs-fix. Next T00v3 full depth scrolling integration.
 
 2026-12-11 16:55UTC — T00v3 five-plane scrolling mockup encoded and sampled; source/timing checks passed, acceptance remains open. Next H01 drawing002 contact correction3.
+
+2026-12-11 20:12UTC — H01 002-correction3 saved/audited;vertical contact now440, horizontal reach regressed6px and remains open. Selected provisionally, no temporal acceptance. Next004. New batch local after950f0bcbackup.
+
+2026-12-11 23:24UTC — H01 004-correction1 preserved/rejected after guide/contact audit:wrong arm identity and8pxhover. Original004 remains selected. Next original004+guide-only narrow correction2.

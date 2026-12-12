@@ -1,0 +1,18 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T23:24:11.521Z",
+  "completed_at": "2026-12-11T23:58:18.805906+00:00",
+  "asset": "H01 004-correction1",
+  "generation_executed": true,
+  "accepted": false,
+  "selected": false,
+  "files": {
+    "assets/generated/H01/source/v5/frame_004-correction1.png": "1e040d2c078fc3bf7bfaa6b30d37d11900a09b401e7e2093b5d98fe6287a3901",
+    "assets/generated/H01/PROMPT-v5-004-correction1.md": "eba6250806ccd549f8f55047359d0d83fbacba469a30005f98eab9034065837e",
+    "assets/generated/H01/audit-v5/004-correction1-same-registration.png": "c112c35254cd8c5e36abd4a508ba8a3f9d0a768935711dd0a1a7e08d0c18fc74",
+    "assets/generated/H01/audit-v5/004-correction1-guide-alpha.png": "7e86a5220f294ae3460a7483ba92235316d5913cdfbf53204561f751c10e43fb",
+    "assets/generated/H01/audit-v5/004-correction1-alpha-stats.json": "e6ac81f6a25a168ff444f438101cae0bf00c06b6a8e8f73f316cdcd155191da5",
+    "assets/generated/H01/audit-v5/004-correction1-game-scale.png": "d55b570bde25d33ccf53915f874e632b89fd1bd5b871644587e1dbeb1984ce00"
+  },
+  "next_action": "Narrow004correction2 from original004 and actualguide only."
+}

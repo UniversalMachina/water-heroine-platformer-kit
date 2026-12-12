@@ -365,11 +365,11 @@
   ],
   "v3_diagnostic_exports": "frames field refers to preserved v3 diagnostics, not final v5 runtime frames",
   "last_scheduled_batch": {
-    "trigger": "2026-12-11T11:25:26.846Z",
-    "completed_at": "2026-12-11T11:26:38.104383+00:00",
-    "type": "diagnostic-v5-r3",
-    "generation_executed": false,
-    "status": "needs-fix"
+    "trigger": "2026-12-11T23:24:11.521Z",
+    "completed_at": "2026-12-11T23:58:18.805906+00:00",
+    "asset": "004-correction1",
+    "accepted": false,
+    "selected": false
   },
   "single_drawing_corrections": [
     {
@@ -515,11 +515,62 @@
       },
       "status": "needs-fix",
       "note": "Static reach/contact improved: rear toe205 vs guide207; lowest opaque support439 vs floor440. Low-alpha residue and small hair/sash differences remain. Selected for r3, not accepted."
+    },
+    {
+      "index": 2,
+      "variant": "correction3",
+      "source": "assets/generated/H01/source/v5/frame_002-correction3.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "sha256": "f8fbf4af545a8e77a2de8eb173bffca00d755537198ae81eea24898f56b66192",
+      "prompt": "PROMPT-v5-002-correction3.md",
+      "references_actually_supplied": [
+        "assets/generated/H01/source/v5/frame_002-correction2.png",
+        "references/motion/R03/white-guides/frame_002.png",
+        "assets/heroine/heroine.png"
+      ],
+      "reference_hashes": {
+        "assets/generated/H01/source/v5/frame_002-correction2.png": "ede670829cb8de5e59e0f5fe0da6f4f5fad4e1fae8c24777f233237b4d58b372",
+        "references/motion/R03/white-guides/frame_002.png": "5eb5a84d2e79750c4aeddb08ac0f750e37e5ff96170a8de7613dfe329738bb03",
+        "assets/heroine/heroine.png": "142836d6f57e211f477b26594e1389c114875ac1c357312ad002840c24422b3d"
+      },
+      "status": "needs-fix",
+      "note": "Static contact reaches440 vs correction2 446 at unchanged registration; rear toe retreats from206to200, so horizontal support travel remains open. Hair/sash/hand shifts and lowalpha remain. Select correction3 for next diagnostic, not accepted."
+    },
+    {
+      "index": 4,
+      "variant": "correction1",
+      "source": "assets/generated/H01/source/v5/frame_004-correction1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "sha256": "1e040d2c078fc3bf7bfaa6b30d37d11900a09b401e7e2093b5d98fe6287a3901",
+      "prompt": "PROMPT-v5-004-correction1.md",
+      "references_actually_supplied": [
+        "assets/generated/H01/source/v5/frame_004.png",
+        "references/motion/R03/white-guides/frame_004.png",
+        "assets/generated/H01/source/v5/frame_000.png",
+        "assets/heroine/heroine.png"
+      ],
+      "reference_hashes": {
+        "assets/generated/H01/source/v5/frame_004.png": "259f9ecad7c881ddb8cfef8f0e6a6ef6461b9293bcc0d163ee38973392e0db5a",
+        "references/motion/R03/white-guides/frame_004.png": "5b7ed3514528b4a3db8a04997d0a3f2fd2e1f724a5d669da9398472e6cd5bc48",
+        "assets/generated/H01/source/v5/frame_000.png": "c5dac2d675c77f0ba7afbb8a527323f29d3e4d75ab1401fae299b4d84558625c",
+        "assets/heroine/heroine.png": "142836d6f57e211f477b26594e1389c114875ac1c357312ad002840c24422b3d"
+      },
+      "status": "needs-fix",
+      "selected": false,
+      "note": "Rejected/unselected:near arm changed from required forward to back, copying000phase;sole432vsfloor440 (8pxhover) at unchanged registration;hair lower but core pose/contact worsened. Original004 retained."
     }
   ],
   "diagnostic_source_overrides": {
     "3": "assets/generated/H01/source/v5/frame_003-correction1.png",
-    "2": "assets/generated/H01/source/v5/frame_002-correction2.png",
+    "2": "assets/generated/H01/source/v5/frame_002-correction3.png",
     "6": "assets/generated/H01/source/v5/frame_006-correction2.png",
     "5": "assets/generated/H01/source/v5/frame_005-correction1.png"
   },

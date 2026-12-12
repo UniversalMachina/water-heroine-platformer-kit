@@ -9,3 +9,5 @@ Excluded from this public snapshot: credentials, environment files, virtual envi
 The app scheduler remains local to the production computer. Cloning this repository restores project files, not authentication or an installed scheduler. A real usage-limit/reset recovery has not been verified. This upload does not configure future automatic pushes.
 
 Validation for this snapshot: JSON files parsed successfully; no credential-pattern matches found in scanned text files; largest uploaded file is about24MiB. The recovery runner suite ran35 tests:34 passed and one Windows-only test skipped on macOS. Visual acceptance limitations are recorded per asset.
+
+Supplemental snapshot, December11: includes H01 drawing002 correction3 and the rejected drawing004 correction1, their raw sources, exact prompts, reference metadata, inspection boards, reviews and saved checkpoints. The original drawing004 remains selected. No new generation or quality acceptance is implied by this backup. Changed/new JSON parsed and text checked for credential patterns before upload.

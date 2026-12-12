@@ -169,3 +169,23 @@ Visually inspected all8 guide/result pairs at game scale and complete white/plum
 Checked all frame sizes/modes and source hashes. Both silent movies verified as60fps,320frames,5.333333s; game1280x720,close720x720. Five identical input exposures per authored drawing give12drawings/sec, with no generated intermediate poses. Encoded r3 movies have not yet been visually played; do not inherit r2 playback approval. Review page audit/review/h01-v5-r3.html. No native gameplay, transition or full temporal acceptance.
 
 Next inspect existing actualT00 independent-layer test at all saved bounds/seams and forward/reversal portions. Preserve its v3-based historical movie and metadata. Determine concrete coverage/seam repairs and prepare a separate r3-based assembly; near/foreground/modular terrain remain missing. H01 remains needs-fix while this other requested priority is audited; no region/state expansion.
+
+## Scheduled batch — 2026-12-11 20:12 UTC: 002-correction3
+
+Built-in whole-body edit actually used inspected002-correction2, R03white-guide002 and approved heroine. Exact prompt/reference hashes saved, raw1254RGBA copied immediately and prior files preserved. Requested rear supporting ankle/sandal18sourcepx upward with increased knee bend, no root shift or per-frame fitting.
+
+Same1/3scale,418px source canvas and translation(25,48) yields opaque bottom440, versus prior446: static vertical contact improves to floor line. Rear foot rightmost at200 versus prior206 and guide front217, so horizontal reach regresses6canvaspx and remains open for stance assessment. Near support knee bends more, far knee stays lifted, near-arm-forward/far-arm-back identity retained. Head/puff broadens slightly, hand/skirt/sash shift; not a perfectly isolated edit. Select correction3 for next diagnostic because floor penetration is removed, not as motion acceptance.
+
+Inspected full guide/correction2/correction3 comparison and game-scale white/plum/turquoise board. No broad matte or conspicuous bright fringe on exports; raw visible contour residue persists,15994pixels alpha1..8 and zero nontransparent border pixels. No cleanup performed; no rig/interpolation. Natural bob and prior registration retained. No temporal/ground-speed/native check this batch; existingr3/T00v3 remain unchanged.
+
+Next inspect004 with guide004 and neighboring000/005, then correct supporting sole approximately9sourcepx upward at fixed root/scale if geometry confirms it; retain known torso/hair mismatch as explicit correction criteria. Afterwards005contact and sequence-wide drift/alpha remain. New files after GitHub950f0bc are local until a later backup.
+
+## Scheduled batch — 2026-12-11 23:24 UTC: 004-correction1 rejected
+
+Inspected original004, actual R03guide004,000 and005-correction1 before generation. Guide004 requires NEAR arm forward/FAR arm back with FAR foot contact and NEAR leg folded behind. Original004 has that identity but3canvaspx penetration, taller puff and pronounced back-facing torso relative to000/005. Whole-body edit supplied original004,guide004,000continuity reference and approved heroine; exact prompt/ref hashes saved. Requested9sourcepx sole lift and lower upper puff contour with modest side-view torso.
+
+Copied raw1254RGBA immediately, preserving original. Same1/3scale and translation(39,44), no foot pinning. Inspected guide/original/correction on plum/turquoise and game-scale white/plum/turquoise. REJECTED/unselected: near arm now swings back, far arm forward, duplicating000phase instead of maintaining004. Supporting foot lifts too much:opaque bottom432 versusfloor440,8pxhover (original443). Hair contour is lower (newtop87), but phase/contact regressions outweigh that improvement. Do not use this output in r4.
+
+No broad matte on comparison boards, but raw has more scattered low-alpha contour/background residue:39080pixels alpha1..8,50nonzero border pixels. No cleanup, rig or interpolation. Original004 remains selected and all prior revisions retained. No new temporal/native test.
+
+Next004-correction2: use ORIGINAL004 as edit target plus actualguide004 only; do not supply another full-body pose as style reference. Limit request to support foot9sourcepx upward, all other anatomy/hair/arm positions fixed. Keep hair/torso consistency explicitly open for assembled review rather than introducing competing pose cues.005contact follows. New batch local after950f0bcbackup.

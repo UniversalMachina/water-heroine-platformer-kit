@@ -1,6 +1,6 @@
 # Current production checkpoint
 
-Updated2026-12-11 16:55 UTC (2026-12-11 local). Upstreamv1.0.3 /5b5dca0 remains merged locally. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. User authorized a GitHub production backup on December11; see docs/ONLINE_BACKUP.md.
+Updated2026-12-11 23:24 UTC (2026-12-11 local). GitHub backup950f0bc includes production throughT00v3. The current supplemental backup includes002-correction3 and the rejected004-correction1 attempt, with prompts, audits and checkpoints. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. User authorized a GitHub production backup on December11; see docs/ONLINE_BACKUP.md.
 
 ## Automatic continuation
 
@@ -40,6 +40,14 @@ Raw2048x768RGBA and independent4096x720 export saved. Three clusters at common0.
 
 All five independent scenery sources plus H01r3 now assembled in diagnostic-v3.8sec constant12/sec run and20sec camera bounds/reversal movies encoded, source hashes/timing verified; static0/640/1920/2560 and actual muted normal/quarter run plus forward/return playback sampled. No gross sampled gaps/repeated sun or foreground floor occlusion. Near/foreground remain provisional; continuous jitter/entry-exit, modular terrain, accepted H01, actual FX and native checks remain open. See diagnostic-v3/REVIEW.md and audit/review/t00-v3.html.
 
+## Latest H01 contact repair
+
+002-correction3 raw/prompt/actual ref hashes and same-registration guide/alpha/game boards saved. Static bottom440 fixes previous6canvaspx penetration; rear toe retreats206to200, leaving horizontal stance travel open. Small hair/hand/skirt shifts and lowalpha remain. Selected for next diagnostic; no r3/T00v3 overwrites or temporal acceptance. This batch is included in the supplemental GitHub backup after950f0bc.
+
+## Latest004 attempt unselected
+
+004-correction1 raw/prompt/ref hashes/guide-alpha/game boards preserved. Rejected: near arm reversed to000phase and sole at432 creates8pxhover (original443). Hair lowered but pose/contact worsened; original004 remains selected. More lowalpha residue. No prior outputs changed.
+
 ## Exact next action
 
-Repair H01 drawing002's remaining6canvaspx support-foot penetration. Inspect current002-correction2, R03white-guide002 and approved heroine; supply these actual references for a versioned whole-body correction3. Request only rear support ankle/toe raised about18sourcepx while keeping root/body/limb identity/scale/colors fixed; no independent export foot pinning. Save raw/prompt/ref hashes, compare at existing1/3scale and translation(25,48), inspect guide/alpha/game boards. Then address004/005 contact and remaining hair/torso/alpha defects before accepting run. Existing T00v3 is preserved for later refresh; no expansion yet.
+Generate004-correction2 from ORIGINAL004 plus actualR03white-guide004 only. Limit edit to supporting FAR foot/ankle9sourcepx upward through small knee bend; preserve NEAR arm forward/FAR arm back, root650850, whole-body scale and every other position. Do not supply another full-body style pose, which contaminated correction1. Keep hair/torso variance open. Audit at1/3scale and translation(39,44), select only if contact AND limb identity improve. Then005contact and sequence consistency before r4. No later states/regions.

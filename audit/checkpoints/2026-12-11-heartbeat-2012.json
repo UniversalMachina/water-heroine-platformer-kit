@@ -1,0 +1,17 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-11T20:12:46.450Z",
+  "completed_at": "2026-12-11T23:19:32.700311+00:00",
+  "asset": "H01 002-correction3",
+  "generation_executed": true,
+  "accepted": false,
+  "files": {
+    "assets/generated/H01/source/v5/frame_002-correction3.png": "f8fbf4af545a8e77a2de8eb173bffca00d755537198ae81eea24898f56b66192",
+    "assets/generated/H01/PROMPT-v5-002-correction3.md": "eeb4fb715c4b4336decd45bdfb0853d36c14ce48681a64ea384eb3d160ef2999",
+    "assets/generated/H01/audit-v5/002-correction3-alpha-stats.json": "1412d619349a423b6761fcf9cd9ce31c03fcb1ee28685b34211cd870e0ae6926",
+    "assets/generated/H01/audit-v5/002-correction3-guide-alpha.png": "2f1425198bd0894416047bb2dfff1cb99619cd1bd4507afb431ca8b307b4503f",
+    "assets/generated/H01/audit-v5/002-correction3-game-scale.png": "4c157a5d5723623b84204e7a1bc9f0f442d20dcd3e24d4542c8d23c10bb4ce65",
+    "assets/generated/H01/audit-v5/002-correction3-same-registration.png": "8ccc64162949fd2c08e673ac7efb803a953dc4b1e44c73fcdd0fc75358dfc0c9"
+  },
+  "next_action": "004 contact/torso guide inspection and whole-body correction."
+}
