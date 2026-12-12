@@ -1,0 +1,23 @@
+{
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "sha256": "c56dbd7a9c579465d26b6eca1b731e13183994dec991fbe7edc8acd81b9c8d21",
+  "scale": 0.3333333333333333,
+  "translation": [
+    39,
+    44
+  ],
+  "opaque_bbox": [
+    114,
+    66,
+    369,
+    435
+  ],
+  "floor_y": 440,
+  "floor_offset": -5,
+  "low_alpha_1_to_8": 20173,
+  "nonzero_border": 35
+}

@@ -1,0 +1,42 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T14:18:39.059Z",
+  "completed_at": "2026-12-12T15:26:17.621899+00:00",
+  "asset": "H01-005-correction2",
+  "generation_executed": true,
+  "tool": "built-in image_gen",
+  "accepted": false,
+  "selected": true,
+  "source": "assets/generated/H01/source/v5/frame_005-correction2.png",
+  "sha256": "05e22541ad218b6ff4c9c3ed0746d1e00f07490725121655a0a9ef98594f2e21",
+  "prompt": "assets/generated/H01/PROMPT-v5-005-correction2.md",
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_005-correction1.png": "2be9e2cc5dba182a96b259a1ddeb5905468029fef86fa785997a6dc4bcdea4a2",
+    "references/motion/R03/white-guides/frame_005.png": "d3b35d10338b5e62068972827e0dd51e98dbccf9feef4ba26d2a1bb806a4d1c8"
+  },
+  "audit": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "05e22541ad218b6ff4c9c3ed0746d1e00f07490725121655a0a9ef98594f2e21",
+    "scale": 0.3333333333333333,
+    "translation": [
+      45,
+      50
+    ],
+    "opaque_bbox": [
+      165,
+      82,
+      361,
+      437
+    ],
+    "floor_y": 440,
+    "floor_offset": -3,
+    "low_alpha_1_to_8": 14496,
+    "nonzero_border": 0
+  },
+  "next_action": "Assemble separate H01diagnostic-v5-r5 using002c4/003c1/004c3/005c2/006c2 and original000/001/007 at existing1/3scale/pelvis translations. Inspect all guide/alpha sheets and exact004\u2192005\u2192006 plus007\u2192000 boundaries; encode silent12drawings/sec game/close loops and review available playback. Include a compact revised heel/toe stance comparison using current002/005 without regenerating the full20secscene. Keep contact004+4/005\u22123/006\u22121,remainingrearreach/wristarcs/rawalpha and continuous/native checks open; choose the next repair from assembled evidence, no laterstates/regions.",
+  "backup": "Localafterd222141;noscheduledpush."
+}

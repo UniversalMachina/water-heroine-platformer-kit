@@ -64,3 +64,17 @@ Latest checkpoint: P00 accepted; R01 gate uses accepted R03 guide. H01 v5 first-
 2026-12-11 20:12UTC — H01 002-correction3 saved/audited;vertical contact now440, horizontal reach regressed6px and remains open. Selected provisionally, no temporal acceptance. Next004. New batch local after950f0bcbackup.
 
 2026-12-11 23:24UTC — H01 004-correction1 preserved/rejected after guide/contact audit:wrong arm identity and8pxhover. Original004 remains selected. Next original004+guide-only narrow correction2.
+
+2026-12-12 00:37UTC H01:004-correction2 preserved/audited, unselected (5pxhover, correct arm phase). Original004 retained. Next sequence landmark audit before more contact generations; no acceptance/expansion.
+
+2026-12-12 01:39UTC H01: selected-sequence landmark audit saved; all8guides/3alpha sheets/manual board reviewed. No generation. Prioritize004upper-body proportion repair; original004 remains selected; no expansion.
+
+2026-12-12 03:51UTC H01:004-correction3 audited/provisionally selected for r4; upper-body proportion improved,correct phase,4pxpenetration and alpha remain. Next assemble/review r4; no state/region expansion.
+
+2026-12-12 04:23UTC H01:r4 assembled and statically audited,actual playback sampled; no continuous acceptance. Next T00v4 with r4 and measured stance samples before further corrections.
+
+2026-12-12 06:03UTC T00v4 with H01r4 saved;all8bounds/seams+stanceboards reviewed,muted playback sampled. Toe retreat quantified, speed stillunvalidated. Next H01002c4rearreach correction; no expansion.
+
+2026-12-12 13:47UTC H01:002c4 audited/provisionally selected,8exportpxrearreach improvement withfloor440 retained. Next005upper-body proportions; no loop rebuild or expansion this batch.
+
+2026-12-12 14:18UTC H01:005c2audited/provisionallyselected,upperbodyheightimproved,3pxhoverretained. Next r5assembly/stancecomparison;noexpansion.

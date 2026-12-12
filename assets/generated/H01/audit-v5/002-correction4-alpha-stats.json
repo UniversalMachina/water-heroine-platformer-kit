@@ -1,0 +1,49 @@
+{
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "sha256": "15a5957e74f2fd721151a46f5304eb12a2e115719d5e877c5dd9b34e332dd2d7",
+  "scale": 0.3333333333333333,
+  "translation": [
+    25,
+    48
+  ],
+  "opaque_bbox": [
+    120,
+    70,
+    353,
+    440
+  ],
+  "floor_y": 440,
+  "floor_offset": 0,
+  "rear_foot_lower_bbox": [
+    167,
+    420,
+    208,
+    440
+  ],
+  "low_alpha_1_to_8": 15974,
+  "nonzero_border": 5,
+  "manual_heel_export": [
+    164,
+    410
+  ],
+  "manual_toe_export": [
+    205,
+    436
+  ],
+  "manual_proxy_uncertainty_export_px": 3,
+  "predicted_001_to_002_world_proxy_delta_at_264": {
+    "heel": [
+      -12.5,
+      -13
+    ],
+    "toe": [
+      -18.5,
+      0
+    ]
+  },
+  "prediction_note": "Same unchanged registration and camera exposure-start formula as T00v4. Not new movie review or identical material-point tracking."
+}

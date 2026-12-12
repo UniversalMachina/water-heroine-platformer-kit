@@ -102,3 +102,11 @@ Initial rows above are historical. Current T00 evidence now includes all8 saved 
 ## Evidence addendum — 2026-12-11 16:55 UTC
 
 W01-near and W01-foreground now have independent RGBA sources, exact prompts/references, uniform exports, alpha/close/game-scale static audits. T00v3 assembles all five scenery planes plus current H01r3, preserving historical revisions. Source hashes,12drawings/sec constant-pass timing and silent encoding verified; actual muted1x/0.25x and forward/return samples inspected. Initial missing-plane rows are superseded by this provisional evidence. Continuous jitter/entry-exit, accepted run, modular terrain,actual brightFX and native gameplay remain open.
+
+## Evidence addendum — 2026-12-12 01:39UTC
+
+H01/audit-landmarks-v1 contains current selected8drawings, all-guide static comparisons, source hashes, alpha sheets and explicit manual landmark uncertainty. All8pairs/3alpha sheets/manual board inspected. Upper-body proportion drift and guide wrist deviations remain; small contact offsets cannot be attributed solely to source geometry. No root adjustment, source generation or temporal/native acceptance in this batch.
+
+## Evidence addendum — 2026-12-12 06:03UTC
+
+T00diagnostic-v4 combines allfiveindependentplanes with H01r4. All8bounds/seams,worldstance and footgrid boards inspected;sourcehashes/silent60fps/12/sec timeline verified. Actual mutednormal/quarter/return sampled. Stance heel/toe proxies and within-exposure motion quantified; no continuous/stride/native pass. See T00diagnostic-v4/REVIEW.md.

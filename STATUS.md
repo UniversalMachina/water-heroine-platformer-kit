@@ -1,6 +1,6 @@
 # Current production checkpoint
 
-Updated2026-12-11 23:24 UTC (2026-12-11 local). GitHub backup950f0bc includes production throughT00v3. The current supplemental backup includes002-correction3 and the rejected004-correction1 attempt, with prompts, audits and checkpoints. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. User authorized a GitHub production backup on December11; see docs/ONLINE_BACKUP.md.
+Updated 2026-12-12 19:26 UTC. This production snapshot includes all generated project artwork and audit evidence through H01 drawing002 correction4, drawing005 correction2, diagnostic-v5-r4 and T00 diagnostic-v4. Prior verified backups:950f0bc and d222141. Historical statements below about local/unpushed work describe their checkpoint time. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. See docs/ONLINE_BACKUP.md for backup scope and exclusions.
 
 ## Automatic continuation
 
@@ -20,7 +20,7 @@ All corrections have visually reviewed guide/color/white-plum-turquoise/game-sca
 
 `diagnostic-v5-r2/` now assembles selected002/003/005/006 corrections at the same scale and provisional pelvis estimates. All8 guide pairs and3 alpha sheets visually inspected. Floor offsets000/001=0,002/006=+6,004=+3,005=-3 canvaspx; uneven sole-proxy travel leaves264px/s unvalidated. Game/close movies and moving-ground264px/s mockup saved; actual r2 normal/quarter/close/moving-ground playback has been sampled, with explicitly partial coverage in playback-sample-review.json; full temporal/foot-slip acceptance remains open. See r2/REVIEW.md and contact-diagnostic.json. Review page audit/review/h01-v5-r2.html. No r1 overwrites.
 
-`diagnostic-v5-r3/` is the latest assembled run, using002/006-correction2 and003/005-correction1. All8 guide pairs and3 alpha sheets inspected;512RGBA/source hashes and silent60fps encoding verified. Pelvis estimates unchanged, no foot pinning. Contact offsets002+6,004+3,005-3,006-1canvaspx remain; hair/torso variance and raw edge residue open. R3 movies are encoded but not playback-reviewed. See r3/REVIEW.md and audit/review/h01-v5-r3.html.
+`diagnostic-v5-r3/` is the prior assembled run, using002/006-correction2 and003/005-correction1. All8 guide pairs and3 alpha sheets inspected;512RGBA/source hashes and silent60fps encoding verified. Pelvis estimates unchanged, no foot pinning. Contact offsets002+6,004+3,005-3,006-1canvaspx remain; hair/torso variance and raw edge residue open. R3 movies are encoded but not playback-reviewed. See r3/REVIEW.md and audit/review/h01-v5-r3.html.
 
 ## T00 remains needs-fix
 
@@ -48,6 +48,34 @@ All five independent scenery sources plus H01r3 now assembled in diagnostic-v3.8
 
 004-correction1 raw/prompt/ref hashes/guide-alpha/game boards preserved. Rejected: near arm reversed to000phase and sole at432 creates8pxhover (original443). Hair lowered but pose/contact worsened; original004 remains selected. More lowalpha residue. No prior outputs changed.
 
+## Latest004 narrow correction unselected
+
+004-correction2 preserves correct arm phase but overshoots sole lift:435vsfloor440,5pxhover at unchanged registration; original004 retains3pxpenetration. Raw/prompt/ref hashes/registered alpha/game boards saved and inspected. Source contour residue remains. Original004 still selected. Pause tiny contact retries for sequence landmark/registration evidence; pelvis uncertainty is about5exportpx.
+
+## Latest selected-sequence landmark audit
+
+All8guide pairs/3alpha sheets/manual landmark board inspected in audit-landmarks-v1. Source hashes and unchanged registration saved.004/005small sole errors are within assumed5px pelvis-registration sensitivity; no new anatomical evidence justifies moving exports. Translation-invariant spans show004taller than000 (~20px),005shorter than001 (~15px); eye-to-hair-top spans similar. Prior puff-only hypothesis incomplete: repair upper-body proportions before another tiny sole retry. Arms retain identity but wrist trajectories still differ from guide. No generation/temporal pass. Local afterd222141.
+
+## Latest004 proportion correction selected provisionally
+
+004-correction3 saved and inspected; correct arm/leg identity, shorter upper torso lowers hairtop66→84 and silhouette height378→361, closer to000top83/height358. Same scale/translation. Sole444 adds1px penetration versus prior443; total4px remains open. Minor face/hand/sash drift and raw alpha residue persist. Selected for r4 diagnostic, not accepted art. Raw/prompt/ref hashes/guide-alpha/proportion/game boards preserved.
+
+## Latest assembled run: r4
+
+Selected002c3/003c1/004c3/005c1/006c2 plus originals000/001/007 now in diagnostic-v5-r4. All guide/alpha sheets and exact decoded phase boundaries reviewed; hashes/512RGBA/silent60fps320frame encoding verified. Actual muted normal/quarter/close playback sampled, not continuous acceptance.004height improved;005torso/wrist/hair continuity,4pxpenetration/3pxhover/1pxhover and rawalpha remain. In-place movies do not validate264px/s stance. Local afterd222141.
+
+## Latest layered scene: T00v4
+
+Fiveplanes refreshed with H01r4, all8staticbounds/seams and stanceboards inspected; hashes/silent60fps/12sec timeline verified. Actual mutednormal/quarter/return playback sampled. No gross sampled gaps or repeatedsun. Heel/toe audit finds001→002toe−22.5gamepx and005→006−14.5px at264px/s; heelrise/contourchanges distinguish roll but speed remains unvalidated. Holds move17.6gamepx between first/last60fpsframes. No fitting/interpolation/acceptance. Local afterd222141.
+
+## Latest002 reach correction selected provisionally
+
+002-correction4 saved/audited at fixedregistration. Rear toe edge200→208 towardguide217;bottom440 retained. Headtop70/phase/palette remain coherent; estimatedtoe retreat at264px/s improves22.5→18.5gamepx but notaccepted. Exactrefs/prompt/raw/guide-alpha/game/foot/torso-close boards preserved. Suspectedwhite elbowgap was transparent on actualalphacomposites; raw contourresidue persists. R4/T00v4 unchanged; local afterd222141.
+
+## Latest005 proportions selected provisionally
+
+005-correction2 saved/audited:top92→82 (00180),silhouette346→356 (001361),sole437unchanged. Correctneararmback/farforward and palette retained; morefront-facingtorso,3pxhover/rawresidue remain. Same registration. Exactprompt/actualrefs/raw/guide-alpha/proportion/game boards preserved. Selectedforr5,notaccepted. Localafterd222141.
+
 ## Exact next action
 
-Generate004-correction2 from ORIGINAL004 plus actualR03white-guide004 only. Limit edit to supporting FAR foot/ankle9sourcepx upward through small knee bend; preserve NEAR arm forward/FAR arm back, root650850, whole-body scale and every other position. Do not supply another full-body style pose, which contaminated correction1. Keep hair/torso variance open. Audit at1/3scale and translation(39,44), select only if contact AND limb identity improve. Then005contact and sequence consistency before r4. No later states/regions.
+Assemble separate H01diagnostic-v5-r5 using002c4/003c1/004c3/005c2/006c2 and original000/001/007 at existing1/3scale/pelvis translations. Inspect all guide/alpha sheets and exact004→005→006 plus007→000 boundaries; encode silent12drawings/sec game/close loops and review available playback. Include a compact revised heel/toe stance comparison using current002/005 without regenerating the full20secscene. Keep contact004+4/005−3/006−1,remainingrearreach/wristarcs/rawalpha and continuous/native checks open; choose the next repair from assembled evidence, no laterstates/regions.

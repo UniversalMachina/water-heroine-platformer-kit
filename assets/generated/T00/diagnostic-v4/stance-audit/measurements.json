@@ -1,0 +1,335 @@
+{
+  "method": "Manual visible sandal heel/toe proxies, not identical material points or force/contact measurements. Lowest3opaque rows provide silhouette interval, not collision geometry. Worldx=camerax+302+exportx/2. All samples are drawing-exposure starts. No fitted speed.",
+  "speed_px_s": 264,
+  "drawing_fps": 12,
+  "records": [
+    {
+      "drawing": 0,
+      "video_frame": 0,
+      "time_s": 0.0,
+      "camera_x": 0.0,
+      "support": "near",
+      "landmarks": {
+        "heel": {
+          "export": [
+            270,
+            436
+          ],
+          "screen": [
+            437.0,
+            618.0
+          ],
+          "world": [
+            437.0,
+            618.0
+          ]
+        },
+        "toe": {
+          "export": [
+            323,
+            436
+          ],
+          "screen": [
+            463.5,
+            618.0
+          ],
+          "world": [
+            463.5,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        268,
+        324
+      ],
+      "lowest3row_interval_world": [
+        436.0,
+        464.0
+      ],
+      "opaque_bottom": 440,
+      "within_hold_world_translation_game_px": 17.6
+    },
+    {
+      "drawing": 1,
+      "video_frame": 5,
+      "time_s": 0.08333333333333333,
+      "camera_x": 22.0,
+      "support": "near",
+      "landmarks": {
+        "heel": {
+          "export": [
+            233,
+            436
+          ],
+          "screen": [
+            418.5,
+            618.0
+          ],
+          "world": [
+            440.5,
+            618.0
+          ]
+        },
+        "toe": {
+          "export": [
+            286,
+            436
+          ],
+          "screen": [
+            445.0,
+            618.0
+          ],
+          "world": [
+            467.0,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        231,
+        287
+      ],
+      "lowest3row_interval_world": [
+        439.5,
+        467.5
+      ],
+      "opaque_bottom": 440,
+      "within_hold_world_translation_game_px": 17.6,
+      "delta_from_previous_stance": {
+        "heel": [
+          3.5,
+          0.0
+        ],
+        "toe": [
+          3.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "drawing": 2,
+      "video_frame": 10,
+      "time_s": 0.16666666666666666,
+      "camera_x": 44.0,
+      "support": "near",
+      "landmarks": {
+        "heel": {
+          "export": [
+            156,
+            409
+          ],
+          "screen": [
+            380.0,
+            604.5
+          ],
+          "world": [
+            424.0,
+            604.5
+          ]
+        },
+        "toe": {
+          "export": [
+            197,
+            436
+          ],
+          "screen": [
+            400.5,
+            618.0
+          ],
+          "world": [
+            444.5,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        173,
+        198
+      ],
+      "lowest3row_interval_world": [
+        432.5,
+        445.0
+      ],
+      "opaque_bottom": 440,
+      "within_hold_world_translation_game_px": 17.6,
+      "delta_from_previous_stance": {
+        "heel": [
+          -16.5,
+          -13.5
+        ],
+        "toe": [
+          -22.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "drawing": 4,
+      "video_frame": 20,
+      "time_s": 0.3333333333333333,
+      "camera_x": 88.0,
+      "support": "far",
+      "landmarks": {
+        "heel": {
+          "export": [
+            274,
+            440
+          ],
+          "screen": [
+            439.0,
+            620.0
+          ],
+          "world": [
+            527.0,
+            620.0
+          ]
+        },
+        "toe": {
+          "export": [
+            335,
+            440
+          ],
+          "screen": [
+            469.5,
+            620.0
+          ],
+          "world": [
+            557.5,
+            620.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        272,
+        335
+      ],
+      "lowest3row_interval_world": [
+        526.0,
+        557.5
+      ],
+      "opaque_bottom": 444,
+      "within_hold_world_translation_game_px": 17.6
+    },
+    {
+      "drawing": 5,
+      "video_frame": 25,
+      "time_s": 0.4166666666666667,
+      "camera_x": 110.0,
+      "support": "far",
+      "landmarks": {
+        "heel": {
+          "export": [
+            225,
+            433
+          ],
+          "screen": [
+            414.5,
+            616.5
+          ],
+          "world": [
+            524.5,
+            616.5
+          ]
+        },
+        "toe": {
+          "export": [
+            275,
+            433
+          ],
+          "screen": [
+            439.5,
+            616.5
+          ],
+          "world": [
+            549.5,
+            616.5
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        224,
+        277
+      ],
+      "lowest3row_interval_world": [
+        524.0,
+        550.5
+      ],
+      "opaque_bottom": 437,
+      "within_hold_world_translation_game_px": 17.6,
+      "delta_from_previous_stance": {
+        "heel": [
+          -2.5,
+          -3.5
+        ],
+        "toe": [
+          -8.0,
+          -3.5
+        ]
+      }
+    },
+    {
+      "drawing": 6,
+      "video_frame": 30,
+      "time_s": 0.5,
+      "camera_x": 132.0,
+      "support": "far",
+      "landmarks": {
+        "heel": {
+          "export": [
+            159,
+            411
+          ],
+          "screen": [
+            381.5,
+            605.5
+          ],
+          "world": [
+            513.5,
+            605.5
+          ]
+        },
+        "toe": {
+          "export": [
+            202,
+            436
+          ],
+          "screen": [
+            403.0,
+            618.0
+          ],
+          "world": [
+            535.0,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "lowest3row_silhouette_interval_export": [
+        175,
+        204
+      ],
+      "lowest3row_interval_world": [
+        521.5,
+        536.0
+      ],
+      "opaque_bottom": 439,
+      "within_hold_world_translation_game_px": 17.6,
+      "delta_from_previous_stance": {
+        "heel": [
+          -11.0,
+          -11.0
+        ],
+        "toe": [
+          -14.5,
+          1.5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T06:03:11.038Z",
+  "completed_at": "2026-12-12T13:46:18.835778+00:00",
+  "asset": "T00diagnostic-v4",
+  "generation_executed": false,
+  "accepted": false,
+  "directory": "assets/generated/T00/diagnostic-v4",
+  "metadata_sha256": "4950ab5fb1b14a583348fcdcf7f94c056f3c9a35ad7edf5e82bb54f55afa77e4",
+  "review": "assets/generated/T00/diagnostic-v4/REVIEW.md",
+  "next_action": "Repair H01drawing002 rear-support reach in versionedcorrection4. Inspect002c3, actualR03guide002 and T00v4 stance board. Supply002c3 and guide002 as actual inputs; shift near supporting ankle/sandal about50sourcepx right via a natural knee bend, keep sole vertical position/root/head/scale and near-arm-forward/far-knee-up identity unchanged. Audit at existing1/3scale/translation(25,48): target toe around214\u2013217exportpx versus current200, floor440. Compare001\u2192002 world toe/heel proxies, preserve originals, select only with guide/contact improvement. No full-loop rebuild until this audit;006reach,005torso,alpha and integration remain open.",
+  "backup": "Local afterd222141; no scheduled push."
+}

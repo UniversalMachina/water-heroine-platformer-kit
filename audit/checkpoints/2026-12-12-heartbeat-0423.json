@@ -1,0 +1,14 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T04:23:46.285Z",
+  "completed_at": "2026-12-12T05:56:02.444210+00:00",
+  "asset": "H01-diagnostic-v5-r4",
+  "generation_executed": false,
+  "accepted": false,
+  "directory": "assets/generated/H01/diagnostic-v5-r4",
+  "metadata_sha256": "ff2f6e3dd7c2805ee695abae73f99895a9018818668abcd80bb6bd931d27c443",
+  "review": "assets/generated/H01/diagnostic-v5-r4/REVIEW.md",
+  "playback_review": "assets/generated/H01/diagnostic-v5-r4/playback-sample-review.json",
+  "next_action": "Create a separate T00diagnostic-v4 from existing five independent scene planes and H01r4, preserving v3. Include constant264px/s12drawings/sec run plus existing bounded-camera reversal path. Add exact decoded one-cycle stance samples000/001/002 and004/005/006 against fixed world landmarks, tracking heel/toe proxies separately to distinguish foot roll from sliding; quantify before changing speed or regenerating drawings. Inspect full bounds/seams and sampled muted playback; retain known004+4/005\u22123/006\u22121contact offsets and005torso/wrist/alpha defects. No later states/regions.",
+  "backup": "Local afterd222141; no scheduled push."
+}

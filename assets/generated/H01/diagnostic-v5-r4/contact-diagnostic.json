@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "top": 83,
+    "bottom": 440,
+    "floor_offset": 0
+  },
+  {
+    "index": 1,
+    "top": 80,
+    "bottom": 440,
+    "floor_offset": 0
+  },
+  {
+    "index": 2,
+    "top": 70,
+    "bottom": 440,
+    "floor_offset": 0
+  },
+  {
+    "index": 3,
+    "top": 50,
+    "bottom": 405,
+    "floor_offset": null
+  },
+  {
+    "index": 4,
+    "top": 84,
+    "bottom": 444,
+    "floor_offset": 4
+  },
+  {
+    "index": 5,
+    "top": 92,
+    "bottom": 437,
+    "floor_offset": -3
+  },
+  {
+    "index": 6,
+    "top": 77,
+    "bottom": 439,
+    "floor_offset": -1
+  },
+  {
+    "index": 7,
+    "top": 46,
+    "bottom": 405,
+    "floor_offset": null
+  }
+]

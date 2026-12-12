@@ -19,3 +19,9 @@ Acceptance remains open: isolated joins, continuous scrolling/reversal jitter, c
 ## Bounded comparison — 2026-12-11 14:55 UTC
 
 Separate diagnostic-v2 now uses H01r3 and provisionally selected nonrepeating middle1952x976. Comparison and full-size0/1152/2560 views inspected; preserves single sun/readability, no sampled gaps. Constant12/sec264px/s and held-pose bounds/reversal movies encoded/verified, not playback reviewed. See diagnostic-v2/REVIEW.md. Historical files preserved.
+
+## Scheduled batch — 2026-12-12 06:03UTC: T00v4 and stance audit
+
+Fiveplanes refreshed with H01r4. All8bounds/seam shots and both stance boards visually inspected; all-source hashes,silentencoding and12/sec timeline verified. Actual mutednormal/quarter/return playback sampled, not continuous acceptance. Heel/toe proxies separate roll from foot travel:001→002toe retreats22.5gamepx,005→00614.5px at264px/s; shape/point uncertainty prevents exact-slip claims. Exposure holds also move17.6px between first/last renderframe. See diagnostic-v4/REVIEW.md. No source or speed changes, no generation/push.
+
+Next: Repair H01drawing002 rear-support reach in versionedcorrection4. Inspect002c3, actualR03guide002 and T00v4 stance board. Supply002c3 and guide002 as actual inputs; shift near supporting ankle/sandal about50sourcepx right via a natural knee bend, keep sole vertical position/root/head/scale and near-arm-forward/far-knee-up identity unchanged. Audit at existing1/3scale/translation(25,48): target toe around214–217exportpx versus current200, floor440. Compare001→002 world toe/heel proxies, preserve originals, select only with guide/contact improvement. No full-loop rebuild until this audit;006reach,005torso,alpha and integration remain open.

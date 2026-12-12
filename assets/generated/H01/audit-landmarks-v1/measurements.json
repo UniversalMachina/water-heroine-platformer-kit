@@ -1,0 +1,431 @@
+{
+  "status": "needs-fix",
+  "scale": 0.3333333333333333,
+  "canvas": [
+    512,
+    512
+  ],
+  "display_scale": 0.5,
+  "floor_y": 440,
+  "method": "alpha>=128 global bbox; body-size measures are silhouette diagnostics, not anatomical measurement. Source pelvis remains visually estimated/occluded; +/-15source px is a sensitivity assumption, not statistical confidence. No registration changed.",
+  "frames": [
+    {
+      "index": 0,
+      "source": "assets/generated/H01/source/v5/frame_000.png",
+      "sha256": "c5dac2d675c77f0ba7afbb8a527323f29d3e4d75ab1401fae299b4d84558625c",
+      "phase": "near contact",
+      "support": "near",
+      "source_pelvis_estimate": [
+        690,
+        850
+      ],
+      "target_pelvis": [
+        256,
+        327
+      ],
+      "translation": [
+        26,
+        44
+      ],
+      "opaque_bbox": [
+        121,
+        83,
+        354,
+        440
+      ],
+      "opaque_bottom": 440,
+      "floor_offset": 0,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -5,
+        5
+      ],
+      "manual_eye_center": [
+        318,
+        196
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          290,
+          370
+        ],
+        [
+          202,
+          362
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Near supporting shin nearly vertical; far heel folds behind. Near arm back/far forward. Guide-to-costume proportions differ; no exact joint fit claimed.",
+      "eye_to_opaque_top_px": 113,
+      "eye_to_lowest_sole_px": 244,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 1,
+      "source": "assets/generated/H01/source/v5/frame_001.png",
+      "sha256": "1131d0bee0ccb912f1582dc727186d677aeabd156c8a707b6798ea1d60f9785a",
+      "phase": "near down/passing",
+      "support": "near",
+      "source_pelvis_estimate": [
+        660,
+        880
+      ],
+      "target_pelvis": [
+        262,
+        333
+      ],
+      "translation": [
+        42,
+        40
+      ],
+      "opaque_bbox": [
+        145,
+        80,
+        361,
+        440
+      ],
+      "opaque_bottom": 440,
+      "floor_offset": 0,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -5,
+        5
+      ],
+      "manual_eye_center": [
+        345,
+        194
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          277,
+          376
+        ],
+        [
+          245,
+          357
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Near support knee bends; far foot stays behind. Arms passing, near hand down. Head/torso lean more forward than guide.",
+      "eye_to_opaque_top_px": 114,
+      "eye_to_lowest_sole_px": 246,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 2,
+      "source": "assets/generated/H01/source/v5/frame_002-correction3.png",
+      "sha256": "f8fbf4af545a8e77a2de8eb173bffca00d755537198ae81eea24898f56b66192",
+      "phase": "near push-off, far knee forward",
+      "support": "near",
+      "source_pelvis_estimate": [
+        700,
+        825
+      ],
+      "target_pelvis": [
+        258,
+        323
+      ],
+      "translation": [
+        25,
+        48
+      ],
+      "opaque_bbox": [
+        120,
+        70,
+        353,
+        440
+      ],
+      "opaque_bottom": 440,
+      "floor_offset": 0,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -5,
+        5
+      ],
+      "manual_eye_center": [
+        333,
+        184
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          322,
+          338
+        ],
+        [
+          216,
+          382
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Near rear support and far raised knee retained. Front near forearm stays much higher/more horizontal than guide; pose identity correct but wrist trajectory mismatch remains.",
+      "eye_to_opaque_top_px": 114,
+      "eye_to_lowest_sole_px": 256,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 3,
+      "source": "assets/generated/H01/source/v5/frame_003-correction1.png",
+      "sha256": "6201d2cd164f66484bd6dde5311d03a6ba823eae40a0c4f3ef845c8992ee1e1a",
+      "phase": "flight far forward",
+      "support": null,
+      "source_pelvis_estimate": [
+        680,
+        825
+      ],
+      "target_pelvis": [
+        254,
+        307
+      ],
+      "translation": [
+        27,
+        32
+      ],
+      "opaque_bbox": [
+        67,
+        50,
+        410,
+        405
+      ],
+      "opaque_bottom": 405,
+      "floor_offset": null,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": null,
+      "manual_eye_center": [
+        306,
+        164
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          322,
+          350
+        ],
+        [
+          174,
+          349
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Both feet airborne; far leg forward and near arm forward. Back far elbow/hand sits lower than guide. Puff and face travel require loop review.",
+      "eye_to_opaque_top_px": 114,
+      "eye_to_lowest_sole_px": 241,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 4,
+      "source": "assets/generated/H01/source/v5/frame_004.png",
+      "sha256": "259f9ecad7c881ddb8cfef8f0e6a6ef6461b9293bcc0d163ee38973392e0db5a",
+      "phase": "far contact",
+      "support": "far",
+      "source_pelvis_estimate": [
+        650,
+        850
+      ],
+      "target_pelvis": [
+        256,
+        327
+      ],
+      "translation": [
+        39,
+        44
+      ],
+      "opaque_bbox": [
+        114,
+        66,
+        366,
+        443
+      ],
+      "opaque_bottom": 443,
+      "floor_offset": 3,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -2,
+        8
+      ],
+      "manual_eye_center": [
+        323,
+        182
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          299,
+          373
+        ],
+        [
+          205,
+          361
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Far support/near folded rear leg and near arm forward retained. Upper body/head sits higher relative to sole than000, despite similar eye-to-hair-top span; not just an oversized puff.",
+      "eye_to_opaque_top_px": 116,
+      "eye_to_lowest_sole_px": 261,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 5,
+      "source": "assets/generated/H01/source/v5/frame_005-correction1.png",
+      "sha256": "2be9e2cc5dba182a96b259a1ddeb5905468029fef86fa785997a6dc4bcdea4a2",
+      "phase": "far down/passing",
+      "support": "far",
+      "source_pelvis_estimate": [
+        650,
+        850
+      ],
+      "target_pelvis": [
+        262,
+        333
+      ],
+      "translation": [
+        45,
+        50
+      ],
+      "opaque_bbox": [
+        168,
+        92,
+        363,
+        437
+      ],
+      "opaque_bottom": 437,
+      "floor_offset": -3,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -8,
+        2
+      ],
+      "manual_eye_center": [
+        343,
+        203
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          278,
+          371
+        ],
+        [
+          245,
+          352
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Far support knee bent, near rear leg folded. Near arm back/far forward retained. More front-facing torso; upper-body span visibly shorter/lower than001.",
+      "eye_to_opaque_top_px": 111,
+      "eye_to_lowest_sole_px": 234,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 6,
+      "source": "assets/generated/H01/source/v5/frame_006-correction2.png",
+      "sha256": "ee6f1a0bd53142ab8f1dff4ea86def517811e868bfb3c4482a236f00c2dfcf11",
+      "phase": "far push-off, near knee forward",
+      "support": "far",
+      "source_pelvis_estimate": [
+        700,
+        825
+      ],
+      "target_pelvis": [
+        258,
+        323
+      ],
+      "translation": [
+        25,
+        48
+      ],
+      "opaque_bbox": [
+        113,
+        77,
+        356,
+        439
+      ],
+      "opaque_bottom": 439,
+      "floor_offset": -1,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": [
+        -6,
+        4
+      ],
+      "manual_eye_center": [
+        319,
+        192
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          333,
+          325
+        ],
+        [
+          216,
+          385
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Far rear support and near raised knee retained. Near arm back/far forward, but front far hand is much higher than guide. Stance travel remains unvalidated.",
+      "eye_to_opaque_top_px": 115,
+      "eye_to_lowest_sole_px": 247,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    },
+    {
+      "index": 7,
+      "source": "assets/generated/H01/source/v5/frame_007.png",
+      "sha256": "19de3d7455d9be1c5680ca42ae810bb19ae10b8fbaaaec0fca5f95ce677745b7",
+      "phase": "flight near forward",
+      "support": null,
+      "source_pelvis_estimate": [
+        710,
+        850
+      ],
+      "target_pelvis": [
+        254,
+        307
+      ],
+      "translation": [
+        17,
+        24
+      ],
+      "opaque_bbox": [
+        73,
+        46,
+        389,
+        405
+      ],
+      "opaque_bottom": 405,
+      "floor_offset": null,
+      "registration_y_uncertainty_canvas_px": 5,
+      "floor_offset_sensitivity": null,
+      "manual_eye_center": [
+        326,
+        164
+      ],
+      "manual_knee_centers_front_rear": [
+        [
+          312,
+          350
+        ],
+        [
+          169,
+          350
+        ]
+      ],
+      "manual_landmark_uncertainty_canvas_px": 6,
+      "visual_notes": "Both feet airborne; near leg forward, near arm back. Shoulder and hair arc differs from003. Original pose phase remains legible.",
+      "eye_to_opaque_top_px": 118,
+      "eye_to_lowest_sole_px": 241,
+      "manual_eye_uncertainty_canvas_px": 6,
+      "manual_knee_uncertainty_canvas_px": 15,
+      "knee_note": "Approximate joint centers; skirt occludes thigh/pelvis and some knees. Do not use these estimates as registration corrections."
+    }
+  ]
+}

@@ -130,7 +130,7 @@
       },
       "status": "needs-fix",
       "kind": "body",
-      "progress_note": "002correction3 provisionally selected.004correction1 rejected:arm phase copied000,sole432creates8pxhover. Original004 retained;next narrow original004+guide correction2. Run remains needs-fix."
+      "progress_note": "005c2provisionallyselected:top92\u219282,sole437unchanged,phasecoherent.002c4selected. Nextassembledr5withcompactstancecomparison;contact/posearcs/alpha/nativegatesopen."
     },
     {
       "id": "T00",
@@ -173,7 +173,7 @@
       },
       "status": "needs-fix",
       "kind": "test",
-      "progress_note": "All five source planes in diagnostic-v3; hashes/12sec timing verified; static bounds and live normal/quarter forward/return playback sampled. Needs-fix:continuous temporal/entry-exit,acceptedH01,modular terrain,FX/native checks."
+      "progress_note": "V4fiveplanes+H01r4 assembled;all8bounds/seams/stanceboards reviewed;hashes,encoding/timing verified;actual mutedplayback sampled. Toe retreat002/006 and exposurehold motion quantified;not accepted."
     },
     {
       "id": "G00",

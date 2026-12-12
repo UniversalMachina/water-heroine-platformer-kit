@@ -1,0 +1,68 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T13:47:23.158Z",
+  "completed_at": "2026-12-12T13:50:06.758274+00:00",
+  "asset": "H01-002-correction4",
+  "generation_executed": true,
+  "tool": "built-in image_gen",
+  "accepted": false,
+  "selected": true,
+  "source": "assets/generated/H01/source/v5/frame_002-correction4.png",
+  "sha256": "15a5957e74f2fd721151a46f5304eb12a2e115719d5e877c5dd9b34e332dd2d7",
+  "prompt": "assets/generated/H01/PROMPT-v5-002-correction4.md",
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_002-correction3.png": "f8fbf4af545a8e77a2de8eb173bffca00d755537198ae81eea24898f56b66192",
+    "references/motion/R03/white-guides/frame_002.png": "5eb5a84d2e79750c4aeddb08ac0f750e37e5ff96170a8de7613dfe329738bb03"
+  },
+  "audit": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "15a5957e74f2fd721151a46f5304eb12a2e115719d5e877c5dd9b34e332dd2d7",
+    "scale": 0.3333333333333333,
+    "translation": [
+      25,
+      48
+    ],
+    "opaque_bbox": [
+      120,
+      70,
+      353,
+      440
+    ],
+    "floor_y": 440,
+    "floor_offset": 0,
+    "rear_foot_lower_bbox": [
+      167,
+      420,
+      208,
+      440
+    ],
+    "low_alpha_1_to_8": 15974,
+    "nonzero_border": 5,
+    "manual_heel_export": [
+      164,
+      410
+    ],
+    "manual_toe_export": [
+      205,
+      436
+    ],
+    "manual_proxy_uncertainty_export_px": 3,
+    "predicted_001_to_002_world_proxy_delta_at_264": {
+      "heel": [
+        -12.5,
+        -13
+      ],
+      "toe": [
+        -18.5,
+        0
+      ]
+    },
+    "prediction_note": "Same unchanged registration and camera exposure-start formula as T00v4. Not new movie review or identical material-point tracking."
+  },
+  "next_action": "Repair H01drawing005 upper-body consistency as versionedcorrection2 using005-correction1 and actualR03guide005 only. Inspect001/005 opposite-phase comparison before editing; do not supply001whole-body pose. At fixed pelvis(650,850),legs/sole and canvas scale, redraw slightly longer upper torso with shoulders/head/puff about24\u201330sourcepx higher, preserving head size and near-arm-back/far-arm-forward identity. Target head/eye placement closer to001 without changing stance; retain existing3exportpxhover explicitly. Audit at1/3scale/translation(45,50). Then assemble r5 only after source selection;002reach is improved but incomplete,006stance,alpha and native checks remain open.",
+  "backup": "Local afterd222141; no scheduledpush."
+}

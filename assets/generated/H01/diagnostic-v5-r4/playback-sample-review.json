@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-12T05:56:02.444210+00:00",
+  "page": "audit/review/h01-v5-r4.html",
+  "method": "Hidden in-app browser, muted actual HTMLvideo playback, sparse full-page screenshots plus exact decoded boundary filmstrip.",
+  "samples": [
+    {
+      "id": "game",
+      "rate": 1,
+      "time_read": 0.2849,
+      "paused": false,
+      "muted": true,
+      "screenshot_drawing": 4
+    },
+    {
+      "id": "game",
+      "rate": 0.25,
+      "time_read": 1.3805,
+      "paused": false,
+      "muted": true,
+      "screenshot_drawing": 0
+    },
+    {
+      "id": "closeup",
+      "rate": 1,
+      "time_read": 0.2733,
+      "paused": false,
+      "muted": true,
+      "screenshot_drawing": 4
+    }
+  ],
+  "time_warning": "DOM reads precede screenshots and are not frame-synchronized. Screenshots inspected through tool; not saved as image files.",
+  "exact_decoded_frame_indices": [
+    14,
+    15,
+    19,
+    20,
+    24,
+    25,
+    34,
+    35,
+    39,
+    40
+  ],
+  "continuous_motion_accepted": false,
+  "limitations": "Sparse screenshots cannot prove continuous jitter, rhythm or foot-slip acceptance. Video-understanding skill inspected but its connector tools were not available; no such analysis was performed. No audio playback or native engine capture."
+}

@@ -1,0 +1,43 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T03:51:51.594Z",
+  "completed_at": "2026-12-12T04:22:59.822441+00:00",
+  "asset": "H01-004-correction3",
+  "generation_executed": true,
+  "tool": "built-in image_gen",
+  "accepted": false,
+  "selected": true,
+  "source": "assets/generated/H01/source/v5/frame_004-correction3.png",
+  "sha256": "a2fb86c7375f569e50a27d9e1687eb4dc292f012e94e2a45e9258ff9c8789ebb",
+  "prompt": "assets/generated/H01/PROMPT-v5-004-correction3.md",
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_004.png": "259f9ecad7c881ddb8cfef8f0e6a6ef6461b9293bcc0d163ee38973392e0db5a",
+    "references/motion/R03/white-guides/frame_004.png": "5b7ed3514528b4a3db8a04997d0a3f2fd2e1f724a5d669da9398472e6cd5bc48"
+  },
+  "audit": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "a2fb86c7375f569e50a27d9e1687eb4dc292f012e94e2a45e9258ff9c8789ebb",
+    "scale": 0.3333333333333333,
+    "translation": [
+      39,
+      44
+    ],
+    "opaque_bbox": [
+      114,
+      84,
+      369,
+      444
+    ],
+    "floor_y": 440,
+    "floor_offset": 4,
+    "low_alpha_1_to_8": 22530,
+    "nonzero_border": 13
+  },
+  "inspection": "Raw, guide/original/plum/turquoise, opposite000proportion comparison and gamewhite/plum/turquoise visually inspected.",
+  "next_action": "Build a separate diagnostic-v5-r4 using selected002c3/003c1/004c3/005c1/006c2 and original000/001/007 at unchanged1/3scale/pelvis translations. Save all-source hashes, contact/alpha/guide sheets and silent60fps game/close loops at12drawings/sec; inspect the assembled loop and exact003\u2192004\u2192005 plus007\u2192000 boundaries before any further generation. Keep004+4px penetration,005\u22123px hover,006\u22121px hover, wrist arcs/torso variance/alpha residue/stride264px/s as open. Refresh the separate five-plane scene only after assessing r4; no new states/regions.",
+  "backup": "Local afterd222141; no scheduled push."
+}
