@@ -1,0 +1,876 @@
+{
+  "method": "Manual visual estimates on full-size matched-hip guide/r6 pairs. S shoulder attachment, E elbow center, W wrist joint before hand; not hand centroid. Coordinates512exportpx. No capture/automatic fit/rig.",
+  "uncertainty_export_px": {
+    "visible_wrist": 6,
+    "visible_elbow": 8,
+    "shoulder_attachment": 12,
+    "occluded_points": "null unless attachment is reasonably inferable; inferred shoulders still approximate"
+  },
+  "caution": "Uncertainty bounds are visual sensitivity assumptions, not statistical confidence. Elbow angles and path differences should not be treated as exact or all equally reliable. Missing points are not interpolated.",
+  "records": [
+    {
+      "drawing": 0,
+      "notes": "Guide near shoulder inferred through torso; heroine far shoulder partly occluded. Arm identities clear.",
+      "guide": {
+        "near": [
+          [
+            277,
+            236
+          ],
+          [
+            207,
+            278
+          ],
+          [
+            194,
+            318
+          ]
+        ],
+        "far": [
+          [
+            306,
+            264
+          ],
+          [
+            316,
+            301
+          ],
+          [
+            349,
+            305
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            264,
+            237
+          ],
+          [
+            204,
+            250
+          ],
+          [
+            181,
+            271
+          ]
+        ],
+        "far": [
+          [
+            294,
+            246
+          ],
+          [
+            313,
+            280
+          ],
+          [
+            333,
+            261
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -83,
+              82
+            ],
+            "wrist_minus_elbow": [
+              -13,
+              40
+            ],
+            "elbow_angle_degrees": 139.0
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              43,
+              41
+            ],
+            "wrist_minus_elbow": [
+              33,
+              4
+            ],
+            "elbow_angle_degrees": 112.0
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -83,
+              34
+            ],
+            "wrist_minus_elbow": [
+              -23,
+              21
+            ],
+            "elbow_angle_degrees": 149.8
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              39,
+              15
+            ],
+            "wrist_minus_elbow": [
+              20,
+              -19
+            ],
+            "elbow_angle_degrees": 75.7
+          }
+        }
+      }
+    },
+    {
+      "drawing": 1,
+      "notes": "Far guide arm not separable; heroine far wrist hidden. No invented complete trajectory.",
+      "guide": {
+        "near": [
+          [
+            279,
+            250
+          ],
+          [
+            263,
+            286
+          ],
+          [
+            280,
+            337
+          ]
+        ],
+        "far": [
+          null,
+          null,
+          null
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            298,
+            240
+          ],
+          [
+            280,
+            271
+          ],
+          [
+            299,
+            311
+          ]
+        ],
+        "far": [
+          [
+            264,
+            248
+          ],
+          [
+            250,
+            266
+          ],
+          null
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              1,
+              87
+            ],
+            "wrist_minus_elbow": [
+              17,
+              51
+            ],
+            "elbow_angle_degrees": 137.6
+          },
+          "far": {}
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              1,
+              71
+            ],
+            "wrist_minus_elbow": [
+              19,
+              40
+            ],
+            "elbow_angle_degrees": 124.5
+          },
+          "far": {}
+        }
+      }
+    },
+    {
+      "drawing": 2,
+      "notes": "Near forearm bends forward more tightly and wrist remains higher relative to shoulder than guide.",
+      "guide": {
+        "near": [
+          [
+            296,
+            242
+          ],
+          [
+            296,
+            305
+          ],
+          [
+            318,
+            322
+          ]
+        ],
+        "far": [
+          [
+            244,
+            247
+          ],
+          [
+            222,
+            255
+          ],
+          [
+            216,
+            304
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            294,
+            237
+          ],
+          [
+            285,
+            271
+          ],
+          [
+            328,
+            280
+          ]
+        ],
+        "far": [
+          [
+            264,
+            232
+          ],
+          [
+            223,
+            246
+          ],
+          [
+            204,
+            278
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              22,
+              80
+            ],
+            "wrist_minus_elbow": [
+              22,
+              17
+            ],
+            "elbow_angle_degrees": 127.7
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -28,
+              57
+            ],
+            "wrist_minus_elbow": [
+              -6,
+              49
+            ],
+            "elbow_angle_degrees": 117.0
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              34,
+              43
+            ],
+            "wrist_minus_elbow": [
+              43,
+              9
+            ],
+            "elbow_angle_degrees": 87.0
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -60,
+              46
+            ],
+            "wrist_minus_elbow": [
+              -19,
+              32
+            ],
+            "elbow_angle_degrees": 139.6
+          }
+        }
+      }
+    },
+    {
+      "drawing": 3,
+      "notes": "Both identities clear; shoulder attachments approximate. Near forward wrist height relative to shoulder close to guide.",
+      "guide": {
+        "near": [
+          [
+            307,
+            235
+          ],
+          [
+            350,
+            275
+          ],
+          [
+            369,
+            250
+          ]
+        ],
+        "far": [
+          [
+            260,
+            210
+          ],
+          [
+            208,
+            201
+          ],
+          [
+            189,
+            235
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            269,
+            212
+          ],
+          [
+            296,
+            245
+          ],
+          [
+            339,
+            225
+          ]
+        ],
+        "far": [
+          [
+            248,
+            209
+          ],
+          [
+            204,
+            214
+          ],
+          [
+            179,
+            240
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              62,
+              15
+            ],
+            "wrist_minus_elbow": [
+              19,
+              -25
+            ],
+            "elbow_angle_degrees": 84.3
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -71,
+              25
+            ],
+            "wrist_minus_elbow": [
+              -19,
+              34
+            ],
+            "elbow_angle_degrees": 109.4
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              70,
+              13
+            ],
+            "wrist_minus_elbow": [
+              43,
+              -20
+            ],
+            "elbow_angle_degrees": 104.3
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -69,
+              31
+            ],
+            "wrist_minus_elbow": [
+              -25,
+              26
+            ],
+            "elbow_angle_degrees": 140.4
+          }
+        }
+      }
+    },
+    {
+      "drawing": 4,
+      "notes": "Forward near arm and back far arm identities clear; both painted wrists higher relative to shoulders.",
+      "guide": {
+        "near": [
+          [
+            296,
+            250
+          ],
+          [
+            316,
+            300
+          ],
+          [
+            363,
+            298
+          ]
+        ],
+        "far": [
+          [
+            242,
+            248
+          ],
+          [
+            221,
+            259
+          ],
+          [
+            215,
+            302
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            286,
+            247
+          ],
+          [
+            310,
+            273
+          ],
+          [
+            341,
+            263
+          ]
+        ],
+        "far": [
+          [
+            259,
+            240
+          ],
+          [
+            219,
+            247
+          ],
+          [
+            207,
+            265
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              67,
+              48
+            ],
+            "wrist_minus_elbow": [
+              47,
+              -2
+            ],
+            "elbow_angle_degrees": 109.4
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -27,
+              54
+            ],
+            "wrist_minus_elbow": [
+              -6,
+              43
+            ],
+            "elbow_angle_degrees": 125.6
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              55,
+              16
+            ],
+            "wrist_minus_elbow": [
+              31,
+              -10
+            ],
+            "elbow_angle_degrees": 114.8
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              -52,
+              25
+            ],
+            "wrist_minus_elbow": [
+              -12,
+              18
+            ],
+            "elbow_angle_degrees": 133.6
+          }
+        }
+      }
+    },
+    {
+      "drawing": 5,
+      "notes": "Guide near shoulder/elbow obscured; visible near wrist only. Heroine torso more front-facing. Do not force an angle from missing points.",
+      "guide": {
+        "near": [
+          null,
+          null,
+          [
+            267,
+            354
+          ]
+        ],
+        "far": [
+          [
+            288,
+            251
+          ],
+          [
+            271,
+            306
+          ],
+          [
+            304,
+            343
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            292,
+            231
+          ],
+          [
+            243,
+            249
+          ],
+          [
+            231,
+            289
+          ]
+        ],
+        "far": [
+          [
+            302,
+            250
+          ],
+          [
+            315,
+            286
+          ],
+          [
+            334,
+            307
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {},
+          "far": {
+            "wrist_minus_shoulder": [
+              16,
+              92
+            ],
+            "wrist_minus_elbow": [
+              33,
+              37
+            ],
+            "elbow_angle_degrees": 121.1
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -61,
+              58
+            ],
+            "wrist_minus_elbow": [
+              -12,
+              40
+            ],
+            "elbow_angle_degrees": 126.9
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              32,
+              57
+            ],
+            "wrist_minus_elbow": [
+              19,
+              21
+            ],
+            "elbow_angle_degrees": 157.7
+          }
+        }
+      }
+    },
+    {
+      "drawing": 6,
+      "notes": "Guide far shoulder partly occluded. Far elbow/wrist direction is clear: guide wrist below elbow, heroine above elbow. Strongest visible direction mismatch.",
+      "guide": {
+        "near": [
+          [
+            275,
+            239
+          ],
+          [
+            220,
+            283
+          ],
+          [
+            213,
+            332
+          ]
+        ],
+        "far": [
+          [
+            303,
+            260
+          ],
+          [
+            300,
+            306
+          ],
+          [
+            307,
+            313
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            276,
+            238
+          ],
+          [
+            215,
+            261
+          ],
+          [
+            193,
+            290
+          ]
+        ],
+        "far": [
+          [
+            297,
+            248
+          ],
+          [
+            314,
+            272
+          ],
+          [
+            335,
+            250
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -62,
+              93
+            ],
+            "wrist_minus_elbow": [
+              -7,
+              49
+            ],
+            "elbow_angle_degrees": 136.8
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              4,
+              53
+            ],
+            "wrist_minus_elbow": [
+              7,
+              7
+            ],
+            "elbow_angle_degrees": 131.3
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -83,
+              52
+            ],
+            "wrist_minus_elbow": [
+              -22,
+              29
+            ],
+            "elbow_angle_degrees": 147.8
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              38,
+              2
+            ],
+            "wrist_minus_elbow": [
+              21,
+              -22
+            ],
+            "elbow_angle_degrees": 79.0
+          }
+        }
+      }
+    },
+    {
+      "drawing": 7,
+      "notes": "Near back/far forward identities clear. Attachment estimates approximate; compare with003 and wrap000.",
+      "guide": {
+        "near": [
+          [
+            260,
+            220
+          ],
+          [
+            191,
+            213
+          ],
+          [
+            168,
+            243
+          ]
+        ],
+        "far": [
+          [
+            311,
+            244
+          ],
+          [
+            344,
+            262
+          ],
+          [
+            370,
+            238
+          ]
+        ]
+      },
+      "heroine": {
+        "near": [
+          [
+            270,
+            211
+          ],
+          [
+            199,
+            208
+          ],
+          [
+            174,
+            236
+          ]
+        ],
+        "far": [
+          [
+            298,
+            231
+          ],
+          [
+            326,
+            252
+          ],
+          [
+            354,
+            226
+          ]
+        ]
+      },
+      "metrics": {
+        "guide": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -92,
+              23
+            ],
+            "wrist_minus_elbow": [
+              -23,
+              30
+            ],
+            "elbow_angle_degrees": 121.7
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              59,
+              -6
+            ],
+            "wrist_minus_elbow": [
+              26,
+              -24
+            ],
+            "elbow_angle_degrees": 108.7
+          }
+        },
+        "heroine": {
+          "near": {
+            "wrist_minus_shoulder": [
+              -96,
+              25
+            ],
+            "wrist_minus_elbow": [
+              -25,
+              28
+            ],
+            "elbow_angle_degrees": 129.3
+          },
+          "far": {
+            "wrist_minus_shoulder": [
+              56,
+              -5
+            ],
+            "wrist_minus_elbow": [
+              28,
+              -26
+            ],
+            "elbow_angle_degrees": 100.3
+          }
+        }
+      }
+    }
+  ]
+}

@@ -110,3 +110,19 @@ H01/audit-landmarks-v1 contains current selected8drawings, all-guide static comp
 ## Evidence addendum — 2026-12-12 06:03UTC
 
 T00diagnostic-v4 combines allfiveindependentplanes with H01r4. All8bounds/seams,worldstance and footgrid boards inspected;sourcehashes/silent60fps/12/sec timeline verified. Actual mutednormal/quarter/return sampled. Stance heel/toe proxies and within-exposure motion quantified; no continuous/stride/native pass. See T00diagnostic-v4/REVIEW.md.
+
+## Evidence addendum — 2026-12-12 19:31 UTC
+
+H01 diagnostic-v5-r5 combines latest selected corrections. All eight guide pairs, three alpha sheets, exact boundary/stance boards reviewed. Video Understanding is now available and returned all16 exposure-start frames across two cycles for inspection. This supersedes earlier tool-unavailable notes, but does not constitute continuous normal-speed playback or native acceptance. Contact and world-travel defects remain; see r5/REVIEW.md.
+
+## Evidence addendum — 2026-12-12 21:29 UTC
+
+H01 travel-audit-r5 tests actual R03 and unchanged heroine exports at three constant ground speeds with12/sec drawing exposures. Both support halves and the wrap inspected through video samples/local decodes; no single speed resolves uneven stance. Guide support proxies and shoe silhouette extents are explicitly different measurements. No full continuous/native acceptance. Exact next repair and limitations are in its REVIEW.md.
+
+## Evidence addendum — 2026-12-12 23:03 UTC
+
+H01r6 includes selected001c2 at unchanged scale/registration. All guide/alpha/phase-boundary/stance boards and nine video exposures including wrap inspected; no blank reset. Contact and arm path questions remain; absolute stick-guide wrist positions will not be forced onto different stylized torso proportions without a shoulder-relative audit. No continuous/native pass.
+
+## Evidence addendum — 2026-12-13 14:14 UTC
+
+All8 actual R03/r6 shoulder-relative arm paths inspected with annotated full-size pairs. Unreliable occluded points are null; manual coordinates/angles are approximate.006 far hand rises prematurely relative to guide, while003/007 flight paths are broadly coherent. One targeted correction specified; no new movie/continuous/native acceptance.

@@ -1,0 +1,26 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T22:29:17.618Z",
+  "completed_at": "2026-12-12T22:31:50.384208+00:00",
+  "generation_executed": true,
+  "accepted": false,
+  "selected_provisionally": true,
+  "asset": "H01",
+  "batch": "001-correction2",
+  "evidence_sha256": {
+    "assets/generated/H01/source/v5/frame_001-correction2.png": "823cc8652a2544243944b8011cd07d70cf1de1b5c5b9cbd0e9d2146c6c0e01f5",
+    "assets/generated/H01/PROMPT-v5-001-correction2.md": "abb04608cce4f25ae57616f2d03c6da3bcd52f96343a51cd05ec038b5aa36c01",
+    "assets/generated/H01/audit-v5/001-correction2-same-registration.png": "62b16211a8d372743154b1851c9b3136e445f22359df48ae858d2d9ef3c69797",
+    "assets/generated/H01/audit-v5/001-correction2-edge-close.png": "b1d2f7d1de5a1408cab7bd288614f7cc2f529752be72936edc731b4de49f8311",
+    "assets/generated/H01/audit-v5/001-correction2-guide-alpha.png": "7bffa99cf5fa924ba7dbf36fcaa6aeba65ca61e1b097a0fd9d61f2fa9be503b2",
+    "assets/generated/H01/audit-v5/001-correction2-alpha-stats.json": "f19aa634a306810d817fc85aac972c5461c927485cb8ebce5bee6bb8a0ba6048",
+    "assets/generated/H01/audit-v5/001-correction2-stance-prediction.json": "00d8faa79de2a2782c51c7903e8e3d1fe56e15945df908e2449be94c5241783e",
+    "assets/generated/H01/audit-v5/001-correction2-foot-comparison.png": "8785b70bd720c55bfd78724e2254939273b82a6498004ee10108e1530a7da39b",
+    "assets/generated/H01/audit-v5/001-correction2-game-scale.png": "dd87d4e7d8171de9f84e2b4d91852ff2c96bafb63e0fdf9d876a1a12a57e11b9",
+    "assets/generated/H01/audit-v5/001-correction2-generation.json": "dfb88b402948cbd3c5b6170f73440865941540cfccf9885ab89dbab2b65a29cc",
+    "assets/generated/H01/audit-v5/001-correction2-all-versions.png": "c85234db2d598b9684c243ae57c9128d0a529cf5bd030c617a6ce293ca092bf2",
+    "tools/audit_run_001_correction2.py": "54fda7f99b864f0f46253c6fd065c02e391e774cfa75d8ba490f293d9604f59b"
+  },
+  "next_action": "Assemble a separate H01diagnostic-v5-r6 from001c2/002c4/003c1/004c3/005c2/006c2 and originals000/007, retaining existing scale and pelvis translations. Inspect all guide/alpha sheets and exact000\u2192001\u2192002 plus007\u2192000 boundaries; encode silent12/sec game/close loops. Reuse the compact264px/s stance comparison with new001 proxies and inspect available video samples. Do not regenerate the full20-second parallax scene. Stop subpixel sole retries; evaluate whole-loop motion, wrist arcs and identity before the next targeted source edit. Contact001\u22121/004+4/005\u22123/006\u22121, raw alpha and continuous/native checks remain open.",
+  "backup": "Local after adc65d8; no scheduled push"
+}

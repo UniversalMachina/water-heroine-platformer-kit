@@ -1,0 +1,210 @@
+{
+  "method": "New static compositions using current r6 exports and the T00v4 placement/speed contract; not decoded T00v4 footage. World x = 22*drawing +302 +export_x/2. Visible proxies may change with foot shape/roll and are not identical material points. No fitted speed.",
+  "speed_px_s": 264,
+  "drawing_fps": 12,
+  "within_five_render_frame_hold_world_translation_px": 17.6,
+  "records": [
+    {
+      "drawing": 0,
+      "camera_x": 0,
+      "landmarks": {
+        "heel": {
+          "export": [
+            270,
+            436
+          ],
+          "world": [
+            437.0,
+            618.0
+          ]
+        },
+        "toe": {
+          "export": [
+            323,
+            436
+          ],
+          "world": [
+            463.5,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3
+    },
+    {
+      "drawing": 1,
+      "camera_x": 22,
+      "landmarks": {
+        "heel": {
+          "export": [
+            220,
+            435
+          ],
+          "world": [
+            434.0,
+            617.5
+          ]
+        },
+        "toe": {
+          "export": [
+            275,
+            435
+          ],
+          "world": [
+            461.5,
+            617.5
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "world_delta_from_previous": {
+        "heel": [
+          -3.0,
+          -0.5
+        ],
+        "toe": [
+          -2.0,
+          -0.5
+        ]
+      }
+    },
+    {
+      "drawing": 2,
+      "camera_x": 44,
+      "landmarks": {
+        "heel": {
+          "export": [
+            164,
+            410
+          ],
+          "world": [
+            428.0,
+            605.0
+          ]
+        },
+        "toe": {
+          "export": [
+            205,
+            436
+          ],
+          "world": [
+            448.5,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "world_delta_from_previous": {
+        "heel": [
+          -6.0,
+          -12.5
+        ],
+        "toe": [
+          -13.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "drawing": 4,
+      "camera_x": 88,
+      "landmarks": {
+        "heel": {
+          "export": [
+            274,
+            440
+          ],
+          "world": [
+            527.0,
+            620.0
+          ]
+        },
+        "toe": {
+          "export": [
+            335,
+            440
+          ],
+          "world": [
+            557.5,
+            620.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3
+    },
+    {
+      "drawing": 5,
+      "camera_x": 110,
+      "landmarks": {
+        "heel": {
+          "export": [
+            225,
+            433
+          ],
+          "world": [
+            524.5,
+            616.5
+          ]
+        },
+        "toe": {
+          "export": [
+            276,
+            433
+          ],
+          "world": [
+            550.0,
+            616.5
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "world_delta_from_previous": {
+        "heel": [
+          -2.5,
+          -3.5
+        ],
+        "toe": [
+          -7.5,
+          -3.5
+        ]
+      }
+    },
+    {
+      "drawing": 6,
+      "camera_x": 132,
+      "landmarks": {
+        "heel": {
+          "export": [
+            159,
+            411
+          ],
+          "world": [
+            513.5,
+            605.5
+          ]
+        },
+        "toe": {
+          "export": [
+            202,
+            436
+          ],
+          "world": [
+            535.0,
+            618.0
+          ]
+        }
+      },
+      "manual_export_uncertainty_px": 3,
+      "world_delta_from_previous": {
+        "heel": [
+          -11.0,
+          -11.0
+        ],
+        "toe": [
+          -15.0,
+          1.5
+        ]
+      }
+    }
+  ]
+}

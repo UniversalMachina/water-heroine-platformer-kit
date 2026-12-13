@@ -249,3 +249,75 @@ Sole stays437, retaining3exportpxhover. No foot pinning or per-frame scaling. Pr
 No broadmatte/conspicuouswhitefringe on inspected3background/game boards. Raw contour residue persists:14496pixels alpha1..8,zero nontransparentborderpixels. No cleanup,rig or interpolation. Sourcehash,raw,prompt,actualrefs,alignedexport,statsandboards saved. Fileslocal afterd222141; no scheduledpush.
 
 Next: Assemble separate H01diagnostic-v5-r5 using002c4/003c1/004c3/005c2/006c2 and original000/001/007 at existing1/3scale/pelvis translations. Inspect all guide/alpha sheets and exact004→005→006 plus007→000 boundaries; encode silent12drawings/sec game/close loops and review available playback. Include a compact revised heel/toe stance comparison using current002/005 without regenerating the full20secscene. Keep contact004+4/005−3/006−1,remainingrearreach/wristarcs/rawalpha and continuous/native checks open; choose the next repair from assembled evidence, no laterstates/regions.
+
+## Scheduled batch — 2026-12-12 19:31 UTC: r5 assembly
+
+All selected corrections assembled with unchanged registration. All guide/alpha sheets, exact phase-boundary filmstrip, revised foot grid/stance board and16 actual video exposure samples across two cycles inspected. No blank reset;005 proportions improved, but contact offsets+4/−3/−1 and stance retreat remain. Video Understanding now available; sampled frames are not continuous normal-speed acceptance. Sources, old diagnostics and T00v4 preserved. No generation or push. See diagnostic-v5-r5/REVIEW.md.
+
+Next: Compare the current r5 stance trajectories with the actual R03 guide before further source edits. Build one compact moving-ground diagnostic at constant 264/360/396 game px/sec, each at 12 drawings/sec with unchanged registration, alongside guide stance measurements. These are explicit trial speeds, not accepted settings. Inspect both support halves and the 007→000 seam; choose one coherent cadence/travel policy or record why pose correction is required. Do not fit roots per drawing, pin feet, interpolate, or regenerate the full 20-second scene. Keep contact offsets, wrist arcs, raw alpha and native checks open.
+
+## Scheduled batch — 2026-12-12 21:29 UTC: guide/travel comparison
+
+Built and inspected three constant-speed trials at264/360/396 with unchanged r5 registration and actual R03 guides. Faster speeds worsen early near stance while helping late stance; none accepted. Matched-hip support silhouettes show000/001 forward placement also contributes to the mismatch, so stop extending002 alone. Nine video exposure samples and local exact decodes include both support halves and the wrap. No continuous/native pass or new generation. See travel-audit-r5/REVIEW.md.
+
+Next: Create H01 drawing001 correction1 from original frame_001.png and actual R03 white-guide001. Inspect the new guide-foot-comparison first. At fixed source pelvis(660,880), whole-body scale and sole height, redraw the near support ankle/sandal about36 source pixels LEFT (12 export pixels), with a natural knee connection; preserve foot size, upper body, arms, far leg, costume and alpha. Target lower foot right edge near276 rather than288 at unchanged1/3 scale/translation(42,40), floor440. This tests the excessive forward passing-foot placement without moving the whole drawing or repeatedly extending002. Audit guide/alpha/game-scale and predicted000→001→002 stance before selecting; retain the original if anatomy or contact regresses. Keep264px/s provisional and all later states gated.
+
+## Scheduled batch — 2026-12-12 21:59 UTC: 001-correction1 unselected
+
+Inspected original001, actual R03guide001 and the matched-hip support-foot comparison before generating. Only original001 and guide001 were supplied as actual built-in image references. Exact prompt and input hashes retained;1254x1254RGBA raw copied immediately. Requested near support ankle/sandal36sourcepx left, preserving original sole height, body placement and all other features.
+
+Inspected raw, same-registration guide/old/new plum/turquoise board, adjacent000/old001/new001/002c4 at gameplay scale on white/plum/turquoise, enlarged foot grid and native-size raw face/shoulder edge crop. Broad near-support/far-folded-leg phase, lowered near arm, face/costume palette remain coherent. Upper-body silhouette top80→79exportpx. Small hair, face, sash, skirt and far-foot contour/placement changes remain; the edit did not preserve all unrelated pixels.
+
+The near foot moved farther left than requested: lower foot right288→269, versus intended276. Lower-foot span230..288→208..269 is slightly wider. Sole440→442 adds2exportpx penetration, so the contact-preservation condition failed. Keep the original001 selected. The new attempt is retained but is not an accepted replacement, despite improved horizontal late-stance prediction.
+
+Manual new heel(211,438)/toe(267,438), approximately±3exportpx, imply264px/s000→001 heel−7.5/toe−6gamepx and001→002 heel−1.5/toe−9. These are static predictions from visible contours, not material tracking or reviewed motion. No fitted roots, foot pinning or interpolation. R5 and all existing movies remain unchanged.
+
+No broad white matte or conspicuous bright fringe seen on the inspected composite boards. Raw residue persists:14696pixels alpha1..8; zero nontransparent border pixels. No alpha cleanup was performed. Small contact offsets elsewhere, wrist arcs, continuous playback, travel policy and native checks remain open.
+
+Sources, prompt, actual reference hashes, aligned export, statistics and all inspection boards saved. Built-in subscription image tool used; no paid API, account change or push. Local afteradc65d8.
+
+Next: Create H01 drawing001 correction2 using001-correction1 and the actual R03 white-guide001. Keep the upper body, pelvis(660,880), arms, airborne far leg, scale and canvas fixed. Narrowly redraw the near support ankle/sandal21 source pixels RIGHT and6 source pixels UP from correction1, with a natural lower-leg connection and unchanged sandal size; target export lower-right edge276 and sole440 at1/3 scale/translation(42,40). Original001 stays selected until the corrected result preserves contact and anatomy. Audit old/c1/c2 plus000/002 on white/plum/turquoise at game scale before selection; no new diagnostic movie until source selection.
+
+## Scheduled batch — 2026-12-12 22:29 UTC: 001-correction2 selected provisionally
+
+Inspected001c1, actual R03guide001 and the foot-comparison board before generation. Only001c1 and guide001 supplied as actual built-in image inputs; exact prompt/ref hashes saved and raw1254RGBA copied immediately. Requested near support ankle/sandal21sourcepx right and6up, fixed body placement and other limbs.
+
+Inspected raw, guide/c1/c2 plum/turquoise board, adjacent000/c1/c2/002c4 at game scale on white/plum/turquoise, all three001 versions on those backgrounds, enlarged foot grid and raw face/shoulder edge crop. Correct near-support/far-folded-leg phase and lowered near arm remain. Palette, face/puff and costume broadly coherent. Small hair/face/sash/skirt/far-foot shifts persist. Top78 versus79c1 and80original; no whole-figure rescale or translation applied.
+
+Foot lower-right269→278 (target276; original288); sole442→439 (target440) removes prior2px penetration but leaves1exportpx hover. Lower-foot span216..278 versus208..269c1 and230..288original remains slightly broader. Provisionally selectc2 for the next sequence diagnostic: horizontal placement is closer to intended, pose remains coherent and the remaining half-game-pixel vertical offset is explicitly open. This is not exact contact preservation or an acceptance pass. Stop subpixel sole retries and evaluate the assembled motion before another correction.
+
+Manual heel(220,435)/toe(275,435), approximately±3exportpx, predicts264px/s000→001 heel−3/toe−2gamepx and001→002 heel−6/toe−13. Original toe values were+3.5/−18.5. These are visible-contour predictions, not material tracking or reviewed motion; root speed remains provisional.
+
+No broad matte or conspicuous white fringe on the inspected boards. Raw alpha residue persists:10956pixels alpha1..8 and zero nonzero border pixels. No alpha cleanup, rig, per-frame fit or interpolation. R5 and earlier sources/movies preserved; no new movie or full-scene regeneration. Whole-loop wrist/identity/edge and continuous/native checks remain open.
+
+Exact prompt, actual references/hashes, raw, aligned export, statistics and inspection evidence saved. Built-in subscription tool used, no paid API/account change/push. Local afteradc65d8.
+
+Next: Assemble a separate H01diagnostic-v5-r6 from001c2/002c4/003c1/004c3/005c2/006c2 and originals000/007, retaining existing scale and pelvis translations. Inspect all guide/alpha sheets and exact000→001→002 plus007→000 boundaries; encode silent12/sec game/close loops. Reuse the compact264px/s stance comparison with new001 proxies and inspect available video samples. Do not regenerate the full20-second parallax scene. Stop subpixel sole retries; evaluate whole-loop motion, wrist arcs and identity before the next targeted source edit. Contact001−1/004+4/005−3/006−1, raw alpha and continuous/native checks remain open.
+
+## Scheduled batch — 2026-12-12 23:03 UTC: r6 assembly
+
+Selected001c2 assembled with all prior chosen corrections at unchanged registration. All guide/alpha/boundary/stance boards and nine video exposure samples including wrap inspected. No blank reset; contact/travel, arm arcs and raw alpha remain open. Both silent60fps encodes and source hashes verified. No full scene regeneration or acceptance. See diagnostic-v5-r6/REVIEW.md.
+
+Next: Audit r6 arm trajectories before another generation: make matched-hip, full-size R03/heroine pairs with visually estimated near/far shoulders, elbows and wrists for all8 drawings, documenting uncertainty and occlusion. Compare shoulder-relative hand paths and elbow bends, not absolute guide coordinates alone, because the stylized torso/head proportions differ. Inspect000→001→002→003 and004→005→006→007→000. Identify the largest supported arc/identity defect and specify one source correction with actual guide/identity inputs; if the stylized arc is coherent, record that decision instead of forcing exact stick-figure proportions. Preserve r6 and all sources; no new foot micro-adjustment or full scene regeneration.
+
+## Scheduled batch — 2026-12-13 14:14 UTC: shoulder-relative arm audit
+
+All8 matched-hip full-size pairs, manual joint annotations and shoulder-relative wrist paths inspected. Occluded points left null. Flight003/007 relative paths broadly coherent;006 far fist rises prematurely beside the face compared with the guide push-off. Select one narrow006 far-forearm correction next, preserving near arm/feet/registration. Other arc differences remain documented. No generation or temporal/native pass. See arm-audit-r6/REVIEW.md.
+
+Next: Create H01 drawing006 correction3 using006-correction2 and actual R03 white-guide006 as the only generation inputs. Preserve whole-body canvas/scale, pelvis(700,825), head/hair, near arm swept back, both legs/feet and existing sole439 at unchanged1/3scale/translation(25,48). Redraw only the FAR forearm/hand that is currently raised beside the face: keep its shoulder/upper-arm/elbow approximately fixed, rotate the forearm down so wrist sits around export(307,307) and fist around(310,321), below the elbow around(314,272), consistent with guide006. These are approximate pose targets, not a pixel-fit mandate; retain natural forearm length and ivory wrap. Preserve correct near/far identity. Audit005→006→007, guide/alpha/game scale and contact before selecting; keep current006 if unrelated anatomy/feet regress. No foot micro-adjustment or full scene regeneration.
+
+## Scheduled batch — 2026-12-13 14:50 UTC: 006-correction3 selected provisionally
+
+Inspected006c2, actual R03guide006 and annotated shoulder-relative audit before generation. Only006c2 and guide006 supplied as actual image inputs. Exact prompt/hash record saved;1254RGBA raw copied immediately. Requested the far forearm/hand rotate down from its premature face-high pose, preserving near arm/body/feet.
+
+Inspected raw, guide/c2/c3 plum/turquoise board,005c2/c2/c3/007 at game scale on white/plum/turquoise, native-size edited arm/edge crop and revised joint comparison. Far forearm now points down and fist sits near waist/raised knee rather than face. Near arm remains swept back and near raised/far supporting leg identities remain. This restores a clearer lower-hand phase before007 flight, statically. No full temporal acceptance.
+
+Estimated new far shoulder(297,248), elbow(305,264), wrist(316,282), fist(326,291), with the audit's visual uncertainties. Wrist is18px below elbow versus22px above before; shoulder-relative wrist(19,34) versus(38,2)before, guide approximately(4,53). The exact lower target was only partly reached and elbow shifted modestly. Do not force a further pixel-target retry before sequence review; the key direction/phase correction is achieved.
+
+At unchanged1/3scale/translation(25,48), opaque top77→76, sole439→440 and rear support lower-right205→206. Contact does not regress. Small hair, face, sash/skirt and contour changes persist. Provisionally selectc3 for the next assembly while preservingc2 and r6.
+
+No broad white matte or conspicuous bright fringe on the inspected composites. Raw residue increased:22682pixels alpha1..8 versus19778,70nonzero border pixels versus22; all border pixels have alpha1. Counts are not a visual pass or automatic rejection. Alpha cleanup remains open; no cleanup, rig, fitting or interpolation performed.
+
+Exact prompt, actual references/hashes, raw, aligned export, stats, manual joint measurements and inspection boards saved. Built-in subscription tool only; no paid API/account change/push. Local afteradc65d8. Existing full-scene/video outputs unchanged.
+
+Next: Create H01 drawing002 correction5 using002-correction4 and actual R03 white-guide002 only. Preserve whole-body size/canvas, pelvis(700,825), head/hair, far arm swept back, both legs and sole440 at unchanged1/3scale/translation(25,48). Redraw only the NEAR forward forearm/hand: retain shoulder and elbow around export(285,271), lower the forearm from its almost-horizontal position toward wrist(315,306) and fist(326,317), with natural length and ivory wrap. These are approximate adapted targets, not an exact stick-figure fit. Preserve near/far identity and all foot placement. Audit001c2→002→003c1 plus guide/alpha/game-scale/contact before selection. Then combine selected002/006 arm corrections in a new diagnostic; preserve r6 and avoid another full-scene regeneration until source selection.

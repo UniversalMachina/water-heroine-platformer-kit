@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-12-13T16:27:47.469973+00:00",
+  "trigger": "Explicit user request to upload remaining production files to GitHub",
+  "previous_verified_commit": "adc65d893bfc0f7a165ab233abb71cd3623c316e",
+  "generation_executed": false,
+  "new_visual_acceptance": false,
+  "pending_asset": "H01 drawing002 correction5 final board audit/selection",
+  "evidence_sha256": {
+    "assets/generated/H01/source/v5/frame_002-correction5.png": "4ca6afd50a84eec1f9e2f9046b770d004328c4d421704464aea37f499c13c04e",
+    "assets/generated/H01/PROMPT-v5-002-correction5.md": "a4043ae73b74e6a5b934950d7e5faaa603d52e309c83b5fcf71d297c731c64e5",
+    "assets/generated/H01/audit-v5/002-correction5-generation.json": "d7e64c9a68a6e9586e65e1e385109e84d87d24444dd98f4e756cd35a0833dddb"
+  },
+  "backup_scope": "All nonignored current project work; exclusions documented in docs/ONLINE_BACKUP.md",
+  "validation": {
+    "changed_new_json_parsed_before_documentation": 41,
+    "credential_pattern_matches": 0,
+    "pending_source_and_reference_hashes_match": true
+  }
+}

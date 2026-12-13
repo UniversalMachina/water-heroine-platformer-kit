@@ -1,0 +1,34 @@
+{
+  "method": "Manual visible heel/toe estimates on unchanged registered export; +/-3exportpx, not identical material points. Predictions only, no new movie.22gamepx root travel per exposure at264px/s; display0.5.",
+  "new001": {
+    "heel": [
+      220,
+      435
+    ],
+    "toe": [
+      275,
+      435
+    ]
+  },
+  "000_to_new001": {
+    "heel": [
+      -3,
+      -0.5
+    ],
+    "toe": [
+      -2,
+      -0.5
+    ]
+  },
+  "new001_to_002c4": {
+    "heel": [
+      -6,
+      -12.5
+    ],
+    "toe": [
+      -13,
+      0.5
+    ]
+  },
+  "selection": "provisional for next diagnostic; no acceptance"
+}

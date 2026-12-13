@@ -1,0 +1,98 @@
+{
+  "status": "needs-fix",
+  "purpose": "trial ground speeds, no accepted speed or source changes",
+  "source_hashes": [
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_000.png",
+      "sha256": "f8efbf592aafb2965f8e51ac2f8fa53c0bb3aaf68066a74905c2fa17326ebc9b"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_000.png",
+      "sha256": "38ae3f7097c9a9493d0062f094613ddb793cc94e11baeccd5928d3179c936a4b"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_001.png",
+      "sha256": "6c93d6881267cfd2f5c670125e245ba4e0a5c0747664ed2d1e4e824ea4a5bf5b"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_001.png",
+      "sha256": "703943e9960c3154ed7a5ebde999c1421a699795f6a684e7a6ce5ea173e1f393"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_002.png",
+      "sha256": "dce8325c638ad67aaabd88a81f577f169add19dd5784b592b51c6bd06361ecc9"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_002.png",
+      "sha256": "5eb5a84d2e79750c4aeddb08ac0f750e37e5ff96170a8de7613dfe329738bb03"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_003.png",
+      "sha256": "0a805eb4d941b6b8f5e659bfd8b87ebd2639eb16c38efece9a226d98b8e7bbdd"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_003.png",
+      "sha256": "ee420da7b87b4be3a944e75fc6a084e79ea30663c3d7343b35827d7f4ddef5d0"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_004.png",
+      "sha256": "d53091e25df4a708381d09e5858745762845cfc38fd04527e35759a6b4718263"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_004.png",
+      "sha256": "5b7ed3514528b4a3db8a04997d0a3f2fd2e1f724a5d669da9398472e6cd5bc48"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_005.png",
+      "sha256": "62baded8d1f55b3392fa058068f66369fc5c1edf34227bc7e42ebfc67b8f5797"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_005.png",
+      "sha256": "d3b35d10338b5e62068972827e0dd51e98dbccf9feef4ba26d2a1bb806a4d1c8"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_006.png",
+      "sha256": "f92151d5f12c8ec73d5acdb429b66b9e74e7c82abf51d7433932171c3f30282d"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_006.png",
+      "sha256": "7dd384326dd2505e73def953df642ab88c36206b1344e4fca8c4e1cee2caac93"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r5/frames/frame_007.png",
+      "sha256": "6feb9453892f43733025b9d311dfce97dc91b1e46b81a8e5a0c3bcf70e397e7a"
+    },
+    {
+      "path": "references/motion/R03/white-guides/frame_007.png",
+      "sha256": "e270d8533342c517fa665e62512ce43bbc022b86e5f743afef5ab78595bc0089"
+    }
+  ],
+  "speeds_game_px_s": [
+    264,
+    360,
+    396
+  ],
+  "drawing_fps": 12,
+  "render_fps": 60,
+  "guide_translation_export": [
+    -12,
+    3
+  ],
+  "hero_registration": "unchanged r5",
+  "display_scale": 0.5,
+  "row_floor_y": [
+    220,
+    460,
+    700
+  ],
+  "guide_position_x": 192,
+  "hero_position_x": 832,
+  "duration_s": 5.333333333333333,
+  "no_generation": true,
+  "no_interpolation": true,
+  "normal_speed_playback_inspected": false,
+  "review": "REVIEW.md",
+  "selected_speed": null,
+  "diagnostic_baseline_px_s": 264,
+  "video_sample_review": "video-sample-review.json"
+}

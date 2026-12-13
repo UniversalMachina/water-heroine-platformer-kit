@@ -1,0 +1,21 @@
+{
+  "asset": "H01",
+  "index": 2,
+  "variant": "correction5",
+  "source": "assets/generated/H01/source/v5/frame_002-correction5.png",
+  "sha256": "4ca6afd50a84eec1f9e2f9046b770d004328c4d421704464aea37f499c13c04e",
+  "prompt": "assets/generated/H01/PROMPT-v5-002-correction5.md",
+  "references_actually_supplied": [
+    "assets/generated/H01/source/v5/frame_002-correction4.png",
+    "references/motion/R03/white-guides/frame_002.png"
+  ],
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_002-correction4.png": "15a5957e74f2fd721151a46f5304eb12a2e115719d5e877c5dd9b34e332dd2d7",
+    "references/motion/R03/white-guides/frame_002.png": "5eb5a84d2e79750c4aeddb08ac0f750e37e5ff96170a8de7613dfe329738bb03"
+  },
+  "tool": "built-in image_gen",
+  "generated_at": "2026-12-13T16:25:05.036364+00:00",
+  "status": "in-progress",
+  "selected": false,
+  "inspection": "pending; raw saved immediately"
+}

@@ -1,0 +1,33 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-13T14:14:24.901Z",
+  "completed_at": "2026-12-13T14:19:09.716463+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "H01",
+  "batch": "r6 shoulder-relative arm audit",
+  "evidence_sha256": {
+    "assets/generated/H01/arm-audit-r6/shoulder-relative-paths.png": "4b61d128f53f41bdfaf3af8f9e7c592f07719b2baaf0214ab6d0511f1c492812",
+    "assets/generated/H01/arm-audit-r6/manual-landmarks.json": "29da5fecfd2c4f44cfe4097ecd2a0d34e836fa8e1731cbcb75eed975397043aa",
+    "assets/generated/H01/arm-audit-r6/inputs.json": "85e4f9874d15200a0061fd65cea8f3609c1fcbcbf5d040a3fc112cb605c15af6",
+    "assets/generated/H01/arm-audit-r6/REVIEW.md": "6a30f745700bd7e51f81dd97f9b808b534f176a5512a799d1c2d311afece1108",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_003.png": "80e1b25e84b386ceff67981a6f7845d38801f1913764ddc7368b2e3c4bcb94b7",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_002.png": "891f356dcb3582bdb4244f98a67443e19f131d69934b7205443c8c8622657d62",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_000.png": "9d4182f02ec3b3e3e58bfaaa944b18dc059d8c06ef1586d9cce32b781d168f3d",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_001.png": "4b604c0195d588e39865e6f37e6aa16d134c51059f6076ca8e8015479f2385d5",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_005.png": "d3fc408cadaf22169b7c2e585ea25e2b2476349908475bf3a5292dc242ba62d3",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_004.png": "b07b65bfcd25fe78219cf1fcc4af04673d68aced156135c99b3693b238530237",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_006.png": "0c53469e8c17af7146b6ac29af2fc3b5332aef1004de61665ab70c02f811875f",
+    "assets/generated/H01/arm-audit-r6/pairs/frame_007.png": "d783ef03949605d05a08fe11e5ddd784d5f949b5336e7e7356fdc9298c97b623",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_001.png": "fca2ebe98d0f822041ae9e51731c595993f48122ddc7c3b6fcc65763b8d59971",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_000.png": "ab0d05e862923ba76edf527dbc6a1b81db32ef7d5e077d6030f28227209fedad",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_002.png": "d0d463b86e8e6baa1d1ccc02ba0e0d86f9cc59c643b8d67ae9f06c812946432c",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_003.png": "35866994f3a76e8ff9336d145d43a535dd5f9558685f1d31078abdb5fa098758",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_007.png": "e9f16f87211548a66e8772d1bbfd59b746454ce48e2595cf7252c62cc707a741",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_006.png": "aee0355c4aac37eb9604d9dc2bc054fd0ceaabce8c88a920325273b56d3bb3dc",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_004.png": "0e910f665502f92aef51bdb099e8245f08129381ec73330c529d2d37abde7537",
+    "assets/generated/H01/arm-audit-r6/pairs/annotated_005.png": "f757aa59f6df9783ee9ee33dc5868b771c5bd510cba6a4610ddbe41bc6bb85b4"
+  },
+  "next_action": "Create H01 drawing006 correction3 using006-correction2 and actual R03 white-guide006 as the only generation inputs. Preserve whole-body canvas/scale, pelvis(700,825), head/hair, near arm swept back, both legs/feet and existing sole439 at unchanged1/3scale/translation(25,48). Redraw only the FAR forearm/hand that is currently raised beside the face: keep its shoulder/upper-arm/elbow approximately fixed, rotate the forearm down so wrist sits around export(307,307) and fist around(310,321), below the elbow around(314,272), consistent with guide006. These are approximate pose targets, not a pixel-fit mandate; retain natural forearm length and ivory wrap. Preserve correct near/far identity. Audit005\u2192006\u2192007, guide/alpha/game scale and contact before selecting; keep current006 if unrelated anatomy/feet regress. No foot micro-adjustment or full scene regeneration.",
+  "backup": "Local after adc65d8; no scheduled push"
+}

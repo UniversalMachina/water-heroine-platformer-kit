@@ -1,0 +1,29 @@
+{
+  "asset": "H01",
+  "index": 1,
+  "variant": "correction1",
+  "source": "assets/generated/H01/source/v5/frame_001-correction1.png",
+  "sha256": "3d457e43596547126fd4afd96753aa868c2d87236a7c27a045cbc7fc15edbf40",
+  "prompt": "assets/generated/H01/PROMPT-v5-001-correction1.md",
+  "references_actually_supplied": [
+    "assets/generated/H01/source/v5/frame_001.png",
+    "references/motion/R03/white-guides/frame_001.png"
+  ],
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_001.png": "1131d0bee0ccb912f1582dc727186d677aeabd156c8a707b6798ea1d60f9785a",
+    "references/motion/R03/white-guides/frame_001.png": "703943e9960c3154ed7a5ebde999c1421a699795f6a684e7a6ce5ea173e1f393"
+  },
+  "tool": "built-in image_gen",
+  "generated_at": "2026-12-12T22:00:43.176445+00:00",
+  "status": "needs-fix",
+  "selected": false,
+  "inspection": "Raw, guide/alpha board, three-background game-size adjacent-pose board, enlarged foot grid and raw face/shoulder edge crop inspected.",
+  "note": "Unselected: leftward move overshoots requested12exportpx; lower foot right edge288\u2192269 (target276), and sole440\u2192442 introduces2px penetration. Broad phase/palette remain coherent, top80\u219279; small hair/face/sash/far-foot changes. Horizontal stance prediction improves late retreat but contact regresses, so original001 remains selected.",
+  "completed_at": "2026-12-12T22:02:13.455092+00:00",
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "audit": "assets/generated/H01/audit-v5/001-correction1-alpha-stats.json"
+}

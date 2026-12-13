@@ -1,0 +1,16 @@
+{
+  "tool_shape": [
+    720,
+    1280,
+    3
+  ],
+  "decoded_shape": [
+    720,
+    1280,
+    3
+  ],
+  "mean_absolute_difference": 0.5082548466435185,
+  "max_difference": 2,
+  "tool_warm_color_top": 10,
+  "decoded_warm_color_top": 10
+}

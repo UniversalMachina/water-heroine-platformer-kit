@@ -1,6 +1,6 @@
 # Current production checkpoint
 
-Updated 2026-12-12 19:26 UTC. This production snapshot includes all generated project artwork and audit evidence through H01 drawing002 correction4, drawing005 correction2, diagnostic-v5-r4 and T00 diagnostic-v4. Prior verified backups:950f0bc and d222141. Historical statements below about local/unpushed work describe their checkpoint time. All originals, attempts and historical STATUS snapshots are preserved under audit/checkpoints. See docs/ONLINE_BACKUP.md for backup scope and exclusions.
+Updated 2026-12-13T16:27:47.469973+00:00. User-requested supplemental GitHub snapshot prepared with H01 r5/r6, travel/arm audits, 001c1/c2, 006c3 and pending 002c5. Earlier verified backup: adc65d8. Historical local/not-pushed notes below describe checkpoint times. See docs/ONLINE_BACKUP.md.
 
 ## Automatic continuation
 
@@ -76,6 +76,38 @@ Fiveplanes refreshed with H01r4, all8staticbounds/seams and stanceboards inspect
 
 005-correction2 saved/audited:top92→82 (00180),silhouette346→356 (001361),sole437unchanged. Correctneararmback/farforward and palette retained; morefront-facingtorso,3pxhover/rawresidue remain. Same registration. Exactprompt/actualrefs/raw/guide-alpha/proportion/game boards preserved. Selectedforr5,notaccepted. Localafterd222141.
 
+## Latest assembled run: r5
+
+Selected002c4/005c2 included with all other selected sources at unchanged scale/registration. Guide/alpha/boundary/stance boards inspected. Video Understanding supplied all16 exposures over two cycles for frame review; continuous real-time acceptance remains open. Contact offsets004+4/005−3/006−1 persist. At264px/s,001→002 toe retreats18.5gamepx and005→006 retreats15px. Stop tiny geometric retries until guide/travel comparison. No generation or push; r5 is local afteradc65d8.
+
+## Latest guide/travel audit
+
+travel-audit-r5 compares unchanged r5/R03 at264/360/396px/s. Guide-foot board, all drawing exposure samples plus wrap and exact local decodes inspected. Faster speeds trade late retreat for early near-stance advance; no speed accepted. Guide foot silhouettes show000/001 too far forward relative to002 progression, with shoe-shape uncertainty. Next repair targets001 passing-foot placement modestly, not another002 extension. Twelve drawings/sec and registration remain unchanged. No generation/push; local afteradc65d8.
+
+## Latest001 attempted correction unselected
+
+001-correction1 raw/prompt/ref hashes and guide/alpha/game/foot/edge boards saved and inspected. Near support foot moves288→269 at unchanged scale/registration (target276), while sole440→442 adds2px penetration. Broad pose/palette stable; minor unrelated contour shifts. Keep original001 selected; next narrow repair corrects overshoot/contact in a separate source. R5/travel audit unchanged, no acceptance or push.
+
+## Latest001 correction selected provisionally
+
+001-correction2 saved/audited; right edge278 near target276, sole439 leaves1px hover. Broad phase/palette/identity coherent; minor contour changes. Selected for r6, not accepted. Predicted264px/s toe changes−2/−13gamepx for000→001→002 versus original+3.5/−18.5. Stop subpixel contact retries and inspect full loop. Raw/prompt/ref hashes/guide/alpha/game/all-version/foot/edge evidence preserved. No push.
+
+## Latest assembled run: r6
+
+001c2 now combined with current selected sources, same registration. Guide/alpha/boundary/stance boards and all8 video exposures plus wrap inspected; silent60fps encodes/hashes verified. No blank reset. Near toe predictions−2/−13gamepx at264px/s; contact offsets001−1/004+4/005−3/006−1 remain. Broad arm identity coherent, but shoulder-relative path audit needed before a hand-position correction. No generation/push or continuous/native acceptance.
+
+## Latest arm trajectory audit
+
+arm-audit-r6 contains all8 full-size/annotated pairs, source hashes, manual shoulder/elbow/wrist points with uncertainty/occlusion, and relative path plot; all inspected.003/007 flight paths broadly coherent.006 far fist rises beside face too early relative to guide; target one far-forearm redraw, preserving near arm/legs/registration. Other arm differences retained, no generation or acceptance. Local afteradc65d8.
+
+## Latest006 arm correction selected provisionally
+
+006c3 far forearm now slopes down, fist near waist rather than face; near arm/legs retain identity. Approximate wrist(316,282) below elbow(305,264); requested lower target partly reached. Sole440 fixes prior1px hover, rear right206/top76. Guide/alpha/adjacent-game/edge/joint boards inspected; raw low-alpha residue increased and remains open. Selected for next assembly, not accepted; r6 preserved, no push.
+
+## Latest002 correction awaiting review
+
+002-correction5 raw source, exact prompt, actual-reference hashes, generation record and deterministic audit boards are saved. Final board inspection and source selection were interrupted; correction4 remains selected. The pending source and both actual-reference hashes were verified during this user-requested backup. No new quality acceptance is claimed.
+
 ## Exact next action
 
-Assemble separate H01diagnostic-v5-r5 using002c4/003c1/004c3/005c2/006c2 and original000/001/007 at existing1/3scale/pelvis translations. Inspect all guide/alpha sheets and exact004→005→006 plus007→000 boundaries; encode silent12drawings/sec game/close loops and review available playback. Include a compact revised heel/toe stance comparison using current002/005 without regenerating the full20secscene. Keep contact004+4/005−3/006−1,remainingrearreach/wristarcs/rawalpha and continuous/native checks open; choose the next repair from assembled evidence, no laterstates/regions.
+Finish the existing H01 drawing002 correction5 audit; do not regenerate it. Read audit-v5/002-correction5-alpha-stats.json and inspect the guide/three-background alpha, adjacent-game, close-edge and arm-comparison boards. Check manual near-arm landmarks and compare unchanged registration/contact against002c4. Record findings, then select provisionally only if supported; preserve all attempts. Update metadata/review/manifest/queue and checkpoint. Then assemble selected002/006 arm corrections in a new diagnostic, preserving r6; defer a full-scene refresh until source selection.

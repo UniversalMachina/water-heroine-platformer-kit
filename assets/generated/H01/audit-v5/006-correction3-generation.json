@@ -1,0 +1,29 @@
+{
+  "asset": "H01",
+  "index": 6,
+  "variant": "correction3",
+  "source": "assets/generated/H01/source/v5/frame_006-correction3.png",
+  "sha256": "2c822d0aef89e8942292b95982b4c38451f3970cc6a47f93fe862b6172e220b0",
+  "prompt": "assets/generated/H01/PROMPT-v5-006-correction3.md",
+  "references_actually_supplied": [
+    "assets/generated/H01/source/v5/frame_006-correction2.png",
+    "references/motion/R03/white-guides/frame_006.png"
+  ],
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_006-correction2.png": "ee6f1a0bd53142ab8f1dff4ea86def517811e868bfb3c4482a236f00c2dfcf11",
+    "references/motion/R03/white-guides/frame_006.png": "7dd384326dd2505e73def953df642ab88c36206b1344e4fca8c4e1cee2caac93"
+  },
+  "tool": "built-in image_gen",
+  "generated_at": "2026-12-13T16:21:08.030881+00:00",
+  "status": "needs-fix",
+  "selected": true,
+  "inspection": "Raw, guide/old/new plum-turquoise board,005/old006/new006/007 game-scale on three backgrounds, native arm-edge crop and revised joint comparison inspected.",
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "note": "Provisionally selected: far forearm now slopes down and fist sits near waist instead of face; near arm/leg identities retained. Estimated wrist(316,282), below elbow(305,264), partly approaches requested lower target. Sole439\u2192440, rear foot right205\u2192206, top77\u219276. Minor unrelated contour shifts and increased raw low-alpha residue remain; no temporal acceptance.",
+  "completed_at": "2026-12-13T16:22:34.483176+00:00",
+  "audit": "assets/generated/H01/audit-v5/006-correction3-alpha-stats.json"
+}

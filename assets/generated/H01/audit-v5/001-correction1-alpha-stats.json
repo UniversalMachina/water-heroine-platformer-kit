@@ -1,0 +1,43 @@
+{
+  "registration": {
+    "scale": 0.3333333333333333,
+    "translation": [
+      42,
+      40
+    ],
+    "pelvis_estimate": [
+      660,
+      880
+    ],
+    "floor_y": 440
+  },
+  "source_sha256": "3d457e43596547126fd4afd96753aa868c2d87236a7c27a045cbc7fc15edbf40",
+  "statistics": [
+    {
+      "variant": "prior",
+      "raw_alpha_zero": 1203213,
+      "raw_alpha_1_8": 14252,
+      "nonzero_border": 10,
+      "opaque_top": 80,
+      "opaque_bottom": 440,
+      "floor_offset": 0,
+      "lower_foot_interval": [
+        230,
+        288
+      ]
+    },
+    {
+      "variant": "new",
+      "raw_alpha_zero": 1193848,
+      "raw_alpha_1_8": 14696,
+      "nonzero_border": 0,
+      "opaque_top": 79,
+      "opaque_bottom": 442,
+      "floor_offset": 2,
+      "lower_foot_interval": [
+        208,
+        269
+      ]
+    }
+  ]
+}

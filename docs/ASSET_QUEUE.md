@@ -78,3 +78,17 @@ Latest checkpoint: P00 accepted; R01 gate uses accepted R03 guide. H01 v5 first-
 2026-12-12 13:47UTC H01:002c4 audited/provisionally selected,8exportpxrearreach improvement withfloor440 retained. Next005upper-body proportions; no loop rebuild or expansion this batch.
 
 2026-12-12 14:18UTC H01:005c2audited/provisionallyselected,upperbodyheightimproved,3pxhoverretained. Next r5assembly/stancecomparison;noexpansion.
+
+-2026-12-12 19:31UTC: H01 r5 assembly audited; selected002c4/005c2, unchanged registration. Guide/alpha/boundary/stance boards and two cycles of dense video exposure samples reviewed. Remains needs-fix; trial travel/cadence comparison next. Local afteradc65d8.
+
+- 2026-12-12 21:29 UTC: H01 travel-audit-r5 complete as diagnostic evidence; all three trial speeds remain unaccepted. Next001 passing-foot correction1. No generation or push.
+
+- 2026-12-12 21:59 UTC: H01001-correction1 generated/audited but unselected; contact regressed2exportpx and leftward move overshot. Original retained; separate001c2 next. Local afteradc65d8.
+
+- 2026-12-12 22:29 UTC: H01001c2 provisionally selected after static/edge audits; right278/sole439. Full-loop r6 next; no acceptance or push.
+
+- 2026-12-12 23:03 UTC: H01r6 assembly and audits saved, including001c2. Shoulder-relative arm trajectory audit next; no generation or push.
+
+- 2026-12-13 14:14 UTC: H01 arm-audit-r6 saved/reviewed; target006 far forearm next. No generation or push.
+
+- 2026-12-13 14:50 UTC: H01006c3 generated/audited; far-arm lower swing selected provisionally,sole440. Next opposite002 forearm correction. No push.

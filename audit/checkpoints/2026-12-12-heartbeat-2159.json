@@ -1,0 +1,25 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T21:59:17.004Z",
+  "completed_at": "2026-12-12T22:02:13.455092+00:00",
+  "generation_executed": true,
+  "accepted": false,
+  "selected": false,
+  "asset": "H01",
+  "batch": "001-correction1",
+  "evidence_sha256": {
+    "assets/generated/H01/source/v5/frame_001-correction1.png": "3d457e43596547126fd4afd96753aa868c2d87236a7c27a045cbc7fc15edbf40",
+    "assets/generated/H01/PROMPT-v5-001-correction1.md": "d29ddde67e3d399d7ad13c9e7fbc5bcd23bcf8c1e1ab4479818e8e42c9c780dd",
+    "assets/generated/H01/audit-v5/001-correction1-game-scale.png": "028f6ecf8fd3837afc97474105dcaee6e6060b6003df8b1bef44c0fa1bc93551",
+    "assets/generated/H01/audit-v5/001-correction1-stance-prediction.json": "cb232d3367beabacadf169ffa7a387c5c4773671502bf133fd60aabb65ef1aa5",
+    "assets/generated/H01/audit-v5/001-correction1-foot-comparison.png": "d5bbb3de72896a925e6567a09239a825d3b73b3dd98ae1681548fc3ad9711353",
+    "assets/generated/H01/audit-v5/001-correction1-generation.json": "f5cae89d4e33f4a834c619a3bfbe50fd4b7fc4a5250dd9c6a50bb2b0b3007701",
+    "assets/generated/H01/audit-v5/001-correction1-edge-close.png": "35207436d41ab66d2599568f2f088fb5df277953afe916e7a55c1e6097f49765",
+    "assets/generated/H01/audit-v5/001-correction1-guide-alpha.png": "2dc1edd7e80ba1fd375cee200dc4f4434975bf58917d72b20bf6dc129837e3a6",
+    "assets/generated/H01/audit-v5/001-correction1-same-registration.png": "2f22c53666c70c80b267e0d5a2a30f35a166a21d7447042d788a1f37e25bf6e8",
+    "assets/generated/H01/audit-v5/001-correction1-alpha-stats.json": "c34e3498496d7d7c80ab2ae88d5dfd08f1a61932e122180c8ad149bad48a9bd5",
+    "tools/audit_run_001_correction1.py": "e82c3669688420e8dbeb1d4628e00212a8f14239b0e20454bf5a3db0a6695e9c"
+  },
+  "next_action": "Create H01 drawing001 correction2 using001-correction1 and the actual R03 white-guide001. Keep the upper body, pelvis(660,880), arms, airborne far leg, scale and canvas fixed. Narrowly redraw the near support ankle/sandal21 source pixels RIGHT and6 source pixels UP from correction1, with a natural lower-leg connection and unchanged sandal size; target export lower-right edge276 and sole440 at1/3 scale/translation(42,40). Original001 stays selected until the corrected result preserves contact and anatomy. Audit old/c1/c2 plus000/002 on white/plum/turquoise at game scale before selection; no new diagnostic movie until source selection.",
+  "backup": "Local after adc65d8; no scheduled push"
+}

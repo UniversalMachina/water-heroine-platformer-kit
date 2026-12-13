@@ -1,0 +1,48 @@
+{
+  "method": "Manual visual joint estimates on512px registered export; wrist precedes fist. Approximate uncertainty shoulder12/elbow8/wrist6px; not statistical confidence or rig.",
+  "old_far": {
+    "shoulder": [
+      297,
+      248
+    ],
+    "elbow": [
+      314,
+      272
+    ],
+    "wrist": [
+      335,
+      250
+    ]
+  },
+  "new_far": {
+    "shoulder": [
+      297,
+      248
+    ],
+    "elbow": [
+      305,
+      264
+    ],
+    "wrist": [
+      316,
+      282
+    ],
+    "fist_center": [
+      326,
+      291
+    ]
+  },
+  "new_wrist_minus_shoulder": [
+    19,
+    34
+  ],
+  "new_wrist_minus_elbow": [
+    11,
+    18
+  ],
+  "requested_wrist": [
+    307,
+    307
+  ],
+  "selection": "provisional: directional change achieved, lower target only partly achieved"
+}

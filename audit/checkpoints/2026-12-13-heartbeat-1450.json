@@ -1,0 +1,25 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-13T14:50:39.343Z",
+  "completed_at": "2026-12-13T16:22:34.483176+00:00",
+  "generation_executed": true,
+  "accepted": false,
+  "selected_provisionally": true,
+  "asset": "H01",
+  "batch": "006-correction3",
+  "evidence_sha256": {
+    "assets/generated/H01/source/v5/frame_006-correction3.png": "2c822d0aef89e8942292b95982b4c38451f3970cc6a47f93fe862b6172e220b0",
+    "assets/generated/H01/PROMPT-v5-006-correction3.md": "2f742b180c571ba359068932ecfbec255a62a12cc7a4daa2cccafc1472d3a93d",
+    "assets/generated/H01/audit-v5/006-correction3-arm-edge-close.png": "d459cc02956e889aaea7a78707b641ea9e754578abf86bd1be71a9d725b43617",
+    "assets/generated/H01/audit-v5/006-correction3-same-registration.png": "211125ef95248bfa87b891e0b03ce2bf8d5cdba26b3f4ab468139549baaf82a1",
+    "assets/generated/H01/audit-v5/006-correction3-generation.json": "0b0450ad47679d157d364613a65b924c4460763ee6fc1776f0d8abda0f9fe132",
+    "assets/generated/H01/audit-v5/006-correction3-game-scale.png": "ac9a07cf9dd21c45ae28101bef486011420a9e0948be15d881bdae4e20eeca5d",
+    "assets/generated/H01/audit-v5/006-correction3-arm-landmarks.json": "7dc75add72f57e6cfe234b0035076ba0228c5bcccf122bf72756bd3ee139e76c",
+    "assets/generated/H01/audit-v5/006-correction3-arm-comparison.png": "932cd79432cdc2afd76e9b99a46d7aaf54cf74711514abcbd8ccec892d3b16c5",
+    "assets/generated/H01/audit-v5/006-correction3-alpha-stats.json": "4ca91bb9e533e64bddde56f1769ffeb7894b4923bbb7afd9c1ebd78a7a793440",
+    "assets/generated/H01/audit-v5/006-correction3-guide-alpha.png": "99afbf5051c84ac9e8f83ee21e01892f076e12fbce8136fc2d5de033ce740dc6",
+    "tools/audit_run_006_correction3.py": "085e0b3d764a416903240dc53021a6a535970b749c4cf3cdec388e6862fd67d9"
+  },
+  "next_action": "Create H01 drawing002 correction5 using002-correction4 and actual R03 white-guide002 only. Preserve whole-body size/canvas, pelvis(700,825), head/hair, far arm swept back, both legs and sole440 at unchanged1/3scale/translation(25,48). Redraw only the NEAR forward forearm/hand: retain shoulder and elbow around export(285,271), lower the forearm from its almost-horizontal position toward wrist(315,306) and fist(326,317), with natural length and ivory wrap. These are approximate adapted targets, not an exact stick-figure fit. Preserve near/far identity and all foot placement. Audit001c2\u2192002\u2192003c1 plus guide/alpha/game-scale/contact before selection. Then combine selected002/006 arm corrections in a new diagnostic; preserve r6 and avoid another full-scene regeneration until source selection.",
+  "backup": "Local after adc65d8; no scheduled push"
+}

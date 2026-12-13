@@ -1,0 +1,29 @@
+{
+  "asset": "H01",
+  "index": 1,
+  "variant": "correction2",
+  "source": "assets/generated/H01/source/v5/frame_001-correction2.png",
+  "sha256": "823cc8652a2544243944b8011cd07d70cf1de1b5c5b9cbd0e9d2146c6c0e01f5",
+  "prompt": "assets/generated/H01/PROMPT-v5-001-correction2.md",
+  "references_actually_supplied": [
+    "assets/generated/H01/source/v5/frame_001-correction1.png",
+    "references/motion/R03/white-guides/frame_001.png"
+  ],
+  "reference_hashes": {
+    "assets/generated/H01/source/v5/frame_001-correction1.png": "3d457e43596547126fd4afd96753aa868c2d87236a7c27a045cbc7fc15edbf40",
+    "references/motion/R03/white-guides/frame_001.png": "703943e9960c3154ed7a5ebde999c1421a699795f6a684e7a6ce5ea173e1f393"
+  },
+  "tool": "built-in image_gen",
+  "generated_at": "2026-12-12T22:30:36.732306+00:00",
+  "status": "needs-fix",
+  "selected": true,
+  "inspection": "Raw, guide/old/new alpha board, adjacent-pose game-scale board, all three source versions on three backgrounds, foot enlargement and raw face/shoulder edge crop inspected.",
+  "note": "Provisionally selected: foot right269\u2192278 (target276; original288) and sole442\u2192439 eliminate prior penetration but leave1exportpx hover. Top78 vs original80; broad pose/identity/palette coherent, small unrelated contour drift. At264px/s estimated toe deltas000\u2192001\u22122 and001\u2192002\u221213gamepx improve balance versus original+3.5/\u221218.5. Not accepted motion; stop subpixel sole retries and inspect full loop next.",
+  "completed_at": "2026-12-12T22:31:50.384208+00:00",
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "audit": "assets/generated/H01/audit-v5/001-correction2-alpha-stats.json"
+}

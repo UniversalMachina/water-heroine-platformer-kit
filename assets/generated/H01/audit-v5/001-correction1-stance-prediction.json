@@ -1,0 +1,34 @@
+{
+  "method": "Manual visible heel/toe estimates on same-registration export; +/-3exportpx, not identical material points. Predictions only; no new movie. World movement per exposure =22gamepx at264px/s; sprite scale0.5.",
+  "new001": {
+    "heel": [
+      211,
+      438
+    ],
+    "toe": [
+      267,
+      438
+    ]
+  },
+  "000_to_new001": {
+    "heel": [
+      -7.5,
+      1
+    ],
+    "toe": [
+      -6,
+      1
+    ]
+  },
+  "new001_to_002c4": {
+    "heel": [
+      -1.5,
+      -14
+    ],
+    "toe": [
+      -9,
+      -1
+    ]
+  },
+  "selection": "unselected due contact regression and overshoot"
+}

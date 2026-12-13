@@ -1,0 +1,239 @@
+{
+  "warning": "Guide support proxy from historical pose map is not the toe landmark. Compare temporal deltas within each method; do not subtract unlike absolute points. Hero manual proxy uncertainty +/-3 export px.",
+  "trials": [
+    {
+      "speed": 264,
+      "deltas": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "guide_support_proxy_delta_game": [
+            3.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            3.5,
+            0.0
+          ],
+          "hero_toe_delta_game": [
+            3.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "guide_support_proxy_delta_game": [
+            -2.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -12.5,
+            -13.0
+          ],
+          "hero_toe_delta_game": [
+            -18.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            4,
+            5
+          ],
+          "guide_support_proxy_delta_game": [
+            -6.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -2.5,
+            -3.5
+          ],
+          "hero_toe_delta_game": [
+            -7.5,
+            -3.5
+          ]
+        },
+        {
+          "pair": [
+            5,
+            6
+          ],
+          "guide_support_proxy_delta_game": [
+            -5.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -11.0,
+            -11.0
+          ],
+          "hero_toe_delta_game": [
+            -15.0,
+            1.5
+          ]
+        }
+      ],
+      "within_hold_travel_px": 17.6
+    },
+    {
+      "speed": 360,
+      "deltas": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "guide_support_proxy_delta_game": [
+            11.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            11.5,
+            0.0
+          ],
+          "hero_toe_delta_game": [
+            11.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "guide_support_proxy_delta_game": [
+            6.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -4.5,
+            -13.0
+          ],
+          "hero_toe_delta_game": [
+            -10.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            4,
+            5
+          ],
+          "guide_support_proxy_delta_game": [
+            2.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            5.5,
+            -3.5
+          ],
+          "hero_toe_delta_game": [
+            0.5,
+            -3.5
+          ]
+        },
+        {
+          "pair": [
+            5,
+            6
+          ],
+          "guide_support_proxy_delta_game": [
+            3.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -3.0,
+            -11.0
+          ],
+          "hero_toe_delta_game": [
+            -7.0,
+            1.5
+          ]
+        }
+      ],
+      "within_hold_travel_px": 24.0
+    },
+    {
+      "speed": 396,
+      "deltas": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "guide_support_proxy_delta_game": [
+            14.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            14.5,
+            0.0
+          ],
+          "hero_toe_delta_game": [
+            14.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "guide_support_proxy_delta_game": [
+            9.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            -1.5,
+            -13.0
+          ],
+          "hero_toe_delta_game": [
+            -7.5,
+            0.0
+          ]
+        },
+        {
+          "pair": [
+            4,
+            5
+          ],
+          "guide_support_proxy_delta_game": [
+            5.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            8.5,
+            -3.5
+          ],
+          "hero_toe_delta_game": [
+            3.5,
+            -3.5
+          ]
+        },
+        {
+          "pair": [
+            5,
+            6
+          ],
+          "guide_support_proxy_delta_game": [
+            6.0,
+            0.0
+          ],
+          "hero_heel_delta_game": [
+            0.0,
+            -11.0
+          ],
+          "hero_toe_delta_game": [
+            -4.0,
+            1.5
+          ]
+        }
+      ],
+      "within_hold_travel_px": 26.4
+    }
+  ]
+}

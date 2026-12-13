@@ -1,0 +1,118 @@
+{
+  "method": "Rightmost dark guide pixel / opaque heroine pixel within documented region; push-off ROI excludes raised other foot. Guides globally shifted(-12,+3) to same hip targets. Silhouette extent, not equivalent anatomy or material tracking.",
+  "rejected_measurement": {
+    "reason": "Common x120..350 ROI included the raised other guide foot in002/006; not a support-foot measurement. Replaced with x120..240 for these poses.",
+    "initial_records": [
+      {
+        "drawing": 0,
+        "guide_lower_foot_right": 301,
+        "hero_lower_foot_right": 325,
+        "hero_minus_guide": 24
+      },
+      {
+        "drawing": 1,
+        "guide_lower_foot_right": 269,
+        "hero_lower_foot_right": 288,
+        "hero_minus_guide": 19
+      },
+      {
+        "drawing": 2,
+        "guide_lower_foot_right": 299,
+        "hero_lower_foot_right": 208,
+        "hero_minus_guide": -91
+      },
+      {
+        "drawing": 4,
+        "guide_lower_foot_right": 323,
+        "hero_lower_foot_right": 338,
+        "hero_minus_guide": 15
+      },
+      {
+        "drawing": 5,
+        "guide_lower_foot_right": 273,
+        "hero_lower_foot_right": 279,
+        "hero_minus_guide": 6
+      },
+      {
+        "drawing": 6,
+        "guide_lower_foot_right": 319,
+        "hero_lower_foot_right": 205,
+        "hero_minus_guide": -114
+      }
+    ]
+  },
+  "records": [
+    {
+      "drawing": 0,
+      "region": [
+        120,
+        425,
+        350,
+        446
+      ],
+      "guide_lower_foot_right": 301,
+      "hero_lower_foot_right": 325,
+      "hero_minus_guide": 24
+    },
+    {
+      "drawing": 1,
+      "region": [
+        120,
+        425,
+        350,
+        446
+      ],
+      "guide_lower_foot_right": 269,
+      "hero_lower_foot_right": 288,
+      "hero_minus_guide": 19
+    },
+    {
+      "drawing": 2,
+      "region": [
+        120,
+        425,
+        240,
+        446
+      ],
+      "guide_lower_foot_right": 217,
+      "hero_lower_foot_right": 208,
+      "hero_minus_guide": -9
+    },
+    {
+      "drawing": 4,
+      "region": [
+        120,
+        425,
+        350,
+        446
+      ],
+      "guide_lower_foot_right": 323,
+      "hero_lower_foot_right": 338,
+      "hero_minus_guide": 15
+    },
+    {
+      "drawing": 5,
+      "region": [
+        120,
+        425,
+        350,
+        446
+      ],
+      "guide_lower_foot_right": 273,
+      "hero_lower_foot_right": 279,
+      "hero_minus_guide": 6
+    },
+    {
+      "drawing": 6,
+      "region": [
+        120,
+        425,
+        240,
+        446
+      ],
+      "guide_lower_foot_right": 207,
+      "hero_lower_foot_right": 205,
+      "hero_minus_guide": -2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-12T21:29:16.920Z",
+  "completed_at": "2026-12-12T21:32:58.538240+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "H01",
+  "batch": "r5 guide and three-speed travel comparison",
+  "evidence_sha256": {
+    "assets/generated/H01/travel-audit-r5/guide-foot-comparison.png": "3457c56e79fae48686af74325ac8cb7b82b9953c19596fbab9024282ea236b58",
+    "assets/generated/H01/travel-audit-r5/measurements.json": "e731f0f8e0152309011eee272a1dc291c54d9ad5cde04c5a21a1fbadc5f78da4",
+    "assets/generated/H01/travel-audit-r5/metadata.json": "68284175107e82f0a9f08e52e1125b42423af635f09a8d55899a48e20e10f608",
+    "assets/generated/H01/travel-audit-r5/lower-foot-extents.json": "b6295c81508116809f8d343fb22ba4dc5c6a3619ec8a9365db451b0156ff3067",
+    "assets/generated/H01/travel-audit-r5/video-sample-review.json": "158c82c4dfbb0e3f9b49b60cbdb366892dda97730052d66b4159e36c73239e31",
+    "assets/generated/H01/travel-audit-r5/timeline.json": "1174b4b5fbe0e3e6bfd26bbe4a4a91fe9ec5b418ce5e7fbd97b99bad971d32b2",
+    "assets/generated/H01/travel-audit-r5/tool-comparison.json": "dd269b1bfcf1bcff5a62bfa3f2a7226e75dfd27fb86a9473e29c6c6546138b0b",
+    "assets/generated/H01/travel-audit-r5/probe.json": "2454e4bc233c3693713cbb9802d20ef884f6e755a80061f34f6d8b26068ac406",
+    "assets/generated/H01/travel-audit-r5/tool-sample-008333.png": "2097167cf641e881e2602c4b9565ff103363446b11745bda4acd067d98a67a3f",
+    "assets/generated/H01/travel-audit-r5/REVIEW.md": "a7ff0949172adda330c3376787f5c98b68807206d391db540e896b1835a39619",
+    "assets/generated/H01/travel-audit-r5/trial-speeds.mp4": "0280815f9d9c38a76e3db0928e10d3565fe87b9a63abf726c15610ac4bf05f3a",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-005.png": "d18cc5acd64972ce628088296fdb4377f674473cedb541eb765bca9021530e8a",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-039.png": "6934140f42025ad9b907c45da77e820522b58168bc1065f48a1ea05e5a582069",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-010.png": "fb69962a0f41d0a9ade271d78315e12f29dfce26e51902cb3eb9cd85d427df59",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-000.png": "c2400372936f6ffcc97e01dc8366bc59b2a512cf1db7400dfde867ca9e2383a0",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-030.png": "b926ae04548521922f572a3ac6eddf60a5f65970a3dd032d9234460d1852f06f",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-025.png": "7cdb0fbe0678c385cc84cea387acbbdd3f1b6186aa2c32a4f157bc488b231e23",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-020.png": "07187ee4a657c631cbb16b82726da4f9914a372d709e7fdade0a38d32c9944b2",
+    "assets/generated/H01/travel-audit-r5/decoded/frame-040.png": "68fffa4ce5c66d17b114a9d63dc49260c7a11f120ae46a05df5b1bc55459cc90"
+  },
+  "next_action": "Create H01 drawing001 correction1 from original frame_001.png and actual R03 white-guide001. Inspect the new guide-foot-comparison first. At fixed source pelvis(660,880), whole-body scale and sole height, redraw the near support ankle/sandal about36 source pixels LEFT (12 export pixels), with a natural knee connection; preserve foot size, upper body, arms, far leg, costume and alpha. Target lower foot right edge near276 rather than288 at unchanged1/3 scale/translation(42,40), floor440. This tests the excessive forward passing-foot placement without moving the whole drawing or repeatedly extending002. Audit guide/alpha/game-scale and predicted000\u2192001\u2192002 stance before selecting; retain the original if anatomy or contact regresses. Keep264px/s provisional and all later states gated.",
+  "backup": "Local after adc65d8; no scheduled push"
+}
