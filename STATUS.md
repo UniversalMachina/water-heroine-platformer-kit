@@ -1,6 +1,6 @@
 # Current production checkpoint
 
-Updated 2026-12-13T16:27:47.469973+00:00. User-requested supplemental GitHub snapshot prepared with H01 r5/r6, travel/arm audits, 001c1/c2, 006c3 and pending 002c5. Earlier verified backup: adc65d8. Historical local/not-pushed notes below describe checkpoint times. See docs/ONLINE_BACKUP.md.
+Updated 2026-12-17T09:59:05+00:00. Publishing this checkpoint to GitHub; production remains gated on native Godot validation.
 
 ## Automatic continuation
 
@@ -104,10 +104,98 @@ arm-audit-r6 contains all8 full-size/annotated pairs, source hashes, manual shou
 
 006c3 far forearm now slopes down, fist near waist rather than face; near arm/legs retain identity. Approximate wrist(316,282) below elbow(305,264); requested lower target partly reached. Sole440 fixes prior1px hover, rear right206/top76. Guide/alpha/adjacent-game/edge/joint boards inspected; raw low-alpha residue increased and remains open. Selected for next assembly, not accepted; r6 preserved, no push.
 
-## Latest002 correction awaiting review
+## Latest002 correction selected provisionally
 
-002-correction5 raw source, exact prompt, actual-reference hashes, generation record and deterministic audit boards are saved. Final board inspection and source selection were interrupted; correction4 remains selected. The pending source and both actual-reference hashes were verified during this user-requested backup. No new quality acceptance is claimed.
+Finished saved002c5 guide/alpha/adjacent-game/edge/joint audit; near forearm slopes down, far arm and legs retain identity. Wrist(320,305), shoulder-relative(26,68) versus guide(22,80), approximate. Sole441(+1), rear right209/top69; raw alpha residue increased. Selected for next assembly, not accepted. Source/prompt already in05db201; this review/selection is local. No new generation or full scene refresh.
+
+## Latest assembled run: r7
+
+002c5/006c3 combined with all selected sources at unchanged registration. All guide/alpha/boundary/stance boards and nine video exposures including wrap inspected; both lower push-off forearm phases preserved, no blank reset. Silent60fps encodes/source hashes verified. Contact offsets001−1/002+1/004+4/005−3, stance retreat and raw alpha remain open; no continuous/native acceptance. No new source generation. Ready for a provisional update of the existing actual independent-layer scene test.
+
+## Latest layered scene: T00v5
+
+All five independent planes now use H01r7. Eight static bound/seam views, decoded pose/wrap/seam and camera boards, full-size exact reversal/return/seam samples and five video frames inspected. Hashes/encodes/12/sec timing verified, no gross sampled gaps/repeatedsun/floor occlusion. Held-pose mirrored return remains camera-only proof, not locomotion; continuous/native/FX/modular-terrain and H01 defects open. No generation/push. Checkpoint finalized after the19:23 check-in without starting a competing batch.
+
+## Existing floor audited; modular terrain contract saved
+
+W01-floor isolated source/contact/join and H01r7 samples inspected on three backgrounds. Reuse current1152×384 display strip provisionally; intended contact280.0442, no broad sampled seam/matte. Rawalpha/continuous/native checks remain. Caps, wall, ledge and transition missing. Saved explicit coordinate/collision contract and untested finite layout; no new art/export. GAME_PLAN requires G00 placeholder traversal before final module generation. First missing artwork after geometry validation is the right end.
+
+## G00 placeholder layout drafted
+
+Separate scene/code and explicit floor/step/checkpoint/gap/channel/destination geometry added; overview inspected. Reach/collision are not validated. Godot unavailable on checked paths, so no parser/headless run. Art gates remain open.
+
+## G00 deterministic geometry probe
+
+First test exposed original256px dash gap failure. Revised draft gap to192px and dash0.50s. Four Python model tests pass for step jump, dash gap, checkpoint respawn and camera bound. Godot absent; scene/script compile, engine physics, leap reach and playable feel remain untested.
+
+## G00 model reach checks
+
+Fixed the raised-channel leap model. Five fixed60Hz Python tests pass (step, dash gap, leap, respawn, camera). Layout-v2 is reconciled: 192px gap1408..1600; channel starts2560, y428. Godot unavailable; engine scene, physics and controls remain untested.
+
+## G00 model port draft
+
+Ported layout-v2 geometry into a separate GDScript scene: explicit platform crossings, foot anchor, dash/leap values, checkpoint/camera and floor art clipped to actual spans. Five Python reference-model tests pass. Godot remains unavailable; GDScript parse/runtime and playable behavior unverified.
+
+## G00 scene static correction
+
+Removed duplicate .tscn resource declarations after static inspection. Five geometry-model tests pass, but model and GDScript semantics differ in places. Godot is unavailable; no engine parser/runtime pass.
+
+## G00 engine check
+
+Godot still unavailable on PATH or checked install locations. No scene parser/runtime check. Five Python model tests remain the only dynamic evidence.
+
+## G00 engine status
+
+Godot remains unavailable on PATH. GDScript scene remains unparsed/unrun; reference model tests are not engine validation.
+
+## G00 engine status
+
+Godot remains unavailable. GDScript scene is unparsed/unrun; Python model checks are not engine validation.
+
+## G00 engine status
+
+Godot remains unavailable; scene unparsed/unrun. Reference model checks are not engine validation.
+
+## G00 engine status
+
+Godot remains unavailable. Scene has no engine parse/runtime test.
+
+## G00 engine status
+
+Godot remains unavailable. GDScript scene has no parser/runtime validation.
+
+## G00 engine status
+
+Godot remains unavailable; scene parse/runtime validation remains open.
+
+## G00 engine status
+
+Godot remains unavailable; scene parse/runtime is open.
+
+## G00 engine status
+
+Godot remains unavailable; scene parse/runtime is open.
+
+## G00 engine status
+
+Godot remains unavailable; scene parser/runtime work remains open.
+
+## G00 engine status
+
+Godot remains unavailable; scene parsing/runtime still open.
+
+## G00 engine status
+
+Godot remains unavailable; scene parse/runtime has not run.
+
+## G00 engine status
+
+Godot remains unavailable; scene has not been parsed or run in engine.
+
+## G00 engine status
+
+Godot remains unavailable; no engine parser/runtime evidence.
 
 ## Exact next action
 
-Finish the existing H01 drawing002 correction5 audit; do not regenerate it. Read audit-v5/002-correction5-alpha-stats.json and inspect the guide/three-background alpha, adjacent-game, close-edge and arm-comparison boards. Check manual near-arm landmarks and compare unchanged registration/contact against002c4. Record findings, then select provisionally only if supported; preserve all attempts. Update metadata/review/manifest/queue and checkpoint. Then assemble selected002/006 arm corrections in a new diagnostic, preserving r6; defer a full-scene refresh until source selection.
+Run G00 headless with Dummy audio when Godot becomes available.

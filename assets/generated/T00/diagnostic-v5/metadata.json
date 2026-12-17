@@ -1,0 +1,214 @@
+{
+  "status": "needs-fix",
+  "type": "external animation mockup",
+  "viewport": [
+    1280,
+    720
+  ],
+  "camera_bounds": [
+    0,
+    2560,
+    0,
+    0
+  ],
+  "floor_y": 620,
+  "layers": [
+    {
+      "id": "far",
+      "source": "assets/environment/far.png",
+      "sha256": "fcadf2831fd16f7e4ebdeb2ddea19f127b8912a8207a0497e685346c87268353",
+      "source_size": [
+        1672,
+        941
+      ],
+      "size": [
+        1600,
+        900
+      ],
+      "position": [
+        0,
+        -100
+      ],
+      "factor": 0.06,
+      "repeat": false,
+      "z": 0,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "middle",
+      "source": "assets/environment/middle.png",
+      "sha256": "6bc8610ce0c12d8b3cedf41819f95d5ec26293af81986bc444d956000589ec09",
+      "source_size": [
+        1774,
+        887
+      ],
+      "size": [
+        1952,
+        976
+      ],
+      "position": [
+        0,
+        -356
+      ],
+      "factor": 0.25,
+      "repeat": false,
+      "z": 10,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "near",
+      "source": "assets/generated/W01-near/frames/near-v1.png",
+      "sha256": "de683372e52ff2c0695e76d6e071441d9b10836b2bc6ebd72b5dd8ab7c7a0c87",
+      "source_size": [
+        2560,
+        720
+      ],
+      "size": [
+        2560,
+        720
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "factor": 0.5,
+      "repeat": false,
+      "z": 20,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "terrain",
+      "source": "assets/environment/ground.png",
+      "sha256": "8bad760921c7a9f17ecec707a8cb6e3d99e164f3492a28b2742f7b4e8c6042d9",
+      "source_size": [
+        2172,
+        724
+      ],
+      "size": [
+        1152,
+        384
+      ],
+      "position": [
+        0,
+        339.95580110497235
+      ],
+      "factor": 1,
+      "repeat": true,
+      "z": 30,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    },
+    {
+      "id": "foreground",
+      "source": "assets/generated/W01-foreground/frames/foreground-v1.png",
+      "sha256": "b06b4fa8848a3812afff2123c850cf8302fe6fa397b60c3432d54f798cbe6d30",
+      "source_size": [
+        4096,
+        720
+      ],
+      "size": [
+        4096,
+        720
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "factor": 1.1,
+      "repeat": false,
+      "z": 50,
+      "scroll_axis": "x",
+      "valid_camera_bounds": [
+        0,
+        2560
+      ]
+    }
+  ],
+  "body_sources": [
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_000.png",
+      "sha256": "f8efbf592aafb2965f8e51ac2f8fa53c0bb3aaf68066a74905c2fa17326ebc9b"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_001.png",
+      "sha256": "62b16211a8d372743154b1851c9b3136e445f22359df48ae858d2d9ef3c69797"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_002.png",
+      "sha256": "5436ec6cdfb01153fda672622e785acc253523fb27373e66c12a5aaa54fe2b42"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_003.png",
+      "sha256": "0a805eb4d941b6b8f5e659bfd8b87ebd2639eb16c38efece9a226d98b8e7bbdd"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_004.png",
+      "sha256": "d53091e25df4a708381d09e5858745762845cfc38fd04527e35759a6b4718263"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_005.png",
+      "sha256": "62baded8d1f55b3392fa058068f66369fc5c1edf34227bc7e42ebfc67b8f5797"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_006.png",
+      "sha256": "211125ef95248bfa87b891e0b03ce2bf8d5cdba26b3f4ab468139549baaf82a1"
+    },
+    {
+      "path": "assets/generated/H01/diagnostic-v5-r7/frames/frame_007.png",
+      "sha256": "6feb9453892f43733025b9d311dfce97dc91b1e46b81a8e5a0c3bcf70e397e7a"
+    }
+  ],
+  "body_scale": 0.5,
+  "body_pivot": [
+    256,
+    440
+  ],
+  "body_screen_position": [
+    430,
+    620
+  ],
+  "timing": {
+    "constant_pass": "480 render frames at60fps;8seconds;five identical body inputs per drawing;12/sec;264px/s unvalidated",
+    "bounds_pass": "20sec eased camera sweep;held drawing0;not locomotion proof;mirror return diagnostic only"
+  },
+  "missing": [
+    "modular terrain",
+    "accepted run",
+    "bright water FX",
+    "native integration"
+  ],
+  "coverage": {
+    "far_right_at_max": 1446.4,
+    "middle_right_at_max": 1312.0,
+    "middle_bottom": 620,
+    "far_opaque": true,
+    "near_right_at_max": 1280,
+    "foreground_right_at_max": 1280
+  },
+  "revision": 5,
+  "inspection": "Static views, decoded sample boards, exact full-size reversal/return/seam samples and sparse video frames reviewed; continuous acceptance pending",
+  "rasterization": "integer rounded layer positions; no subpixel camera smoothing; temporal review needed",
+  "foreground_safety": "All nonzero alpha at y649 or below; floor620 is unobscured for all horizontal camera positions. Fixed vertical camera only.",
+  "encoding_verified": true,
+  "verified_at": "2026-12-13T19:24:56.187879+00:00",
+  "body_diagnostic": "assets/generated/H01/diagnostic-v5-r7",
+  "review": "REVIEW.md",
+  "verification": "verification.json",
+  "video_sample_review": "video-sample-review.json",
+  "continuous_playback_inspected": false
+}

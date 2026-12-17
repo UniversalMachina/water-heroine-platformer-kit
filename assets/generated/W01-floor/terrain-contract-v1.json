@@ -1,0 +1,172 @@
+{
+  "status": "provisional design; requires G00 traversal validation",
+  "viewport": [
+    1280,
+    720
+  ],
+  "world_width": 3840,
+  "camera_bounds": [
+    0,
+    2560,
+    0,
+    0
+  ],
+  "coordinates": "game pixels, positive y down; collision independent of alpha/padding",
+  "floor_y": 620,
+  "terrain_z": 30,
+  "parallax_factor": 1,
+  "body_z": 40,
+  "reuse": {
+    "asset": "W01-floor",
+    "source": "assets/environment/ground.png",
+    "source_contact_y": 528,
+    "source_size": [
+      2172,
+      724
+    ],
+    "display_size": [
+      1152,
+      384
+    ],
+    "uniform_scale": 0.5303867403314917,
+    "display_contact_y": 280.04419889502765,
+    "world_origin_y": 339.95580110497235,
+    "repeat_period_x": 1152,
+    "repeat": "same orientation, butt join; no mirroring",
+    "state": "reuse provisionally; sources unchanged, no new runtime export in this batch"
+  },
+  "modules": [
+    {
+      "id": "W01-floor",
+      "canvas": [
+        1152,
+        384
+      ],
+      "anchor": [
+        0,
+        280.04419889502765
+      ],
+      "join": "horizontal same-orientation butt join; existing strip only",
+      "collision": "flat top at anchor_y; contiguous solids merged; grass ignored"
+    },
+    {
+      "id": "W01-left-end",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        32,
+        128
+      ],
+      "join": "right edge into floor; visible left cliff x32, transparent x<32",
+      "collision": "flat top x32..512 at128; side at32; occupied region below top"
+    },
+    {
+      "id": "W01-right-end",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        480,
+        128
+      ],
+      "join": "left edge from floor; visible right cliff x480, transparent x>480",
+      "collision": "flat top x0..480 at128; side at480; occupied region below top"
+    },
+    {
+      "id": "W01-wall",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "join": "solid rock filler joins to cap side/bottom; needs authored compatible edges",
+      "collision": "explicit rectangular side region; no alpha-generated collider"
+    },
+    {
+      "id": "W01-ledge",
+      "canvas": [
+        512,
+        256
+      ],
+      "anchor": [
+        0,
+        128
+      ],
+      "join": "closed finite raised platform with visible underside; no repeat",
+      "collision": "provisional solid top/side rectangle; underside and one-way behavior decided in G00"
+    },
+    {
+      "id": "W01-transition",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        0,
+        128
+      ],
+      "join": "same-height terrain-to-channel entry; no slope or new movement mechanic",
+      "collision": "flat top; restoration visuals independent of collider"
+    }
+  ],
+  "draft_layout": {
+    "purpose": "candidate layout, not implemented/tested or guaranteed reachable",
+    "ground_spans": [
+      {
+        "x0": 0,
+        "x1": 1408,
+        "y": 620
+      },
+      {
+        "x0": 1664,
+        "x1": 2816,
+        "y": 620
+      }
+    ],
+    "low_step": {
+      "x0": 576,
+      "x1": 832,
+      "y": 556,
+      "rise": 64
+    },
+    "checkpoint": {
+      "x": 1024,
+      "floor_y": 620
+    },
+    "dash_gap": {
+      "x0": 1408,
+      "x1": 1664,
+      "width": 256
+    },
+    "leap_ascent": {
+      "x": 2816,
+      "from_y": 620,
+      "to_y": 428,
+      "rise": 192
+    },
+    "upper_channel": {
+      "x0": 2816,
+      "x1": 3840,
+      "y": 428
+    },
+    "destination": {
+      "x": 3584,
+      "floor_y": 428
+    },
+    "constraints": [
+      "No moving platforms or vertical camera.",
+      "Test jump/dash/leap reach, landing clearance and respawn with placeholders before locking exact distances.",
+      "Use caps at gap boundaries; do not draw/collide repeated floor across gaps.",
+      "Use explicit solid geometry under raised channel; final ledge art may be cropped at documented seams, never stretched."
+    ]
+  },
+  "first_missing_art": "W01-right-end",
+  "generation_gate": "G00 provisional collision/traversal layout first; H01/T00 are not accepted merely because tested",
+  "source_art_unchanged": true
+}

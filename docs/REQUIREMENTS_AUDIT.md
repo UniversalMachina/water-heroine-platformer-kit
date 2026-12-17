@@ -126,3 +126,31 @@ H01r6 includes selected001c2 at unchanged scale/registration. All guide/alpha/ph
 ## Evidence addendum — 2026-12-13 14:14 UTC
 
 All8 actual R03/r6 shoulder-relative arm paths inspected with annotated full-size pairs. Unreliable occluded points are null; manual coordinates/angles are approximate.006 far hand rises prematurely relative to guide, while003/007 flight paths are broadly coherent. One targeted correction specified; no new movie/continuous/native acceptance.
+
+## Evidence addendum — 2026-12-13 16:53 UTC
+
+Saved002c5 reviewed against actual R03 guide, previous source and adjacent drawings at unchanged registration; full export and native arm crop inspected on white/plum/turquoise. Lower near-forearm phase provisionally selected. One-pixel sole shift and raw low-alpha increase remain recorded. No new generation, combined sequence, continuous playback or native pass. See H01/REVIEW.md and audit-v5/002-correction5-arm-landmarks.json.
+
+## Evidence addendum — 2026-12-13 17:23 UTC
+
+H01r7 now combines both forearm corrections. All eight guide pairs, three alpha sheets, exact arm-phase/wrap decodes, foot/stance boards and nine video exposure-start samples inspected. Source hashes and silent60fps12drawings/sec encodes verified. No continuous playback/native pass; T00 still awaits refresh with these sources. See H01diagnostic-v5-r7/REVIEW.md.
+
+## Evidence addendum — 2026-12-13 T00v5
+
+Actual five-plane assembly refreshed with H01r7. All8 static bound/seam views, decoded body/camera samples and sparse full-frame forward/return video frames inspected. Source hashes, foreground alpha belowfloor649>620, bounded layer coverage, silent encodes and12/sec constant body exposures verified. No continuous/native/FX/modular-terrain pass; camera-only held/mirrored body explicitly labeled. See T00diagnostic-v5/REVIEW.md.
+
+## Evidence addendum — 2026-12-13 19:53 UTC
+
+Existing ground inspected in isolation on three backgrounds, same-orientation repeated joins and H01r7 game-scale contact. Source can be reused provisionally; no broad sampled seam/matte. Explicit contact/padding and cap/wall/ledge/transition contracts saved with untested draft layout. No modular art/native/continuous acceptance; G00 geometry still missing. See W01-floor/REVIEW.md and docs/W01_TERRAIN_CONTRACT.md.
+
+## Evidence addendum — 2026-12-16 17:39 UTC
+
+G00 separate placeholder scene/layout created for floor/step/checkpoint/gap/channel/destination, using explicit geometry independent of sprite padding. Static overview inspected; no physics simulation. Godot binary not found, so headless/dummy-audio check could not run. Traversal remains untested; see G00/REVIEW.md.
+
+## Evidence addendum — 2026-12-16 18:48 UTC
+
+G00 deterministic fixed60Hz geometry model tests cover step jump, revised dash gap, checkpoint respawn and camera bounds (4 pass). Earlier test correctly failed256px gap; provisional layout shortened it to192px. This is not Godot or physics-engine validation. Godot remains unavailable. Water-leap reach open. See G00/REVIEW.md.
+
+## Evidence addendum — 2026-12-16 19:53 UTC
+
+G00 fixed60Hz geometry model now has five passing tests, including jump over step, dash over192px gap, leap over raised edge, respawn and bounded camera. Layout-v2 and terrain contract reconciled: upper channel x2560/y428. Godot absent, so no engine validation or playable acceptance.

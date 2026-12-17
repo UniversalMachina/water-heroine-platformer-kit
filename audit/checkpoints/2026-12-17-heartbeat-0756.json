@@ -1,0 +1,11 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-17T07:56:01.572Z",
+  "completed_at": "2026-12-17T07:56:22.444816+00:00",
+  "asset": "G00",
+  "generation_executed": false,
+  "accepted": false,
+  "godot_available": false,
+  "code_changed": false,
+  "next_action": "Run G00 headless with Dummy audio when Godot is available."
+}

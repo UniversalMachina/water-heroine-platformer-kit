@@ -1,0 +1,37 @@
+{
+  "tool": "Video Understanding",
+  "source": "assets/generated/T00/diagnostic-v5/camera-bounds-held-pose.mp4",
+  "request": {
+    "source_ref": "sediment://file_0000000077dc822fbd8a8bad0be536f6",
+    "start": 0,
+    "end": 20,
+    "fps": 0.25,
+    "resolution": 720,
+    "modalities": [
+      "frames"
+    ]
+  },
+  "pages": [
+    [
+      "{\"duration_seconds\":20.0,\"video_duration_seconds\":20.0,\"width\":1280,\"height\":720,\"source_fps\":60.0,\"has_audio\":false,\"window_seconds\":[0.0,20.0],\"frame_count\":3,\"audio_status\":\"not_requested\",\"timestamp_basis\":\"research_fps_grid\",\"next_cursor\":\"31f32e4b9372d6bf8483997d.3.0\"}",
+      "Frame at 0.000000000 seconds.",
+      "Frame at 4.000000000 seconds.",
+      "Frame at 8.000000000 seconds."
+    ],
+    [
+      "{\"duration_seconds\":20.0,\"video_duration_seconds\":20.0,\"width\":1280,\"height\":720,\"source_fps\":60.0,\"has_audio\":false,\"window_seconds\":[0.0,20.0],\"frame_count\":2,\"audio_status\":\"not_requested\",\"timestamp_basis\":\"research_fps_grid\",\"next_cursor\":null}",
+      "Frame at 12.000000000 seconds.",
+      "Frame at 16.000000000 seconds."
+    ]
+  ],
+  "inspected_timestamps_s": [
+    0,
+    4,
+    8,
+    12,
+    16
+  ],
+  "coverage": "Sparse full-frame forward/return samples. Additional exact local bound/stop/reversal decodes listed in verification.json; not continuous normal-speed playback.",
+  "observations": "Distinct scenery planes retain coverage and one sun. Heroine remains readable during the mirrored held-pose return. Foreground stays below floor. Held body and instantaneous mirroring are camera-proof limitations, not locomotion acceptance.",
+  "accepted": false
+}

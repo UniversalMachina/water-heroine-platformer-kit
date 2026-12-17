@@ -1,0 +1,52 @@
+{
+  "purpose": "candidate layout, not implemented/tested or guaranteed reachable",
+  "ground_spans": [
+    {
+      "x0": 0,
+      "x1": 1408,
+      "y": 620
+    },
+    {
+      "x0": 1600,
+      "x1": 2560,
+      "y": 620
+    }
+  ],
+  "low_step": {
+    "x0": 576,
+    "x1": 832,
+    "y": 556,
+    "rise": 64
+  },
+  "checkpoint": {
+    "x": 1024,
+    "floor_y": 620
+  },
+  "dash_gap": {
+    "x0": 1408,
+    "x1": 1600,
+    "width": 192
+  },
+  "leap_ascent": {
+    "x": 2560,
+    "from_y": 620,
+    "to_y": 428,
+    "rise": 192
+  },
+  "upper_channel": {
+    "x0": 2560,
+    "x1": 3840,
+    "y": 428,
+    "rise": 192
+  },
+  "destination": {
+    "x": 3584,
+    "floor_y": 428
+  },
+  "constraints": [
+    "No moving platforms or vertical camera.",
+    "Test jump/dash/leap reach, landing clearance and respawn with placeholders before locking exact distances.",
+    "Use caps at gap boundaries; do not draw/collide repeated floor across gaps.",
+    "Use explicit solid geometry under raised channel; final ledge art may be cropped at documented seams, never stretched."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-16T19:53:59.256Z",
+  "completed_at": "2026-12-16T19:54:47.637007+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "G00",
+  "batch": "raised-channel leap model correction and layout reconciliation",
+  "test_command": "python3 -m unittest discover -s game -p test_slice_physics.py -v",
+  "tests_passed": 5,
+  "godot_available": false,
+  "next_action": "Port passing model/layout-v2 into G00 engine scene; then first W01-right-end asset after stable geometry.",
+  "evidence_sha256": {
+    "game/slice_physics.py": "f2339c456dec6f4793b9c4d9e9430c9751a7ee08c56b3b1c5b7b923e6a038ffd",
+    "game/test_slice_physics.py": "9e5512d6bccbcf3fe2fe4c9798c6a084ba106c2c3c33e17d3d6a9614be124d49",
+    "assets/generated/G00/layout-v2.json": "0c8cca0ae8a651742397e631f6ac78cd9f3bbd2765a53787780db6cb2067624b",
+    "assets/generated/G00/REVIEW.md": "f8e2f9615020b2a4c75f86dcba6c304e2e9e6e39cca4f5af58c25d6702ab38ea"
+  },
+  "backup": "Local after05db201; no push"
+}

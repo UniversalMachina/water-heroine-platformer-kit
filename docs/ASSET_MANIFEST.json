@@ -130,7 +130,7 @@
       },
       "status": "needs-fix",
       "kind": "body",
-      "progress_note": "006c3 selected provisionally:far forearm slopes down, sole440; static phase improved, raw alpha residue open. Next002c5 near forearm correction using guide, then combined diagnostic. Needs-fix."
+      "progress_note": "H01r7 combines002c5/006c3: all guide/alpha/boundary/stance boards and nine video exposure samples inspected. Lower push-off arm phases preserved; needs-fix for contact/stance, raw alpha and continuous/native checks. Next refresh independent-layer T00 proof withr7."
     },
     {
       "id": "T00",
@@ -173,7 +173,7 @@
       },
       "status": "needs-fix",
       "kind": "test",
-      "progress_note": "V4fiveplanes+H01r4 assembled;all8bounds/seams/stanceboards reviewed;hashes,encoding/timing verified;actual mutedplayback sampled. Toe retreat002/006 and exposurehold motion quantified;not accepted."
+      "progress_note": "V5 five independent planes+H01r7 assembled. All8 static bound/seam views, decoded run/camera boards and five video samples reviewed; hashes/encoding/timing verified. No sampled gaps/repeated sun or floor occlusion. Continuous/native/FX/modular terrain and H01 defects open. Next isolated terrain audit/contract."
     },
     {
       "id": "G00",
@@ -212,10 +212,13 @@
         "source": "assets/generated/G00/source",
         "frames": "assets/generated/G00/frames",
         "metadata": "assets/generated/G00/metadata.json",
-        "review": "assets/generated/G00/REVIEW.md"
+        "review": "assets/generated/G00/REVIEW.md",
+        "layout": "assets/generated/G00/layout-v1.json",
+        "scene": "game/slice_placeholder.tscn"
       },
-      "status": "planned",
-      "kind": "test"
+      "status": "needs-fix",
+      "kind": "test",
+      "progress_note": "Four deterministic geometry checks pass after revising dash gap256\u2192192 and dash duration0.38\u21920.50s. Engine physics/scene compile unavailable; still needs-fix."
     },
     {
       "id": "H02",
@@ -2053,19 +2056,20 @@
         "W01-study"
       ],
       "source_reference": [
-        "approved scene/palette"
+        "assets/environment/ground.png",
+        "assets/generated/T00/diagnostic-v5/scroll-0000.png"
       ],
       "layer_or_state": "floor",
       "size": [
-        1024,
-        512
+        1152,
+        384
       ],
       "pivot": [
         0,
-        128
+        280.04419889502765
       ],
       "anchors": {
-        "contact_y": 128
+        "contact_y": 280.04419889502765
       },
       "drawing_fps": null,
       "proposed_drawings": 1,
@@ -2081,8 +2085,9 @@
         "metadata": "assets/generated/W01-floor/metadata.json",
         "review": "assets/generated/W01-floor/REVIEW.md"
       },
-      "status": "planned",
-      "kind": "terrain"
+      "status": "needs-fix",
+      "kind": "terrain",
+      "progress_note": "Existing strip audited on3backgrounds and same-orientation joins; provisional reuse, no new generation/export. Contract saved; alpha/continuous/native checks open."
     },
     {
       "id": "W01-left-end",
@@ -2100,7 +2105,7 @@
         512
       ],
       "pivot": [
-        0,
+        32,
         128
       ],
       "anchors": {
@@ -2121,7 +2126,9 @@
         "review": "assets/generated/W01-left-end/REVIEW.md"
       },
       "status": "planned",
-      "kind": "terrain"
+      "kind": "terrain",
+      "coordinate_contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+      "progress_note": "Missing art; provisional coordinate/join/layout contract saved. Validate G00 geometry before generation."
     },
     {
       "id": "W01-right-end",
@@ -2139,7 +2146,7 @@
         512
       ],
       "pivot": [
-        0,
+        480,
         128
       ],
       "anchors": {
@@ -2160,7 +2167,9 @@
         "review": "assets/generated/W01-right-end/REVIEW.md"
       },
       "status": "planned",
-      "kind": "terrain"
+      "kind": "terrain",
+      "coordinate_contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+      "progress_note": "Missing art; provisional coordinate/join/layout contract saved. Validate G00 geometry before generation."
     },
     {
       "id": "W01-wall",
@@ -2179,10 +2188,13 @@
       ],
       "pivot": [
         0,
-        128
+        0
       ],
       "anchors": {
-        "contact_y": 128
+        "side_origin": [
+          0,
+          0
+        ]
       },
       "drawing_fps": null,
       "proposed_drawings": 1,
@@ -2199,7 +2211,9 @@
         "review": "assets/generated/W01-wall/REVIEW.md"
       },
       "status": "planned",
-      "kind": "terrain"
+      "kind": "terrain",
+      "coordinate_contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+      "progress_note": "Missing art; provisional coordinate/join/layout contract saved. Validate G00 geometry before generation."
     },
     {
       "id": "W01-ledge",
@@ -2238,7 +2252,9 @@
         "review": "assets/generated/W01-ledge/REVIEW.md"
       },
       "status": "planned",
-      "kind": "terrain"
+      "kind": "terrain",
+      "coordinate_contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+      "progress_note": "Missing art; provisional coordinate/join/layout contract saved. Validate G00 geometry before generation."
     },
     {
       "id": "W01-transition",
@@ -2277,7 +2293,9 @@
         "review": "assets/generated/W01-transition/REVIEW.md"
       },
       "status": "planned",
-      "kind": "terrain"
+      "kind": "terrain",
+      "coordinate_contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+      "progress_note": "Missing art; provisional coordinate/join/layout contract saved. Validate G00 geometry before generation."
     },
     {
       "id": "W03-study",

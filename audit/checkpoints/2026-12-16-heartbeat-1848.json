@@ -1,0 +1,22 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-16T18:48:23.737Z",
+  "completed_at": "2026-12-16T18:51:20.797420+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "G00",
+  "batch": "fixed-tick reach-model and collision draft",
+  "tests": {
+    "command": "python3 -m unittest discover -s game -p test_slice_physics.py -v",
+    "passed": 4
+  },
+  "godot_available": false,
+  "next_action": "reconcile layout/contract and test water-leap reach; then headless Godot if available, before W01-right-end generation.",
+  "evidence_sha256": {
+    "game/slice_physics.py": "145995a541557053ad1485a6888326342bcc0d3320a1110f9521856d2a777958",
+    "game/test_slice_physics.py": "6cb3d4c9b995aa95ffd9d5a27ad73f0252e697b9a6995a33a0be1cf21536915b",
+    "assets/generated/G00/layout-v2.json": "323eb8bec17e06351d96d7a3d96ef841528a56ce33c88e989a6e36198c3c32fd",
+    "assets/generated/G00/REVIEW.md": "c73f01b880284a515b13680bf86004f7bfccac8af19df6790416f1ee02d71716"
+  },
+  "backup": "Local after05db201; no push"
+}

@@ -92,3 +92,17 @@ Latest checkpoint: P00 accepted; R01 gate uses accepted R03 guide. H01 v5 first-
 - 2026-12-13 14:14 UTC: H01 arm-audit-r6 saved/reviewed; target006 far forearm next. No generation or push.
 
 - 2026-12-13 14:50 UTC: H01006c3 generated/audited; far-arm lower swing selected provisionally,sole440. Next opposite002 forearm correction. No push.
+
+2026-12-13 16:53 UTC — H01 existing002c5 audit finished, provisionally selected. Near forearm lowered; far arm/leg identity retained. Sole441(+1), raw low-alpha residue increased; needs-fix, no temporal/native pass. Next combinedr7 with002c5/006c3. No generation/push.
+
+2026-12-13 17:23 UTC — H01r7 assembled/audited with002c5/006c3. Guide/alpha/boundary/stance and every video exposure plus wrap inspected; no blank reset. Provisional for updated T00 scene, not accepted. Continuous/native/contact/edge checks open. No generation/push.
+
+2026-12-13 — T00v5 assembled with H01r7 and all5 independent scenery planes. Static/seam/bound/pose/return sample evidence inspected; hashes/60fps/12sec timing verified. Needs-fix; continuous/native/FX/modular terrain remain open. Next existing-floor isolated join/alpha/collision-contract audit. No generation/push.
+
+2026-12-13 19:53 UTC — W01-floor existing-source/join audit completed; provisional reuse1152×384, contact280.0442. Five boards inspected; rawalpha/continuous/native checks open. Terrain contract saved; caps/ledge/wall/transition missing. Next G00 collision/traversal layout before first right-end generation, preserving strict plan order.
+
+2026-12-16 17:39 UTC — G00 placeholder layout/code drafted from finite coordinate contract; not validated. Godot unavailable on inspected paths, so parsing/headless execution remains open. Next improve/test geometry or record specific engine blocker before first W01-right-end generation.
+
+2026-12-16 18:48 UTC — G00 reach probe exposed256px dash-gap failure; revised draft to192px with0.50s dash. Four model tests pass, engine unavailable. Layout-v2 saved; leap reach and Godot validation remain.
+
+2026-12-16 19:53 UTC — G00 layout/contract reconciled; leap model corrected and5 model tests pass. Godot remains unavailable; scene integration untested. Next port model into engine scene before W01-right-end.

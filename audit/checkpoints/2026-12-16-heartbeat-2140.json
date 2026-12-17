@@ -1,0 +1,19 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-16T21:40:58.078Z",
+  "completed_at": "2026-12-16T21:41:28.500606+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "G00",
+  "batch": "duplicate scene resource correction after static inspection",
+  "godot_available": false,
+  "reference_model_tests_passed": 5,
+  "next_action": "Run Godot parser/runtime when available; align Python model behavior to GDScript before further terrain art.",
+  "evidence_sha256": {
+    "game/slice_placeholder.tscn": "82e4fdd5503d2ea355d3026dc0a8f4928103716c61ccd39dd48c1aed2f56b2d9",
+    "game/slice_placeholder.gd": "a559fef5694d9a155fc0fc80dad90922036e15618caaf7b78eec6333445fe5a5",
+    "game/slice_physics.py": "617a7870c745d4ec0349002e90402b1146e9d421649f3496e0cbf79b43f7a120",
+    "assets/generated/G00/REVIEW.md": "37c57530ebdb8b537ce20206ab92cb30525d6b707143cda0c7f5bc555f430cd2"
+  },
+  "backup": "Local after05db201; no push"
+}

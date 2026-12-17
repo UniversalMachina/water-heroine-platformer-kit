@@ -1,0 +1,28 @@
+{
+  "asset_id": "W01-floor",
+  "status": "needs-fix",
+  "production_kind": "existing approved source reuse audit; no generation",
+  "source": "assets/environment/ground.png",
+  "source_sha256": "8bad760921c7a9f17ecec707a8cb6e3d99e164f3492a28b2742f7b4e8c6042d9",
+  "source_size": [
+    2172,
+    724
+  ],
+  "candidate_display_size": [
+    1152,
+    384
+  ],
+  "uniform_scale": 0.5303867403314917,
+  "pivot": [
+    0,
+    280.04419889502765
+  ],
+  "collision_contact_y": 280.04419889502765,
+  "source_art_unchanged": true,
+  "new_runtime_export": false,
+  "audit": "assets/generated/W01-floor/audit-existing-v1",
+  "contract": "assets/generated/W01-floor/terrain-contract-v1.json",
+  "review": "REVIEW.md",
+  "next_action": "Start G00 placeholder slice geometry before generating final terrain modules, following GAME_PLAN strict order. Inspect game/preview.gd and the new docs/W01_TERRAIN_CONTRACT.md; preserve the historical preview scene. Add a separate slice scene/layout with floor spans, one low step, checkpoint position, dash gap, leap ledge and destination using provisional geometry from assets/generated/W01-floor/terrain-contract-v1.json. Establish collision/contact/camera coordinates independently of texture padding and fixed60Hz movement; use placeholders for unmade states/FX. Check for a usable Godot executable and run headless/Dummy-audio validation if available, recording actual capability and failures. Do not mark art accepted or expand regions. After traversal geometry is tested, first missing terrain art is W01-right-end using approved ground and T00v5 as actual image references.",
+  "updated_at": "2026-12-13T19:56:43.101079+00:00"
+}

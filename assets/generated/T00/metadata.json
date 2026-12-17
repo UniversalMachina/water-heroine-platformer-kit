@@ -107,5 +107,8 @@
     "far_right_at_max": 1446.4,
     "far_opaque": true,
     "result": "full horizontal and vertical viewport coverage from a single far plate"
-  }
+  },
+  "latest_diagnostic": "assets/generated/T00/diagnostic-v5",
+  "latest_diagnostic_metadata": "assets/generated/T00/diagnostic-v5/metadata.json",
+  "historical_fields_note": "Top-level original layer/body fields describe the preserved first assembly; use latest_diagnostic_metadata for current five-plane/H01r7 placement."
 }

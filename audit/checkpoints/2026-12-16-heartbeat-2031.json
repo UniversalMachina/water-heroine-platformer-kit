@@ -1,0 +1,19 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-16T20:31:02.351Z",
+  "completed_at": "2026-12-16T20:32:15.546515+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "G00",
+  "batch": "port placeholder geometry model into separate GDScript scene",
+  "godot_available": false,
+  "reference_model_tests_passed": 5,
+  "next_action": "Headless Godot parse/runtime when available, then W01-right-end generation.",
+  "evidence_sha256": {
+    "game/slice_placeholder.gd": "a559fef5694d9a155fc0fc80dad90922036e15618caaf7b78eec6333445fe5a5",
+    "game/slice_placeholder.tscn": "9187b3a1b456b6246909fe6c0ca68256f1a8213e39be1fd8dea05d95dbef950b",
+    "game/slice_physics.py": "617a7870c745d4ec0349002e90402b1146e9d421649f3496e0cbf79b43f7a120",
+    "assets/generated/G00/layout-v2.json": "0c8cca0ae8a651742397e631f6ac78cd9f3bbd2765a53787780db6cb2067624b"
+  },
+  "backup": "Local after05db201; no push"
+}

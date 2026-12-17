@@ -1,0 +1,54 @@
+{
+  "kind": "manual visual estimates, not a rig",
+  "arm": "near forward arm",
+  "coordinate_space": "512px unchanged registered export",
+  "uncertainty_px": {
+    "shoulder": 12,
+    "elbow": 8,
+    "wrist": 6
+  },
+  "uncertainty_note": "Approximate inspection bounds, not statistical confidence intervals. Stylized torso differs from guide.",
+  "guide": {
+    "shoulder": [
+      296,
+      242
+    ],
+    "elbow": [
+      296,
+      305
+    ],
+    "wrist": [
+      318,
+      322
+    ]
+  },
+  "previous": {
+    "shoulder": [
+      294,
+      237
+    ],
+    "elbow": [
+      285,
+      271
+    ],
+    "wrist": [
+      328,
+      280
+    ]
+  },
+  "candidate": {
+    "shoulder": [
+      294,
+      237
+    ],
+    "elbow": [
+      285,
+      274
+    ],
+    "wrist": [
+      320,
+      305
+    ]
+  },
+  "inspection_at": "2026-12-13T16:54:51.880000+00:00"
+}

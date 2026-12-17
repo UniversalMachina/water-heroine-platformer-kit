@@ -21,3 +21,7 @@ environment/defaults/default_clear_color=Color(0.1882353, 0.1294118, 0.1843137, 
 
 [audio]
 driver/enable_input=false
+
+[input]
+dash={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":68)]}
+leap={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":87)]}

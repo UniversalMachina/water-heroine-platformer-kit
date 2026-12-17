@@ -1,0 +1,26 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-13T16:53:38.108Z",
+  "completed_at": "2026-12-13T16:54:51.880000+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "selected_provisionally": true,
+  "asset": "H01",
+  "batch": "002-correction5 saved-source audit",
+  "evidence_sha256": {
+    "assets/generated/H01/audit-v5/002-correction5-arm-comparison.png": "2745977c64947fa13bd1f2f8a489eab82c01f85ec2dbeb2d547ce372f5f979df",
+    "assets/generated/H01/audit-v5/002-correction5-generation.json": "e2f4ff095d18df7792315df25c6d98e05afa528a35d1297324dd5da5e1249b5d",
+    "assets/generated/H01/audit-v5/002-correction5-same-registration.png": "5436ec6cdfb01153fda672622e785acc253523fb27373e66c12a5aaa54fe2b42",
+    "assets/generated/H01/audit-v5/002-correction5-white.png": "ab670a49708cb3070c385ba5263acd84c4fd114fbc62cd15b33e056d56c48397",
+    "assets/generated/H01/audit-v5/002-correction5-arm-landmarks.json": "8f8ebb068eb752a42a8865715a758d42f86e50dd01b94131986f3902e6aceb46",
+    "assets/generated/H01/audit-v5/002-correction5-arm-edge-close.png": "b4ec39d0fe663643d8f231ee9baead4317fd4b5391270a3c59f0aad132ba610a",
+    "assets/generated/H01/audit-v5/002-correction5-game-scale.png": "9536dad0208158c88b43e9b57865c0c778c8f213af35c9b1c220cfc35c656e9f",
+    "assets/generated/H01/audit-v5/002-correction5-guide-alpha.png": "bd8cc22ce9373f030224eb97c93b2401db416fef174fb857a26185473a0b8d9e",
+    "assets/generated/H01/audit-v5/002-correction5-alpha-stats.json": "ab0a1fc00c5d9dda7b970da2b53a04fd9dae1f376c5e68e31d499f47ce0c5790",
+    "assets/generated/H01/PROMPT-v5-002-correction5.md": "a4043ae73b74e6a5b934950d7e5faaa603d52e309c83b5fcf71d297c731c64e5",
+    "assets/generated/H01/source/v5/frame_002-correction5.png": "4ca6afd50a84eec1f9e2f9046b770d004328c4d421704464aea37f499c13c04e",
+    "tools/audit_run_002_correction5.py": "a530f819c3e80c1be7368f3cb09868f8810b6bff2d32d5ec33d833d10c4698a4"
+  },
+  "next_action": "Assemble H01 diagnostic-v5-r7 from selected001c2/002c5/003c1/004c3/005c2/006c3 plus originals000/007, retaining the common1/3scale and existing pelvis translations. Preserve r6 and all sources. Inspect all eight guide pairs and white/plum/turquoise sheets, adjacent arm progressions001\u2192002\u2192003 and005\u2192006\u2192007, exact wrap and contact/stance boards. Encode silent12drawings/sec game/close loops at60fps, inspect available video exposure samples and record continuous-playback limitations honestly. Do not regenerate the full parallax scene yet; stop pixel-target forearm/sole retries until the combined sequence is reviewed.",
+  "backup": "Source/prompt/initial boards in05db201; new review and selection local, no scheduled push"
+}

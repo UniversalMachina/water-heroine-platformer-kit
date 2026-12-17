@@ -15,7 +15,17 @@
   },
   "tool": "built-in image_gen",
   "generated_at": "2026-12-13T16:25:05.036364+00:00",
-  "status": "in-progress",
-  "selected": false,
-  "inspection": "pending; raw saved immediately"
+  "status": "needs-fix",
+  "selected": true,
+  "inspection": "Provisionally selected after static review: near forearm now slopes down toward the front skirt/knee, preserving far arm swept back and both leg identities. Approximate near wrist(320,305) is31px below elbow(285,274), versus9px before. Shoulder-relative wrist(26,68) approaches guide(22,80); not an exact anatomical fit. Opaque top70\u219269, sole440\u2192441, rear support lower-right208\u2192209 at unchanged registration. One-pixel contact difference, small unrelated contour changes and increased raw low-alpha residue remain. No temporal acceptance.",
+  "reviewed_at": "2026-12-13T16:54:51.880000+00:00",
+  "review_evidence": [
+    "assets/generated/H01/audit-v5/002-correction5-guide-alpha.png",
+    "assets/generated/H01/audit-v5/002-correction5-game-scale.png",
+    "assets/generated/H01/audit-v5/002-correction5-arm-edge-close.png",
+    "assets/generated/H01/audit-v5/002-correction5-arm-comparison.png",
+    "assets/generated/H01/audit-v5/002-correction5-white.png",
+    "assets/generated/H01/audit-v5/002-correction5-alpha-stats.json",
+    "assets/generated/H01/audit-v5/002-correction5-arm-landmarks.json"
+  ]
 }

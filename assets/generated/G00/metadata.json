@@ -1,0 +1,29 @@
+{
+  "asset_id": "G00",
+  "status": "needs-fix",
+  "type": "placeholder geometry study, no final artwork",
+  "layout": "assets/generated/G00/layout-v2.json",
+  "scene": "game/slice_placeholder.tscn",
+  "script": "game/slice_placeholder.gd",
+  "physics_hz": 60,
+  "world_width": 3840,
+  "camera_bounds": [
+    0,
+    2560,
+    0,
+    0
+  ],
+  "gameplay": "draft input-driven placeholder; traversal untested",
+  "godot_available": false,
+  "review": "REVIEW.md",
+  "preview": "audit-v1/layout-3840-overview.png",
+  "updated_at": "2026-12-16T20:32:15.546515+00:00",
+  "geometry_model": "game/slice_physics.py",
+  "tests": "game/test_slice_physics.py",
+  "model_tests_passed": 5,
+  "physics_model": "game/slice_physics.py",
+  "leap_impulse_px_s": 900,
+  "upper_channel_x": 2560,
+  "engine_script": "game/slice_placeholder.gd",
+  "engine_scene": "game/slice_placeholder.tscn"
+}

@@ -23,7 +23,7 @@ for row,color in enumerate(['white','#25192e','#00c9c3']):
  for col,(label,f) in enumerate(zip(['001c2','002c4 previous','002c5 candidate','003c1'],[others[0],*frames,others[1]])):
   x=col*320;b.alpha_composite(f.resize((256,256),Image.Resampling.LANCZOS),(x+32,y+15));d.line((x,y+235,x+320,y+235),fill='#ce4269');d.text((x+10,y+275),label,fill='#25192e' if row!=1 else 'white')
 b.convert('RGB').save(OUT/(stem+'-game-scale.png'))
-# Source crop shows the edited far arm and opaque/transparent contour at native resolution.
+# Source crop shows the edited near arm and opaque/transparent contour at native resolution.
 b=Image.new('RGBA',(960,630));
 for col,color in enumerate(['white','#25192e','#00c9c3']):
  bg=Image.new('RGBA',ims[1].size,color);bg.alpha_composite(ims[1]);b.alpha_composite(bg.crop((700,400,1020,1030)),(col*320,0))

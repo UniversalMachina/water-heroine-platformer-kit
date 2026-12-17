@@ -1,0 +1,22 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-16T17:39:49.304Z",
+  "completed_at": "2026-12-16T17:41:10.345147+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "G00",
+  "batch": "placeholder traversal draft",
+  "evidence_sha256": {
+    "game/slice_placeholder.gd": "152b8696109b4d6922b3df974d751033ea5fcfcf88d5619fde3fb1d620199ff3",
+    "game/slice_placeholder.tscn": "82e4fdd5503d2ea355d3026dc0a8f4928103716c61ccd39dd48c1aed2f56b2d9",
+    "project.godot": "c7fd277ec51ffe270884de70adfaca080b0c8706ac0e6bcb8411dd3efc8d4ee9",
+    "assets/generated/G00/layout-v1.json": "cd07d7372159ad4318a9126a3a1d0e5402f1bdd73a7e3a49e72da93aec4dff9e",
+    "assets/generated/G00/metadata.json": "536df04f3acba717c7a07ac8cb20f4079a8a876ab9cfb5e2451d354b186396be",
+    "assets/generated/G00/REVIEW.md": "e030d084c6f64ce49d5b7810de47e05c156d49f22325731838913106d0d746b6",
+    "assets/generated/G00/audit-v1/layout-3840-overview.png": "5cdee54e6ab311fd7cab3edcb9c13bb1e09afd66dab469652a0ee63c9ec0e73f",
+    "docs/W01_TERRAIN_CONTRACT.md": "76ea4b14a4c3aa379cc8d0647830b28099d34171ffa12720d1ada24bb8c87bd2"
+  },
+  "next_action": "Improve and validate G00 traversal/collision; then generate the W01 right-end module.",
+  "godot_available": false,
+  "backup": "Local after05db201; no scheduled push"
+}

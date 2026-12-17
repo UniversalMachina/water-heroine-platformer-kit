@@ -1,0 +1,24 @@
+{
+  "automation_id": "resume-water-heroine-asset-production",
+  "trigger": "2026-12-13T19:53:40.352Z",
+  "completed_at": "2026-12-13T19:56:43.101079+00:00",
+  "generation_executed": false,
+  "accepted": false,
+  "asset": "W01-floor",
+  "batch": "existing ground join/alpha/contact audit and modular contract",
+  "evidence_sha256": {
+    "assets/generated/W01-floor/terrain-contract-v1.json": "fb4a26a8daed11635c83923366e64efd2a8395e3913a76792d1d32986b36426e",
+    "assets/generated/W01-floor/metadata.json": "25e4ffc3fc965f1da7a699234f13adf9af7627f042557c06282299bf7419672c",
+    "assets/generated/W01-floor/REVIEW.md": "8b75f423c20ccaa677f82580e16c4a0dcbbeb3bb423215789d2ddf57b83f3617",
+    "assets/generated/W01-floor/audit-existing-v1/game-join-vertical-3x.png": "6bc31c8e3605e0108f98d986db54025cc248d2c250e56575689b4e8844b9fe52",
+    "assets/generated/W01-floor/audit-existing-v1/statistics.json": "0acc265db30449705dfe1340bbe6ff034075d22bde1d60e90d1babf31581d80b",
+    "assets/generated/W01-floor/audit-existing-v1/two-copy-game-strip.png": "87436f772636b410fdfb58c2bb9a32b44f48b9ca6d3c3b44cdf991a02d765e16",
+    "assets/generated/W01-floor/audit-existing-v1/native-contact-three-backgrounds.png": "b019d73fc73ce51ea17a71c01d995e4d523e1d3e38896352dd02b55d71ed2f94",
+    "assets/generated/W01-floor/audit-existing-v1/hero-contact-game-scale.png": "cb79db7331894d3f743680e6eb6e5384b75aafa6313916ed7d380ae193b2f314",
+    "assets/generated/W01-floor/audit-existing-v1/native-join-three-backgrounds.png": "bc39d8bc4cbcd029944a3444ec86a8e6c8ad33bef7e51ed3d89976e2f83d1397",
+    "docs/W01_TERRAIN_CONTRACT.md": "76ea4b14a4c3aa379cc8d0647830b28099d34171ffa12720d1ada24bb8c87bd2",
+    "tools/audit_existing_sunset_terrain.py": "66772f4232dadb5d4319d9b299d00b347d0a0b0ab94ff875e35aebb1b66ade49"
+  },
+  "next_action": "Start G00 placeholder slice geometry before generating final terrain modules, following GAME_PLAN strict order. Inspect game/preview.gd and the new docs/W01_TERRAIN_CONTRACT.md; preserve the historical preview scene. Add a separate slice scene/layout with floor spans, one low step, checkpoint position, dash gap, leap ledge and destination using provisional geometry from assets/generated/W01-floor/terrain-contract-v1.json. Establish collision/contact/camera coordinates independently of texture padding and fixed60Hz movement; use placeholders for unmade states/FX. Check for a usable Godot executable and run headless/Dummy-audio validation if available, recording actual capability and failures. Do not mark art accepted or expand regions. After traversal geometry is tested, first missing terrain art is W01-right-end using approved ground and T00v5 as actual image references.",
+  "backup": "Local after05db201; no scheduled push"
+}

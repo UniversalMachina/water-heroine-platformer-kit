@@ -1,0 +1,46 @@
+{
+  "source": "assets/environment/ground.png",
+  "sha256": "8bad760921c7a9f17ecec707a8cb6e3d99e164f3492a28b2742f7b4e8c6042d9",
+  "size": [
+    2172,
+    724
+  ],
+  "mode": "RGBA",
+  "alpha_min_max": [
+    0,
+    254
+  ],
+  "alpha_zero": 1127324,
+  "alpha_1_8": 12915,
+  "source_opaque_top_quantiles": [
+    508.0,
+    525.0,
+    527.0,
+    528.0,
+    528.0
+  ],
+  "source_contact_y": 528,
+  "source_left_right_opaque_top": [
+    528,
+    527
+  ],
+  "game_size": [
+    1152,
+    384
+  ],
+  "uniform_scale": 0.5303867403314917,
+  "game_contact_y": 280.04419889502765,
+  "game_top_quantiles": [
+    270.0,
+    278.0,
+    280.0,
+    280.0,
+    280.0
+  ],
+  "game_left_right_opaque_top": [
+    280,
+    280
+  ],
+  "join_rgb_abs_difference_mean_below_contact": 2.6990291262135924,
+  "limitations": "Alpha silhouette includes grass; not collision. RGB edge metric not a seamlessness pass. No source cleanup/art edit; boards only."
+}
